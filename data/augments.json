@@ -1,0 +1,2754 @@
+{
+  "patch": "19.1b",
+  "set": 19,
+  "augments": [
+    {
+      "key": "DA_18_FOURcing",
+      "name_vi": "Ép Bốn",
+      "tier": "gold",
+      "description": "Nhận 1 tướng 4 vàng ngẫu nhiên. Với mỗi trang bị được gắn trên tướng đó, đội của bạn nhận 100 máu.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/fou-rcing.jpg"
+    },
+    {
+      "key": "DA_18_WeightTheWorth",
+      "name_vi": "Xứng Đáng Chờ Đợi",
+      "tier": "gold",
+      "description": "Lần đầu tiên bạn nâng một tướng lên 3 sao, nhận 1 bản sao của tướng đó mỗi vòng đấu cho đến hết trận. Nâng tướng đó lên 3 sao lần nữa sẽ nhận thêm bản sao. Nhận 1 Máy Sao Chép Tướng Cỡ Nhỏ.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/weight-the-worth.jpg"
+    },
+    {
+      "key": "DA_19_AimHigh",
+      "name_vi": "Hướng Tới Đỉnh Cao",
+      "tier": "gold",
+      "description": "2 lần đầu tiên bạn mua 1 tướng 5 vàng có thể mở khóa riêng biệt, nhận 1 trang bị khuyên dùng cho tướng đó.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_19_ArcanistCirclet",
+      "name_vi": "Vòng Tròn Pháp Sư",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Pháp Sư, 1 Nước Mắt Nữ Thần và 1 Swain.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_ArcanistCrown",
+      "name_vi": "Vương Miện Pháp Sư",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Pháp Sư, 1 Găng Bảo Thạch và 1 Swain.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_ChoreographerCirclet",
+      "name_vi": "Vòng Tròn Biên Đạo",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Biên Đạo, 1 Đai Khổng Lồ và 1 Garen",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_ChoreographerCrown",
+      "name_vi": "Vương Miện Biên Đạo",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Biên Đạo, 1 Mũ Thích Nghi và 1 Syndra.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_DemonVisionCirclet",
+      "name_vi": "Vòng Tròn Rock",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Rock, 1 Gậy Quá Khổ và 1 Swain.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_DemonVisionCrown",
+      "name_vi": "Vương Miện Rock",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Rock, 1 Bàn Tay Công Lý và 1 Camille.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_HeartsteelCirclet",
+      "name_vi": "Vòng Tròn Heartsteel",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Heartsteel, 1 Găng Đấu Tập và 1 K'Sante.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_HeartsteelCrown",
+      "name_vi": "Vương Miện Heartsteel",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Heartsteel, 1 Trái Tim Kiên Định và 1 K'Sante.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_HeartsteelPrismaticTour",
+      "name_vi": "Lưu Diễn Kim Cương Heartsteel",
+      "tier": "prismatic",
+      "description": "Nhận Nhiệm Vụ Kim Cương Heartsteel, 3 tướng Heartsteel, 1 Rương Trang Bị May Mắn và 7 vàng.\n\nĐể các đồng đội Heartsteel gây sát thương, chặn sát thương và hồi máu khi đang kích hoạt 7 Heartsteel!",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_HeartsteelPrismaticTourPlus",
+      "name_vi": "Heartsteel Nhạc Hội Muôn Màu+",
+      "tier": "prismatic",
+      "description": "Nhận Nhiệm Vụ Kim Cương Heartsteel, 3 tướng Heartsteel, 3 trang bị thành phần và 2 vàng.\n\nĐể các đồng minh Heartsteel gây sát thương, chặn sát thương và hồi máu khi đang kích hoạt 7 Heartsteel!",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_HitmakerCirclet",
+      "name_vi": "Vòng Tròn Hitmaker",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Hitmaker, 1 Kiếm B.F. và 1 Senna.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_HitmakerCrown",
+      "name_vi": "Vương Miện Hitmaker",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Hitmaker, 1 Vô Cực Kiếm và 1 Senna.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_IllBeatsCirclet",
+      "name_vi": "Vòng Tròn Illbeats",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Illbeats, 1 Nước Mắt Nữ Thần và 1 Draven.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_IllBeatsCrown",
+      "name_vi": "Vương Miện Illbeats",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Illbeats, 1 Ngọn Giáo Shojin và 1 Draven.",
+      "op_tier": "OP",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_IonicSparkCirclet",
+      "name_vi": "Vòng Tròn Ionic Spark",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Ionic Spark, 1 Gậy Quá Khổ và 1 Briar.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_IonicSparkCrown",
+      "name_vi": "Vương Miện Ionic Spark",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Ionic Spark, 1 Áo Choàng Bạc và 1 Elise.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_IonicSparkPrismaticTour",
+      "name_vi": "Nhạc Hội Muôn Màu Ionic Spark",
+      "tier": "prismatic",
+      "description": "Nhận Nhiệm Vụ Kim Cương Ionic Spark, 3 tướng Ionic Spark, một Rương Trang Bị May Mắn và 7 vàng.\n\nKhi kích hoạt 7 Ionic Spark, thu thập chữ ký album trong 10 vòng, rồi triển khai 10 Ionic Spark!",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_IonicSparkPrismaticTourPlus",
+      "name_vi": "Ionic Spark Nhạc Hội Muôn Màu+",
+      "tier": "prismatic",
+      "description": "Nhận Nhiệm Vụ Kim Cương Ionic Spark, 3 tướng Ionic Spark, 2 trang bị thành phần và 10 vàng.\n\nKhi kích hoạt 7 Ionic Spark, thu thập chữ ký album trong 10 vòng, sau đó triển khai 10 Ionic Spark!",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_JazzCirclet",
+      "name_vi": "Vòng Tròn Jazz",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Jazz, 1 Cung Gỗ và 1 Bard.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_JazzCrown",
+      "name_vi": "Vương Miện Jazz",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Jazz, 1 Giáp Tâm Linh và 1 Galio.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_KDACirclet",
+      "name_vi": "Vòng Tròn K/DA",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn K/DA, 1 Gậy Quá Khổ và 1 Kai'Sa.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_KDACrown",
+      "name_vi": "Vương Miện K/DA",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn K/DA, 1 Gậy Quá Khổ và 1 Neeko.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_KDAPrismaticTour",
+      "name_vi": "Nhạc Hội Muôn Màu K/DA",
+      "tier": "prismatic",
+      "description": "Nhận Nhiệm Vụ Kim Cương K/DA, 3 tướng K/DA, 2 Máy Sao Chép Tí Hon, 1 Máy Sao Chép Tướng Cỡ Nhỏ và 10 vàng.\n\nĐạt 21 cấp sao tướng K/DA!",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_KDAPrismaticTourPlus",
+      "name_vi": "K/DA Nhạc Hội Muôn Màu+",
+      "tier": "prismatic",
+      "description": "Nhận Nhiệm Vụ Kim Cương K/DA, 3 tướng K/DA, 1 Máy Sao Chép Tí Hon, 1 Máy Sao Chép Tướng Cỡ Nhỏ và 6 lượt làm mới miễn phí.\n\nĐạt 21 cấp sao tướng K/DA!",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_MosherCirclet",
+      "name_vi": "Vòng Tròn Đồ Tể",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Đồ Tể, 1 Giáp Lưới và 1 Briar.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_MosherCrown",
+      "name_vi": "Vương Miện Đồ Tể",
+      "tier": "prismatic",
+      "description": "Nhận một Ấn Đồ Tể, một Quyền Năng Khổng Lồ và một Camille.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/slayer-crown.jpg"
+    },
+    {
+      "key": "DA_19_OceanSongCirclet",
+      "name_vi": "Vòng Tròn Beach Pop",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Beach Pop, 1 Găng Đấu Tập và 1 Syndra.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_OceanSongCrown",
+      "name_vi": "Vương Miện Beach Pop",
+      "tier": "prismatic",
+      "description": "Nhận một Quái Đá Krug Bãi Biển Pop, một Lee Sin và một Syndra.",
+      "op_tier": "OP",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_PentakillCirclet",
+      "name_vi": "Vòng Tròn Pentakill",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Pentakill, 1 Áo Choàng Bạc và 1 Viego.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_PentakillCrown",
+      "name_vi": "Vương Miện Pentakill",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Pentakill, 1 Cung Gỗ và 1 Gnar.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_PentakillPrismaticTour",
+      "name_vi": "Nhạc Hội Muôn Màu Pentakill",
+      "tier": "prismatic",
+      "description": "Nhận Nhiệm Vụ Kim Cương Pentakill, 3 tướng Pentakill, 1 Rương Trang Bị May Mắn và 7 vàng.\n\nKhi kích hoạt mốc 7 Pentakill, hãy để Cung Ánh Sáng hạ gục kẻ địch và đạt cấp 10!",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_PentakillPrismaticTourPlus",
+      "name_vi": "Pentakill Nhạc Hội Muôn Màu+",
+      "tier": "prismatic",
+      "description": "Nhận Nhiệm Vụ Kim Cương Pentakill, 3 tướng Pentakill, 2 trang bị thành phần và 10 vàng.\n\nKhi kích hoạt mốc 7 Pentakill, hãy để Cung Ánh Sáng hạ gục kẻ địch và đạt cấp 10!",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_PyramidScheme",
+      "name_vi": "Mô Hình Đa Cấp Độ",
+      "tier": "prismatic",
+      "description": "Sau khi giao tranh với người chơi chưa tham gia mô hình đa cấp, đánh cắp 3 vàng từ họ và cho họ một bản sao yếu hơn của Nâng Cấp này.\n\nBắt Đầu Vòng: Nhận 1 vàng với mỗi người chơi trong mô hình, hoặc 10 vàng nếu tất cả người chơi đều đã tham gia",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_RareCollection",
+      "name_vi": "Bộ Sưu Tập Hiếm",
+      "tier": "gold",
+      "description": "Đội của bạn nhận 40 Máu và 3% Tốc Độ Đánh với mỗi tướng có thể mở khóa khác nhau được triển khai.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_19_RenegadeCirclet",
+      "name_vi": "Vương Miện Ngoại Đạo",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Ngoại Đạo, 1 Găng Đấu Tập và 1 Qiyana 2 sao.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_RenegadeCrown",
+      "name_vi": "Vương Miện Ngoại Đạo",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Ngoại Đạo, 1 Bàn Tay Công Lý và 1 Qiyana.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_SwiftstrikerCirclet",
+      "name_vi": "Vòng Tròn Tốc Kích",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Tốc Kích, 1 Cung Gỗ và 1 Bard.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_SwiftstrikerCrown",
+      "name_vi": "Vương Miện Tốc Kích",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Tốc Kích, 1 Mũ Phù Thủy Rabadon và 1 Bard.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_TrueDamageCirclet",
+      "name_vi": "Vòng Tròn True Damage",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn True Damage, 1 Đai Khổng Lồ và 1 Ekko.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_TrueDamageCrown",
+      "name_vi": "Vương Miện True Damage",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn True Damage, 1 Vô Cực Kiếm và 1 Senna.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_TrueDamagePrismaticTour",
+      "name_vi": "True Damage Nhạc Hội Muôn Màu",
+      "tier": "prismatic",
+      "description": "Nhận Nhiệm Vụ Kim Cương True Damage, 3 tướng True Damage, 3 trang bị thành phần và 2 vàng.\n\nĐạt đúng chuỗi thắng và thua với 5 tướng True Damage được kích hoạt!",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_VirtuososCirclet",
+      "name_vi": "Vòng Tròn Cổ Điển",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Cổ Điển, 1 Nước Mắt Nữ Thần và 1 Renata 2 sao.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_19_VirtuososCrown",
+      "name_vi": "Vương Miện Cổ Điển",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Cổ Điển, 1 Giáp Tâm Linh và 1 Nasus.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_AdvancedLoan",
+      "name_vi": "Vay Tạm Ứng",
+      "tier": "gold",
+      "description": "Nhận 24 Vàng. Nâng cấp tiếp theo của bạn bị giảm 1 bậc.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/advanced-loan.jpg"
+    },
+    {
+      "key": "DA_AdvancedLoanPlus",
+      "name_vi": "Vay Tạm Ứng+",
+      "tier": "gold",
+      "description": "Nhận 33 Vàng. Nâng cấp tiếp theo của bạn bị giảm 1 bậc.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/advanced-loan.jpg"
+    },
+    {
+      "key": "DA_AllThatShimmers",
+      "name_vi": "Kim Long Lấp Lánh",
+      "tier": "gold",
+      "description": "Chọn 1 Tạo Tác sinh vàng. Nhận 1 Nam Châm Ma Thuật.",
+      "op_tier": "OP",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/all-that-shimmers.jpg"
+    },
+    {
+      "key": "DA_AllThatShimmers+",
+      "name_vi": "Kim Long Lấp Lánh+",
+      "tier": "gold",
+      "description": "Chọn 1 Tạo Tác sinh vàng. Nhận 1 Nam Châm Ma Thuật và 4 vàng.",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/all-that-shimmers.jpg"
+    },
+    {
+      "key": "DA_Annie19_HeroAugment",
+      "name_vi": "Tibbers! Tôi Không Thể Nhìn Thấy Sân Khấu",
+      "tier": "gold",
+      "description": "Nhận 1 Annie và mở khóa Tibbers. Annie mạnh nhất của bạn trở thành một Thuật Sư Phép, sẽ nhảy lên Tibbers mạnh nhất của bạn khi bắt đầu giao tranh.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_ArcaneViktory",
+      "name_vi": "Viktor Đại Thắng Bí Ẩn",
+      "tier": "gold",
+      "description": "Sau 8 giây giao tranh, làm choáng đội địch trong 1.5 giây. Lặp lại hiệu ứng này sau 18 giây giao tranh.\n\nĐTCL Macao Open, 2024",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/arcane-viktory.jpg"
+    },
+    {
+      "key": "DA_ArmedAndGenerous",
+      "name_vi": "Vũ Trang Và Hào Phóng",
+      "tier": "gold",
+      "description": "Nhận 1 Kiếm Súng Hextech. Hiệu ứng hồi máu cho đồng minh của các Kiếm Súng giờ cũng áp dụng lên mục tiêu thứ hai với 75% hiệu quả.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_ArmorStand",
+      "name_vi": "Giá Treo Giáp",
+      "tier": "gold",
+      "description": "Nhận 1 Hình Nhân mang Găng Đạo Tặc. Nó luôn xuất hiện trang bị Đỡ Đòn.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_Ascension",
+      "name_vi": "Thăng Hoa",
+      "tier": "gold",
+      "description": "Sau 12 giây giao tranh, các tướng của bạn nhận thêm 35% Khuếch Đại Sát Thương.",
+      "op_tier": "OP",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/commander-ascension.jpg"
+    },
+    {
+      "key": "DA_Augment19_Heartsteel_BigSolo",
+      "name_vi": "Màn Solo Đỉnh Cao",
+      "tier": "gold",
+      "description": "Các Bias Heartsteel của bạn nhận thêm 150% mọi hiệu ứng thưởng Heartsteel đang kích hoạt. Nhận 1 Sett, 1 Kayn và 1 Ezreal.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_Augment19_Heartsteel_SmallSquad",
+      "name_vi": "Biệt Đội Nhỏ",
+      "tier": "gold",
+      "description": "Khi triển khai ít hơn 3 tướng Heartsteel, tăng các chỉ số cộng thêm của họ thêm 125%. Nhận 1 Sett và 1 Ezreal.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_Augment19_Manager_ManagementTrack",
+      "name_vi": "Tiến Trình Quản Lý",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Quản Lý và 1 Leona. Khi tướng nhận hiệu ứng thưởng từ Quản Lý, có 50% tỉ lệ nhận 1 vàng.\n\nSau khi thu được 35 vàng từ tộc/hệ Quản Lý, nhận 1 Dr. Mundo và 1 Giáp Máu Warmog.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_Augment19_Manager_ManagementTrackPlus",
+      "name_vi": "Tiến Trình Quản Lý+",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn Quản Lý và 1 Leona. Khi tướng nhận hiệu ứng thưởng từ Quản Lý, có 50% tỉ lệ nhận 1 vàng.\n\nSau khi thu được 25 vàng từ tộc/hệ Quản Lý, nhận 1 Dr. Mundo và 1 Giáp Máu Warmog.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_Augment19_Manager_StakeholderMeeting",
+      "name_vi": "Quản lý các bên liên quan",
+      "tier": "gold",
+      "description": "Nhận thêm 2 ô Quản Lý. Tướng Quản Lý đặt ở ô Quản Lý nhận thêm 10% Máu tối đa và thêm 50% hiệu ứng thưởng từ ô. Sau 4 vòng đấu, nhận 1 Leona và 2 tướng Phi Thường.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_Augment19_Manager_StakeholderMeetingLate",
+      "name_vi": "Quản Lý Cổ Đông+",
+      "tier": "gold",
+      "description": "Nhận thêm 2 ô Quản Lý. Tướng Quản Lý đặt ở ô Quản Lý nhận thêm 10% Máu tối đa và thêm 50% hiệu ứng thưởng từ ô. Nhận 1 Leona và 2 tướng Phi Thường.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_AugmentedPower",
+      "name_vi": "Nâng Tầm Uy Lực",
+      "tier": "silver",
+      "description": "Nâng Cấp tiếp theo của bạn được tăng một bậc.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/augmented-power.jpg"
+    },
+    {
+      "key": "DA_BacklineBlueprint",
+      "name_vi": "Sơ Đồ Tuyến Sau",
+      "tier": "gold",
+      "description": "Nhận 1 tướng 3 vàng không phải Đỡ Đòn và 1 Ấn phù hợp với hệ của tướng đó.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/backline-blueprint.jpg"
+    },
+    {
+      "key": "DA_BackupBows",
+      "name_vi": "Cung Dự Phòng",
+      "tier": "silver",
+      "description": "Nhận 1 Cung Gỗ. Sau khi các tướng của bạn tấn công 1000 lần, nhận thêm 2 Cung Gỗ.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/backup-bows.jpg"
+    },
+    {
+      "key": "DA_BandOfThieves",
+      "name_vi": "Băng Trộm",
+      "tier": "silver",
+      "description": "Nhận 1 Găng Đạo Tặc.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/bandof-thieves-i.jpg"
+    },
+    {
+      "key": "DA_BandOfThievesII",
+      "name_vi": "Băng Trộm II",
+      "tier": "prismatic",
+      "description": "Nhận 2 Găng Đạo Tặc. Sau 5 giao tranh người chơi, nhận thêm 1 Găng Đạo Tặc.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/bandof-thieves2.jpg"
+    },
+    {
+      "key": "DA_BandOfThievesIIPlus",
+      "name_vi": "Băng Trộm II+",
+      "tier": "prismatic",
+      "description": "Nhận 2 Găng Đạo Tặc. Sau 5 giao tranh người chơi, nhận thêm 1 Găng Đạo Tặc.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/bandof-thieves-ii-plus.jpg"
+    },
+    {
+      "key": "DA_BandOfThievesIIPlusPlus",
+      "name_vi": "Băng Trộm II++",
+      "tier": "prismatic",
+      "description": "Nhận 2 Găng Đạo Tặc. Sau 3 giao tranh người chơi, nhận thêm 1 Găng Đạo Tặc.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/bandof-thieves-ii-plus.jpg"
+    },
+    {
+      "key": "DA_BaronsLair",
+      "name_vi": "Hang Ổ Baron",
+      "tier": "prismatic",
+      "description": "Nhận 1 trang bị Đỡ Đòn ngẫu nhiên. Sau 8 giây giao tranh, đội của bạn nhận thêm 4% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật mỗi giây cho đến hết giao tranh.\n\nTFT Paris Open, 2025",
+      "op_tier": "OP",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/barons-lair.jpg"
+    },
+    {
+      "key": "DA_BattleOfTheBands",
+      "name_vi": "Ban Nhạc Đại Chiến",
+      "tier": "gold",
+      "description": "Nếu bạn có 2 Ban Nhạc đang kích hoạt trở lên, đội của bạn nhận 18% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_BeltOverflow",
+      "name_vi": "Đam Mê Đai Lưng",
+      "tier": "prismatic",
+      "description": "Nhận 4 Đai Khổng Lồ. Đai Khổng Lồ của bạn cho thêm +85 Máu.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/belt-overflow.jpg"
+    },
+    {
+      "key": "DA_BeltSmith1",
+      "name_vi": "Thợ Rèn Đai",
+      "tier": "silver",
+      "description": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên được ghép từ Đai Khổng Lồ.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_BeltSmith2",
+      "name_vi": "Thợ Rèn Đai II",
+      "tier": "gold",
+      "description": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên ghép từ Đai Khổng Lồ ngay lập tức và 1 trang bị nữa sau 1 vòng đấu.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_BirthdayPresent",
+      "name_vi": "Quà Sinh Nhật",
+      "tier": "prismatic",
+      "description": "Nhận một tướng 2 sao và 1 vàng mỗi lần bạn lên cấp. Bậc của tướng sẽ là cấp của bạn trừ 4 (tối đa: 5 vàng).",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/birthday-presents.jpg"
+    },
+    {
+      "key": "DA_BirthdayReunion",
+      "name_vi": "Sinh Nhật Đoàn Tụ",
+      "tier": "gold",
+      "description": "Nhận 1 tướng 2 vàng 2 sao ngẫu nhiên. Ở Cấp 6, nhận 1 trang bị thành phần ngẫu nhiên. Ở Cấp 9, nhận 1 tướng 5 vàng 2 sao ngẫu nhiên.\n\nTactician's Crown Họa Thế Chi Linh, 2024",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/birthday-reunion.jpg"
+    },
+    {
+      "key": "DA_BodyguardTraining",
+      "name_vi": "Huấn Luyện Cận Vệ",
+      "tier": "gold",
+      "description": "Các đồng minh nhận 15 Giáp và Kháng Phép, tăng thêm 2 với mỗi cấp người chơi.\n\nChung Kết Thế Giới Thời Đại Công Nghệ, 2022",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/bodyguard-training.jpg"
+    },
+    {
+      "key": "DA_BonusGift",
+      "name_vi": "Quà Tặng Thêm",
+      "tier": "gold",
+      "description": "Bất cứ khi nào bạn mở hộp vật phẩm, bạn có 35% cơ hội nhận được 1 hộp vật phẩm xám. Nhận 1 hộp vật phẩm xám.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/bonus-gift.jpg"
+    },
+    {
+      "key": "DA_BonusGiftPlus",
+      "name_vi": "Quà Tặng Thêm+",
+      "tier": "gold",
+      "description": "Bất cứ khi nào bạn mở hộp vật phẩm, bạn có 35% cơ hội nhận được 1 hộp vật phẩm xám. Nhận 2 hộp vật phẩm xám.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/bonus-gift.jpg"
+    },
+    {
+      "key": "DA_BoosterBox",
+      "name_vi": "Hộp Tăng Cường",
+      "tier": "prismatic",
+      "description": "Ngay bây giờ và vào thời điểm bắt đầu của 2 vòng tiếp theo, nhận 1 gói tướng. (Đảm bảo có ít nhất một tướng dạng ba chiều!)",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_BoosterPack",
+      "name_vi": "Gói Tăng Cường",
+      "tier": "gold",
+      "description": "Nhận các tướng ngẫu nhiên có tổng giá là 12 vàng. (Đảm bảo có ít nhất một tướng 3 vàng!)",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/booster-pack.jpg"
+    },
+    {
+      "key": "DA_BoosterPackPlus",
+      "name_vi": "Gói Tăng Cường+",
+      "tier": "gold",
+      "description": "Nhận các tướng ngẫu nhiên có tổng giá là 18 vàng. (Đảm bảo có ít nhất một tướng 4 vàng!)",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/booster-pack-plus.jpg"
+    },
+    {
+      "key": "DA_BoosterPackPlusPlus",
+      "name_vi": "Gói Tăng Cường++",
+      "tier": "gold",
+      "description": "Nhận các tướng ngẫu nhiên có tổng giá là 26 vàng. (Đảm bảo có ít nhất một tướng 5 vàng!)",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/booster-pack-plus-plus.jpg"
+    },
+    {
+      "key": "DA_BoxingLessons",
+      "name_vi": "Tập Chịu Đòn",
+      "tier": "silver",
+      "description": "Đội của bạn nhận 30 Máu với mỗi đồng minh bắt đầu giao tranh ở 2 hàng đầu.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/boxing-lessons.jpg"
+    },
+    {
+      "key": "DA_BranchingOut",
+      "name_vi": "Phân Nhánh",
+      "tier": "silver",
+      "description": "Nhận 1 Ấn ngẫu nhiên.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/branching-out.jpg"
+    },
+    {
+      "key": "DA_BranchingOutPlus",
+      "name_vi": "Phân Nhánh+",
+      "tier": "silver",
+      "description": "Nhận 1 Ấn ngẫu nhiên và 1 Búa Rèn.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/branching-out-plus.jpg"
+    },
+    {
+      "key": "DA_BuildABud",
+      "name_vi": "Tự Lập Đội",
+      "tier": "prismatic",
+      "description": "Nhận 1 tướng 1 vàng 3 sao ngẫu nhiên. Nhận 9 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/build-a-bud.jpg"
+    },
+    {
+      "key": "DA_BundleOShroomsGold",
+      "name_vi": "Bó Nấm II",
+      "tier": "gold",
+      "description": "Nhận 11 nấm, mỗi chiếc nấm ban 1 lượt đổi, 2 XP hoặc 3 Máu Linh Thú.\n\nNấm có tỉ lệ nhỏ trở nên KHỔNG LỒ và nhân đôi báu vật",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_BundleOShroomsSilver",
+      "name_vi": "Bó Nấm",
+      "tier": "silver",
+      "description": "Nhận 6 nấm, mỗi cây cho 1 lượt đổi, 2 XP hoặc 3 Máu Linh Thú.\n\nNấm có một tỉ lệ nhỏ trở nên KHỔNG LỒ và cho gấp đôi chiến lợi phẩm.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_BuriedTreasuresIII",
+      "name_vi": "Kho Báu Chôn Giấu III",
+      "tier": "prismatic",
+      "description": "Nhận 1 trang bị thành phần ngẫu nhiên ngay bây giờ và khi bắt đầu 6 vòng tiếp theo.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/buried-treasures3.jpg"
+    },
+    {
+      "key": "DA_CalculatedLoss",
+      "name_vi": "Thua Có Tính Toán",
+      "tier": "gold",
+      "description": "Sau khi thua giao tranh, nhận 2 vàng và 1 lượt đổi Cửa Hàng miễn phí.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/calculated-loss.jpg"
+    },
+    {
+      "key": "DA_CallToChaos",
+      "name_vi": "Triệu Gọi Hỗn Mang",
+      "tier": "prismatic",
+      "description": "Nhận 1 phần thưởng mạnh mẽ và ngẫu nhiên.",
+      "op_tier": "OP",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/call-to-chaos.jpg"
+    },
+    {
+      "key": "DA_CalledShot",
+      "name_vi": "Đòn Quyết Định",
+      "tier": "silver",
+      "description": "Đặt chuỗi thắng của bạn thành +4. Nhận 4 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/called-shot.jpg"
+    },
+    {
+      "key": "DA_CapitalGainsI",
+      "name_vi": "Tăng Vốn",
+      "tier": "silver",
+      "description": "Tích trữ vàng bằng với lượng lợi tức bạn kiếm được. Ở vòng 3-3, nhận lượng vàng bằng 100% số vàng đã tích trữ. Nhận ngay 1 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_CapitalGainsII",
+      "name_vi": "Tăng Vốn II",
+      "tier": "gold",
+      "description": "Tích trữ vàng bằng với lượng lợi tức bạn kiếm được. Ở vòng 3-3, nhận lượng vàng bằng 125% số vàng đã tích trữ. Nhận ngay 3 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/capital-gains2.jpg"
+    },
+    {
+      "key": "DA_CaretakersAlly",
+      "name_vi": "Đồng Minh Của Bụt",
+      "tier": "silver",
+      "description": "Nhận ngay 1 tướng 2 vàng ngẫu nhiên. Mỗi lần thăng cấp, nhận được tướng này một lần nữa.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/bard-playbook1.jpg"
+    },
+    {
+      "key": "DA_CaretakersFavor",
+      "name_vi": "Chúc Phúc Của Bụt",
+      "tier": "gold",
+      "description": "Nhận 1 gói trang bị thành phần khi bạn đạt cấp 5, 6, 7 và 8.\n\nGói trang bị thành phần cho 4 lựa chọn.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/bard-playbook2.jpg"
+    },
+    {
+      "key": "DA_CarveAPath",
+      "name_vi": "Mở Lối",
+      "tier": "silver",
+      "description": "Nhận 1 Kiếm B.F. Sau khi các tướng của bạn gây 65000 sát thương vật lý, nhận thêm 2 Kiếm B.F.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/carvea-path.jpg"
+    },
+    {
+      "key": "DA_CasterApprentice",
+      "name_vi": "Thuật Sư Tập Sự",
+      "tier": "silver",
+      "description": "Nhận 1 Nước Mắt Nữ Thần. Sau 3 giao tranh người chơi, nhận 1 Gậy Quá Khổ.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_CelestialBlessingI",
+      "name_vi": "Thiên Giới Ban Phước",
+      "tier": "silver",
+      "description": "Đội của bạn nhận 12% Hút Máu Toàn Phần. Lượng hồi máu phụ trội sẽ được chuyển thành lá chắn, tối đa 200 Máu.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/celestial-blessing1.jpg"
+    },
+    {
+      "key": "DA_CelestialBlessingII",
+      "name_vi": "Phước Lành Vũ Trụ II",
+      "tier": "gold",
+      "description": "Đội của bạn nhận 18% Hút Máu Toàn Phần. Lượng hồi máu phụ trội sẽ được chuyển thành lá chắn, tối đa 400 Máu.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/celestial-blessing2.jpg"
+    },
+    {
+      "key": "DA_CelestialBlessingIII",
+      "name_vi": "Phước Lành Vũ Trụ III",
+      "tier": "prismatic",
+      "description": "Đội của bạn nhận 25% Hút Máu Toàn Phần. Lượng hồi máu phụ trội sẽ được chuyển thành lá chắn, tối đa 1000 Máu.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/celestial-blessing3.jpg"
+    },
+    {
+      "key": "DA_ChaliceOfPowerAugment",
+      "name_vi": "Cốc Sức Mạnh",
+      "tier": "gold",
+      "description": "Nhận 1 Cốc Sức Mạnh, trang bị này cho chủ sở hữu và đồng minh trong phạm vi 2 ô cùng hàng 25% Sức Mạnh Phép Thuật và 1 Hồi Năng Lượng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_ChampDelivery",
+      "name_vi": "Phân Phối Tướng",
+      "tier": "silver",
+      "description": "Nhận 3 tướng 2 vàng. Sau 6 vòng, nhận thêm 3 tướng cùng bậc.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/champ-delivery.jpg"
+    },
+    {
+      "key": "DA_ChampDeliveryPlus",
+      "name_vi": "Phân Phối Tướng+",
+      "tier": "silver",
+      "description": "Nhận 3 tướng 3 vàng. Sau 6 vòng, nhận thêm 3 tướng cùng bậc.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/champ-delivery.jpg"
+    },
+    {
+      "key": "DA_ChampDeliveryPlusPlus",
+      "name_vi": "Phân Phối Tướng++",
+      "tier": "silver",
+      "description": "Nhận 3 tướng 4 vàng. Sau 6 vòng, nhận thêm 3 tướng cùng bậc.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/champ-delivery.jpg"
+    },
+    {
+      "key": "DA_ChampionAirdrop",
+      "name_vi": "Tiếp Tế Tướng",
+      "tier": "gold",
+      "description": "Nhận ngay 3 tướng 2 vàng và thêm 3 tướng sau 5 vòng. Sau mỗi đợt tiếp viện, tăng thời gian chờ giữa các đợt và số tướng thêm 1.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_CheatCode",
+      "name_vi": "Mã Gian Lận",
+      "tier": "silver",
+      "description": "Ngay bây giờ và khi bắt đầu mỗi vòng đấu, nhận được một mã gian lận mới. Lần đầu tiên bạn thực hiện chính xác chuỗi hành động đó, nhận một phần thưởng.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_CheatCodeGold",
+      "name_vi": "Mã Gian Lận II",
+      "tier": "gold",
+      "description": "Ngay bây giờ và khi bắt đầu mỗi vòng đấu, nhận được một mã gian lận mới. Lần đầu tiên bạn thực hiện chính xác chuỗi hành động đó, nhận một phần thưởng.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_CheatCodePrismatic",
+      "name_vi": "Mã Gian Lận III",
+      "tier": "prismatic",
+      "description": "Ngay bây giờ và khi bắt đầu mỗi vòng đấu, nhận được một mã gian lận mới. Lần đầu tiên bạn thực hiện chính xác chuỗi hành động đó, nhận một phần thưởng.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_Choreographer19_DanceParty",
+      "name_vi": "Đại Tiệc Khiêu Vũ",
+      "tier": "gold",
+      "description": "Khi bạn thắng giao tranh, mỗi tướng sống sót có 5% tỉ lệ rơi ra 1 vàng. Tỉ lệ này tăng thêm 15% với mỗi tướng Biên Đạo bạn đang triển khai. Nhận 2 tướng Biên Đạo.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_Classical19_CombatAugment",
+      "name_vi": "Lưu Danh Nhà Hát",
+      "tier": "gold",
+      "description": "3 đồng minh đầu tiên bị hạ gục trong mỗi giao tranh sẽ hóa thành tượng. Khi các bức tượng bị phá hủy, chúng Mê Hoặc kẻ địch liền kề trong 4 giây. Nhận 1 Katarina và 1 Renata Glasc.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_ClearMind",
+      "name_vi": "Thông Thoáng",
+      "tier": "gold",
+      "description": "Nếu không có tướng trong hàng chờ khi kết thúc giao tranh người chơi, nhận 3 XP.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/clear-mind.jpg"
+    },
+    {
+      "key": "DA_Cloning",
+      "name_vi": "Nhân Bản",
+      "tier": "prismatic",
+      "description": "Sau mỗi giao tranh người chơi, nhận 1 bản sao của một tướng ngẫu nhiên trên bàn đấu của bạn.\n\nNếu bạn có ít hơn 3 tướng khác nhau, bạn có thể nhận vàng thay vì tướng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_ClutteredMind",
+      "name_vi": "Bừa Bộn",
+      "tier": "gold",
+      "description": "Nhận 4 tướng 1 vàng ngay lập tức. Nếu hàng chờ của bạn đầy khi kết thúc giao tranh người chơi, nhận 3 XP.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/cluttered-mind.jpg"
+    },
+    {
+      "key": "DA_CognitiveOverload",
+      "name_vi": "Quá Tải Tư Duy",
+      "tier": "gold",
+      "description": "Nhận 7 vàng, 1 tướng 1 vàng 2 sao, 1 tướng 2 vàng, 2 tướng 3 vàng, 1 XP và 1 lượt đổi Cửa Hàng.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/cognitive-overload.jpg"
+    },
+    {
+      "key": "DA_ComebackStory",
+      "name_vi": "Cố Gắng Lật Kèo",
+      "tier": "prismatic",
+      "description": "Đội của bạn nhận 4 Máu và 0.4% Tốc Độ Đánh với mỗi Máu người chơi đã mất.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/comeback-story.jpg"
+    },
+    {
+      "key": "DA_CommerceCore",
+      "name_vi": "Trung Tâm Thương Mại",
+      "tier": "prismatic",
+      "description": "Nhận 16 lượt đổi cửa hàng miễn phí ngay lập tức và 3 lượt đổi mỗi vòng đấu cho đến hết trận.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/commerce-core.jpg"
+    },
+    {
+      "key": "DA_ComponentQuest",
+      "name_vi": "Nhiệm Vụ Trang Bị",
+      "tier": "prismatic",
+      "description": "Nhận 1 trang bị thành phần ngẫu nhiên và 1 vàng. Trong 7 lần tiếp theo bạn thắng giao tranh người chơi, nhận 1 trang bị thành phần ngẫu nhiên khác nhau. Sau đó, nhận 1 vàng.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/buried-treasures3.jpg"
+    },
+    {
+      "key": "DA_ConstructACompanion",
+      "name_vi": "Người Bạn Vàng",
+      "tier": "gold",
+      "description": "Tướng 1 vàng tiếp theo bạn mua được nâng lên 3 sao. Nhận 2 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/constructa-companion.jpg"
+    },
+    {
+      "key": "DA_CookingPot",
+      "name_vi": "Nồi Nấu Ăn",
+      "tier": "gold",
+      "description": "Khi bắt đầu mỗi vòng đấu, tất cả các đồng minh đang mang trang bị Xẻng Vàng hoặc Chảo Vàng sẽ vĩnh viễn tăng cho tướng gần nhất 70 Máu. Nhận 1 Chảo Vàng.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/cooking-pot.jpg"
+    },
+    {
+      "key": "DA_Corrosion",
+      "name_vi": "Ăn Mòn",
+      "tier": "silver",
+      "description": "Tướng địch đứng ở 2 hàng trên sẽ bị mất 3 Giáp và Kháng Phép sau mỗi 2 giây.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/corrosion.jpg"
+    },
+    {
+      "key": "DA_CraftedCrafting",
+      "name_vi": "Khéo Tay Hay Làm",
+      "tier": "silver",
+      "description": "Mỗi khi bạn chế tạo 1 trang bị hoàn chỉnh, nhận 2 lượt đổi.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/crafted-crafting.jpg"
+    },
+    {
+      "key": "DA_CritQuintessence",
+      "name_vi": "Ngọc Chí Mạng",
+      "tier": "silver",
+      "description": "Nhận 8 vàng. Đội của bạn nhận 1% Tỷ Lệ Chí Mạng.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_CritQuintessencePlus",
+      "name_vi": "Ngọc Chí Mạng+",
+      "tier": "silver",
+      "description": "Nhận 14 vàng. Đội của bạn nhận 1% Tỷ Lệ Chí Mạng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_CryMeARiver",
+      "name_vi": "Giọt Lệ Bi Ai",
+      "tier": "gold",
+      "description": "Nhận 1 Nước Mắt Nữ Thần. Đội của bạn nhận 1 Hồi Năng Lượng. Sau 12 giây giao tranh, tăng hiệu ứng này lên thành 3.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/cry-me-a-river.jpg"
+    },
+    {
+      "key": "DA_CursedCrown",
+      "name_vi": "Vương Miện Hắc Hóa",
+      "tier": "prismatic",
+      "description": "Tăng +2 số lượng tướng tối đa, nhưng bạn sẽ nhận gấp đôi sát thương lên Linh Thú khi thua giao tranh người chơi.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/cursed-crown.jpg"
+    },
+    {
+      "key": "DA_CyberneticImplants_Gold",
+      "name_vi": "Cấy Ghép Siêu Công Nghệ",
+      "tier": "gold",
+      "description": "Tướng có sở hữu trang bị nhận 100 Máu và 15% Sức Mạnh Công Kích. Nhận 1 Kiếm B.F.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/cybernetic-implants2.jpg"
+    },
+    {
+      "key": "DA_CyberneticUplink_Gold",
+      "name_vi": "Trí Tuệ Siêu Công Nghệ",
+      "tier": "gold",
+      "description": "Tướng có sở hữu trang bị nhận 100 Máu và 2 Hồi Phục Năng Lượng. Nhận 1 Nước Mắt Nữ Thần.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/cybernetic-uplink2.jpg"
+    },
+    {
+      "key": "DA_DangerousDuet",
+      "name_vi": "Song Ca Kỳ Lạ",
+      "tier": "silver",
+      "description": "Đồng minh bắt đầu giao tranh tách biệt theo cặp nhận 3% Chống Chịu và 5% Khuếch Đại Sát Thương.",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_DangerousDuetII",
+      "name_vi": "Song Ca Kỳ Lạ II",
+      "tier": "gold",
+      "description": "Đồng minh bắt đầu giao tranh tách biệt theo cặp nhận 5% Chống Chịu và 8% Khuếch Đại Sát Thương.",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_DangerousDuetIII",
+      "name_vi": "Song Ca Kỳ Lạ III",
+      "tier": "prismatic",
+      "description": "Đồng minh bắt đầu giao tranh tách biệt theo cặp nhận 8% Chống Chịu và 14% Khuếch Đại Sát Thương.",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_DeadlierBlades",
+      "name_vi": "Kiếm Tử Thần",
+      "tier": "prismatic",
+      "description": "Nhận 1 Kiếm Tử Thần. Kiếm Tử Thần vĩnh viễn tăng thêm 1% Sức Mạnh Công Kích mỗi khi chủ sở hữu tham gia hạ gục.",
+      "op_tier": "B",
+      "image_url": "https://tft-api.op.gg/api/v3/meta/augment-icons/DA_DeadlierBlades.png"
+    },
+    {
+      "key": "DA_DeadlierCaps",
+      "name_vi": "Mũ Tử Thần",
+      "tier": "prismatic",
+      "description": "Nhận 1 Mũ Phù Thủy Rabadon. Mũ Phù Thủy Rabadon cho 1 Hồi Năng Lượng và vĩnh viễn tăng thêm 1% Sức Mạnh Phép Thuật mỗi khi chủ sở hữu tham gia hạ gục.",
+      "op_tier": "B",
+      "image_url": "https://tft-api.op.gg/api/v3/meta/augment-icons/DA_DeadlierCaps.png"
+    },
+    {
+      "key": "DA_DemonVision19_Deathbringer",
+      "name_vi": "Tử Thần",
+      "tier": "gold",
+      "description": "Sau mỗi 2 mạng hạ gục của các tướng Rock hoặc Thần Tượng Hỏa Ngục, hắn nhận vĩnh viễn 15 Máu cùng 2% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Nhận 1 Varus, 1 Olaf và 1 Camille.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_DemonVision19_RockAllNite",
+      "name_vi": "Rock Xuyên Màn Đêm",
+      "tier": "gold",
+      "description": "Tướng Rock nhận 10% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Cứ mỗi 2 giây Thần Tượng Địa Ngục còn sống, họ nhận thêm 1%. Nhận Varus, Olaf và Camille.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_DoubleTrouble",
+      "name_vi": "Cặp Đôi Hoàn Cảnh",
+      "tier": "gold",
+      "description": "Khi triển khai đúng 2 bản sao của một tướng, cả 2 tướng đó được tăng 30% SMCK & SMPT, và 30 Giáp & Kháng Phép. Khi ghép tướng 3 sao, nhận 1 bản sao 2 sao.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/twins2.jpg"
+    },
+    {
+      "key": "DA_Dummify",
+      "name_vi": "Hình Nhân Hóa",
+      "tier": "silver",
+      "description": "Mất đi tất cả tướng trên bàn đấu và hàng chờ của bạn. Nhận 1 Hình Nhân mang 60% tổng máu của tất cả các tướng đó. Hình Nhân nhận thêm 1150 Máu mỗi giai đoạn. Nhận ngẫu nhiên 1 tướng 2 vàng 2 sao không phải đỡ đòn.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/dummify.jpg"
+    },
+    {
+      "key": "DA_DuoQueue",
+      "name_vi": "Hàng Chờ Đấu Đôi",
+      "tier": "gold",
+      "description": "Nhận 2 tướng 5 vàng ngẫu nhiên và 2 bản sao của một trang bị thành phần ngẫu nhiên.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/duo-queue.jpg"
+    },
+    {
+      "key": "DA_DuplicatorDeal",
+      "name_vi": "Ưu Đãi Nhân Bản",
+      "tier": "prismatic",
+      "description": "Nhận 3 Máy Sao Chép Tướng. Bạn không thể nâng tướng lên 3 sao nữa.",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_EarlyLearnings",
+      "name_vi": "Bài Học Sơ Khai",
+      "tier": "gold",
+      "description": "Đội của bạn nhận 3% Sức Mạnh Công Kích & Sức Mạnh Phép Thuật. Lượng này sẽ tăng thêm 1% sau mỗi giao tranh người chơi. Tướng 1 vàng nhận gấp đôi.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/early-learnings.jpg"
+    },
+    {
+      "key": "DA_ElectrochargeI",
+      "name_vi": "Tụ Điện",
+      "tier": "silver",
+      "description": "Mỗi khi đồng minh nhận 4 đòn đánh, họ sẽ gây 25 - 80 (dựa trên Giai Đoạn hiện tại) sát thương phép lên kẻ địch gần đó (1 giây hồi chiêu).",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/electrocharge1.jpg"
+    },
+    {
+      "key": "DA_ElectrochargeII",
+      "name_vi": "Tụ Điện II",
+      "tier": "gold",
+      "description": "Mỗi khi đồng minh nhận 4 đòn đánh, họ sẽ gây 55 - 110 (dựa trên Giai Đoạn hiện tại) sát thương phép lên kẻ địch gần đó (1 giây hồi chiêu).",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/electrocharge2.jpg"
+    },
+    {
+      "key": "DA_Elise19_HeroAugment",
+      "name_vi": "Vết Cắn",
+      "tier": "silver",
+      "description": "Nhận 1 Elise. Elise mạnh nhất của bạn trở thành một Sát Thủ Phép với cú cắn có thể tái thi triển lên kẻ địch thấp Máu mỗi khi hạ gục mục tiêu.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_EpicRolldown",
+      "name_vi": "Xúc Xắc Hoành Tráng",
+      "tier": "gold",
+      "description": "Khi đạt Cấp 8, nhận 20 lượt đổi Cửa Hàng.\n\nGiải Vô Địch Runeterra Tái Hợp, 2023",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/epic-rolldown.jpg"
+    },
+    {
+      "key": "DA_Epoch",
+      "name_vi": "Kỷ Nguyên",
+      "tier": "gold",
+      "description": "Ngay lập tức, và khi bắt đầu mỗi giai đoạn, nhận 4 XP và 2 lượt đổi miễn phí.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/epoch.jpg"
+    },
+    {
+      "key": "DA_EpochPlus",
+      "name_vi": "Kỷ Nguyên+",
+      "tier": "gold",
+      "description": "Ngay lập tức, và khi bắt đầu mỗi giai đoạn, nhận 8 XP và 2 lượt đổi miễn phí.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/epoch.jpg"
+    },
+    {
+      "key": "DA_ExclusiveCustomization",
+      "name_vi": "Lựa Chọn Độc Quyền",
+      "tier": "gold",
+      "description": "Nhận 1 Rương Trang Bị May Mắn, 1 Nam Châm Ma Thuật và 7 vàng.",
+      "op_tier": "OP",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/exclusive-customization.jpg"
+    },
+    {
+      "key": "DA_ExpectedUnexpectedness",
+      "name_vi": "Kỳ Vọng Bất Ngờ",
+      "tier": "prismatic",
+      "description": "Ngay bây giờ và khi bắt đầu 2 giai đoạn tiếp theo, đổ 3 xúc xắc. Nhận nhiều loại phần thưởng dựa trên tổng số đổ được.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/expected-unexpectedness.jpg"
+    },
+    {
+      "key": "DA_Expedition",
+      "name_vi": "Cuộc Viễn Chinh",
+      "tier": "silver",
+      "description": "Khi bắt đầu mỗi vòng đấu, mất đi vị tướng ở ô ngoài cùng bên phải hàng dự bị. Sau khi tổng giá tướng mất đi theo cách này là 33 vàng, nhận một phần thưởng mạnh mẽ. Nhận ngay 1 tướng 3 vàng.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/expedition.jpg"
+    },
+    {
+      "key": "DA_ExtraBuckles",
+      "name_vi": "Khóa Dự Phòng",
+      "tier": "silver",
+      "description": "Nhận 1 Đai Khổng Lồ. Sau khi các tướng của bạn chịu 75000 sát thương, nhận thêm 2 Đai Khổng Lồ.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/extra-buckles.jpg"
+    },
+    {
+      "key": "DA_FeelingLucky",
+      "name_vi": "Cảm Thấy May Mắn",
+      "tier": "silver",
+      "description": "Nhận 12 vàng, sau đó tung đồng xu. Nếu ra mặt ngửa, nhận thêm 4 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/feeling-lucky.jpg"
+    },
+    {
+      "key": "DA_FeelingLuckyPlus",
+      "name_vi": "Cảm Thấy May Mắn+",
+      "tier": "silver",
+      "description": "Nhận 18 vàng, sau đó tung đồng xu. Nếu ra mặt ngửa, nhận thêm 6 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/feeling-lucky.jpg"
+    },
+    {
+      "key": "DA_FighterApprentice",
+      "name_vi": "Đấu Sĩ Tập Sự",
+      "tier": "silver",
+      "description": "Nhận Găng Đấu Tập. Sau 3 giao tranh người chơi, nhận 1 Giáp Lưới.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_FighterFlight",
+      "name_vi": "Phi Đội Đấu Sĩ",
+      "tier": "silver",
+      "description": "Tướng Đấu Sĩ và Sát Thủ của bạn di chuyển nhanh hơn và nhận 10% Tốc Độ Đánh. Các hiệu ứng thưởng này được nhân đôi khi còn dưới 50% Máu.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_FighterFlightII",
+      "name_vi": "Phi Đội Đấu Sĩ II",
+      "tier": "gold",
+      "description": "Các Đấu Sĩ và Sát Thủ của bạn di chuyển nhanh hơn và nhận thêm 18% Tốc Độ Đánh. Những chỉ số cộng thêm này được nhân đôi khi dưới 50% Máu.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_FindYourCenter",
+      "name_vi": "Tiền Vệ Trung Tâm",
+      "tier": "silver",
+      "description": "Tướng bắt đầu giao tranh ở chính giữa hàng trên sẽ được nhận 15% Khuếch Đại Sát Thương và 25% Máu tối đa.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/find-your-center.jpg"
+    },
+    {
+      "key": "DA_Flexible",
+      "name_vi": "Linh Hoạt",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn ngẫu nhiên. Khi bắt đầu mỗi Giai Đoạn, nhận 1 Ấn ngẫu nhiên. Đội của bạn nhận 18 Máu với mỗi Ấn mà họ đang mang.",
+      "op_tier": "C",
+      "image_url": "https://tft-api.op.gg/api/v3/meta/augment-icons/DA_Flexible.png"
+    },
+    {
+      "key": "DA_FlowingTears",
+      "name_vi": "Lệ Lưu Ly",
+      "tier": "silver",
+      "description": "Nhận 1 Nước Mắt Nữ Thần. Sau khi các tướng của bạn tiêu tốn 7000 Năng Lượng, nhận thêm 2 Nước Mắt Nữ Thần.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/flowing-tears.jpg"
+    },
+    {
+      "key": "DA_FocusedFire",
+      "name_vi": "Tập Trung Hỏa Lực",
+      "tier": "silver",
+      "description": "Đội của bạn nhận thêm 10% Sức Mạnh Công Kích. Cứ mỗi 5 giây, họ nhận thêm 4% nữa.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/focused-fire.jpg"
+    },
+    {
+      "key": "DA_ForgeAFriend",
+      "name_vi": "Chế Tạo Bằng Hữu",
+      "tier": "silver",
+      "description": "Tướng 1 vàng tiếp theo bạn mua được nâng lên 3 sao. Nhận 5 vàng.",
+      "op_tier": "C",
+      "image_url": "https://tft-api.op.gg/api/v3/meta/augment-icons/DA_ForgeAFriend.png"
+    },
+    {
+      "key": "DA_ForgedInStrength",
+      "name_vi": "Tôi Luyện Sức Mạnh",
+      "tier": "prismatic",
+      "description": "Nhận 1 Tạo Tác ngẫu nhiên. Khi bạn xuống dưới 35 Máu, nhận thêm 1 Tạo Tác ngẫu nhiên, 1 trang bị hoàn chỉnh ngẫu nhiên, và 3 trang bị thành phần ngẫu nhiên.\n\nGiải Vô Địch Remix Rumble, 2023",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/forged-in-strength.jpg"
+    },
+    {
+      "key": "DA_FourFourTime",
+      "name_vi": "Nhịp 4/4",
+      "tier": "silver",
+      "description": "Nhận 4 vàng, 4 Máu Người Chơi, và 4 lượt đổi ngay bây giờ, cùng 1 tướng 4 vàng ngẫu nhiên trong 4 vòng đấu.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_FrontlineFoundation",
+      "name_vi": "Củng Cố Tuyến Trước",
+      "tier": "gold",
+      "description": "Nhận 1 tướng Đỡ Đòn 1 vàng 2 sao và 1 Ấn phù hợp với hệ của tướng đó.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/frontline-foundation.jpg"
+    },
+    {
+      "key": "DA_FutureFocused",
+      "name_vi": "Định Hướng Tương Lai",
+      "tier": "silver",
+      "description": "Linh Thú của bạn mất 20 Máu, nhưng sau 5 giao tranh người chơi, nhận 3 tướng 4 vàng và 5 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/future-focused.jpg"
+    },
+    {
+      "key": "DA_GainGold",
+      "name_vi": "Nhận 21 Vàng",
+      "tier": "gold",
+      "description": "Nhận 21 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gain21-gold.jpg"
+    },
+    {
+      "key": "DA_GainGoldPlus",
+      "name_vi": "Nhận 28 Vàng",
+      "tier": "gold",
+      "description": "Nhận 28 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gain21-gold.jpg"
+    },
+    {
+      "key": "DA_KnowledgeDownloadII",
+      "name_vi": "Tải Xuống Tri Thức II",
+      "tier": "gold",
+      "description": "Nhận 30 XP.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_GiantAndMighty",
+      "name_vi": "To Lớn & Mạnh Mẽ",
+      "tier": "prismatic",
+      "description": "Đội của bạn hóa lớn, được tăng 225 Máu và 10% Máu tối đa.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/giantand-mighty.jpg"
+    },
+    {
+      "key": "DA_GildedSteel",
+      "name_vi": "Thép Mạ Vàng",
+      "tier": "gold",
+      "description": "Nhận 2 tướng 5 vàng. Nếu bạn triển khai ít nhất 1 tướng 5 vàng, các tướng từ 1 đến 4 vàng của bạn nhận được 8% Chống Chịu.\n\nTactician’s Crown K.O. Đại Chiến Anh Hùng, 2025",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gilded-steel.jpg"
+    },
+    {
+      "key": "DA_GlassCannon_Gold",
+      "name_vi": "Lấy Công Bù Thủ II",
+      "tier": "gold",
+      "description": "Đồng minh bắt đầu giao tranh ở hàng sau sẽ khởi đầu với 80% Máu nhưng được tăng 25% Khuếch Đại Sát Thương.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/glass-cannon-ii.jpg"
+    },
+    {
+      "key": "DA_GlassCannon_Silver",
+      "name_vi": "Lấy Công Bù Thủ",
+      "tier": "silver",
+      "description": "Đồng minh bắt đầu giao tranh ở hàng sau sẽ khởi đầu với 80% Máu nhưng được tăng 16% Khuếch Đại Sát Thương.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/glass-cannon-i.jpg"
+    },
+    {
+      "key": "DA_Glitterbomb19_RerollExe",
+      "name_vi": "đổi_tướng.exe",
+      "tier": "gold",
+      "description": "Khi bắt đầu mỗi giai đoạn, bao gồm cả giai đoạn này, nhận 2 lượt đổi miễn phí, cộng thêm 1 cho mỗi 250 Hyperpop Phấn Khích bạn có. Nhận 1 Ziggs 2 sao.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_GoldDestiny",
+      "name_vi": "Vận Mệnh Vàng",
+      "tier": "gold",
+      "description": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên và 3 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold-destiny.jpg"
+    },
+    {
+      "key": "DA_GoldDestinyPlus",
+      "name_vi": "Vận Mệnh Vàng+",
+      "tier": "gold",
+      "description": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên và 5 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold-destiny.jpg"
+    },
+    {
+      "key": "DA_GoldenEgg",
+      "name_vi": "Rồng Đẻ Trứng Vàng",
+      "tier": "prismatic",
+      "description": "Nhận 1 trứng vàng nở ra sau 11 vòng đấu, cho lượng lớn báu vật. Chiến thắng vòng giao tranh người chơi sẽ đẩy nhanh thời gian nở trứng thêm 1 vòng đấu.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/the-golden-egg.jpg"
+    },
+    {
+      "key": "DA_GoldenGamble",
+      "name_vi": "Ván Cược Hoàng Kim",
+      "tier": "prismatic",
+      "description": "Nhận 2 vàng và tung đồng xu. Nếu ra mặt ngửa, nhận 1 Rương Trang Bị Ánh Sáng May Mắn. Nếu ra mặt sấp, nhận 2 Gói Trang Bị Hoàn Chỉnh.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/golden-gamble.jpg"
+    },
+    {
+      "key": "DA_GoldenGamblePlus",
+      "name_vi": "Ván Cược Hoàng Kim+",
+      "tier": "prismatic",
+      "description": "Nhận 3 vàng và tung đồng xu. Nếu ra mặt ngửa, nhận 1 Rương Trang Bị Ánh Sáng May Mắn. Nếu ra mặt sấp, nhận 2 Gói Trang Bị Hoàn Chỉnh.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/golden-gamble.jpg"
+    },
+    {
+      "key": "DA_GoldenGamblePlusPlus",
+      "name_vi": "Ván Cược Hoàng Kim++",
+      "tier": "prismatic",
+      "description": "Nhận 6 vàng và tung đồng xu. Nếu ra mặt ngửa, nhận 1 Rương Trang Bị Ánh Sáng May Mắn. Nếu ra mặt sấp, nhận 2 Gói Trang Bị Hoàn Chỉnh.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/golden-gamble.jpg"
+    },
+    {
+      "key": "DA_GoodFOURtune",
+      "name_vi": "May Mắn Nhân Bốn",
+      "tier": "gold",
+      "description": "Mở một cửa hàng gồm các tướng 4 vàng 2 sao. Bạn chỉ có thể mua 1. Nhận 16 vàng.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_GoodForSomethingI",
+      "name_vi": "Được Cái Này Mất Cái Kia",
+      "tier": "silver",
+      "description": "Tướng không mang trang bị có 45% xác suất rơi ra 1 vàng khi hy sinh.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/good-for-something.jpg"
+    },
+    {
+      "key": "DA_GroupHugI",
+      "name_vi": "Ôm Tập Thể",
+      "tier": "silver",
+      "description": "Bắt đầu giao tranh: Đồng minh sẽ tăng cho các đồng minh liền kề khác 7 Giáp và Kháng Phép. Hiệu ứng này có thể cộng dồn.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/group-hug1.jpg"
+    },
+    {
+      "key": "DA_GroupHugII",
+      "name_vi": "Ôm Tập Thể II",
+      "tier": "gold",
+      "description": "Bắt đầu giao tranh: Đồng minh sẽ tăng cho các đồng minh liền kề khác 10 Giáp và Kháng Phép. Hiệu ứng này có thể cộng dồn.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/group-hug2.jpg"
+    },
+    {
+      "key": "DA_HardBargain",
+      "name_vi": "Thương Vụ Khó Xơi",
+      "tier": "gold",
+      "description": "Bạn không thể chọn phần thưởng trong Vòng Đi Chợ. Nhận thêm 6 máu người chơi và 8 vàng mỗi vòng đi chợ.\nKhi bạn không chọn Phần Thưởng Ở Vòng Đi Chợ, bạn sẽ được trao 1 tướng chưa có người chọn cùng trang bị đi kèm.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/hard-bargain.jpg"
+    },
+    {
+      "key": "DA_HealingOrbsI",
+      "name_vi": "Cầu Hồi Phục",
+      "tier": "silver",
+      "description": "Khi 1 kẻ địch bị hạ gục, 1 đồng minh gần đó sẽ được hồi 250 Máu.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/healing-orbs-i.jpg"
+    },
+    {
+      "key": "DA_HealingOrbsII",
+      "name_vi": "Cầu Hồi Phục II",
+      "tier": "gold",
+      "description": "Khi 1 kẻ địch bị hạ gục, 1 đồng minh gần đó sẽ được hồi 575 Máu.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/healing-orbs-ii.jpg"
+    },
+    {
+      "key": "DA_HeartOfSteel",
+      "name_vi": "Trái Tim Sắt Đá",
+      "tier": "gold",
+      "description": "Nhận 1 Trái Tim Kiên Định. Mỗi 10 giây mà chủ sở hữu sống sót trong giao tranh, Trái Tim Kiên Định nhận thêm vĩnh viễn 18 Máu tối đa.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/heartof-steel.jpg"
+    },
+    {
+      "key": "DA_Heavenscale19_TheImmortalJourney",
+      "name_vi": "Hành Trình Bất Tử",
+      "tier": "prismatic",
+      "description": "Nhận 1 Xayah, 1 Ngọn Giáo Shojin và 10 vàng.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_HedgeFund",
+      "name_vi": "Quỹ Phòng Hộ",
+      "tier": "prismatic",
+      "description": "Nhận 22 vàng. Lợi tức tối đa của bạn tăng lên thành 10.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/hedge-fund.jpg"
+    },
+    {
+      "key": "DA_HeroicGrabBag",
+      "name_vi": "Túi Đồ Siêu Hùng",
+      "tier": "gold",
+      "description": "Nhận 2 Máy Sao Chép Tướng Cỡ Nhỏ. Nhận 6 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/heroic-grab-bag.jpg"
+    },
+    {
+      "key": "DA_HeroicGrabBagPlus",
+      "name_vi": "Túi Đồ Siêu Hùng+",
+      "tier": "gold",
+      "description": "Nhận 2 Máy Sao Chép Tướng Cỡ Nhỏ. Nhận 8 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/heroic-grab-bag-plus.jpg"
+    },
+    {
+      "key": "DA_HeroicGrabBagPlusPlus",
+      "name_vi": "Túi Đồ Siêu Hùng++",
+      "tier": "gold",
+      "description": "Nhận 2 Máy Sao Chép Tướng Cỡ Nhỏ. Nhận 14 vàng.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/heroic-grab-bag-plus.jpg"
+    },
+    {
+      "key": "DA_HoldTheLine",
+      "name_vi": "Giữ Vững Hàng Ngũ",
+      "tier": "prismatic",
+      "description": "Các đồng minh ở 2 hàng sau nhận 11% Sức Mạnh Phép Thuật và 11% Sức Mạnh Công Kích với mỗi đồng minh bắt đầu giao tranh ở hàng trên.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/holdthe-line.jpg"
+    },
+    {
+      "key": "DA_Hustler",
+      "name_vi": "Sống Vội",
+      "tier": "gold",
+      "description": "Bạn không còn lợi tức, nhưng sẽ nhận 3 vàng khi bắt đầu mỗi vòng giao tranh người chơi. Nhận ngay 3 vàng.\n\nLợi tức là lượng vàng bạn nhận được thêm từ mỗi 10 vàng bạn giữ lại.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/hyper-roll.jpg"
+    },
+    {
+      "key": "DA_InfinityProtection",
+      "name_vi": "Bảo Hộ Vô Tận",
+      "tier": "gold",
+      "description": "Nhận ngay 5 vàng. Tại Vòng 3-7, nhận 1 Tam Luyện Kiếm. Tam Luyện Kiếm trao cho các đồng minh cùng hàng một lá chắn bằng 15% Máu.\n\nGiải Vô Địch Quái Vật Tấn Công, 2023",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/infinity-protection.jpg"
+    },
+    {
+      "key": "DA_InvestedPlus",
+      "name_vi": "Đầu Tư+",
+      "tier": "prismatic",
+      "description": "Nhận 26 vàng. Khi bắt đầu mỗi vòng đấu, nhận 1 lượt làm mới Cửa Hàng với mỗi 10 vàng vượt hơn 50 (tối đa 80 vàng).",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/invested-plus.jpg"
+    },
+    {
+      "key": "DA_InvestedPlusPlus",
+      "name_vi": "Đầu Tư++",
+      "tier": "prismatic",
+      "description": "Nhận 45 vàng. Khi bắt đầu mỗi vòng đấu, nhận 1 lượt làm mới Cửa Hàng với mỗi 10 vàng vượt hơn 50 (tối đa 80 vàng).",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/invested-plus.jpg"
+    },
+    {
+      "key": "DA_InvestmentStrategy",
+      "name_vi": "Chiến Thuật Đầu Tư II",
+      "tier": "prismatic",
+      "description": "Tướng của bạn nhận thêm vĩnh viễn 10 máu tối đa với mỗi vàng lợi tức bạn kiếm được. Lợi tức tối đa của bạn được tăng thêm 2. Nhận ngay 6 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/investment-strategy-ii.jpg"
+    },
+    {
+      "key": "DA_InvestmentStrategyI",
+      "name_vi": "Chiến Thuật Đầu Tư",
+      "tier": "gold",
+      "description": "Tướng của bạn nhận thêm vĩnh viễn 8 máu tối đa với mỗi vàng lợi tức bạn kiếm được. Nhận ngay 3 vàng.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/investment-strategy-i.jpg"
+    },
+    {
+      "key": "DA_IonicSpark19_ForeverBurningBrighter",
+      "name_vi": "Mãi Mãi Cháy Sáng",
+      "tier": "gold",
+      "description": "Các tướng Ionic Spark của bạn nhận 5% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật, tăng vĩnh viễn thêm 1% với mỗi 50 món quà từ người hâm mộ. Nhận 1 Elise, 1 Yunara và 1 Annie.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_IonicSpark19_LightUpTheSky",
+      "name_vi": "Thắp Sáng Bầu Trời",
+      "tier": "gold",
+      "description": "Sau mỗi 3 giây, 3 kẻ địch có Máu cao nhất chịu sát thương phép bằng 5% Máu tối đa + 1% với mỗi tướng Ionic Spark bạn đang triển khai. Nhận 1 Elise, 1 Yunara và 1 Annie.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_IonicSpark19_OurHeartsAligned",
+      "name_vi": "Trái Tim Hòa Nhịp",
+      "tier": "gold",
+      "description": "Mỗi khi các tướng Ionic Spark tiêu hao tổng cộng 650 Năng Lượng, họ nhận được Lá Chắn bằng 10% Máu tối đa trong 6 giây. Nhận 1 Elise, 1 Yunara và 1 Annie.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_IronAssets",
+      "name_vi": "Kho Báu Sắt",
+      "tier": "silver",
+      "description": "Nhận 1 gói trang bị thành phần và 3 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/iron-assets.jpg"
+    },
+    {
+      "key": "DA_ItemGrabBag",
+      "name_vi": "Tiếp Tế Trang Bị",
+      "tier": "silver",
+      "description": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/item-grab-bag1.jpg"
+    },
+    {
+      "key": "DA_ItsMeBaby",
+      "name_vi": "Là Ta Đây",
+      "tier": "gold",
+      "description": "Nhận 1 ô vô địch ở góc dưới bên phải. Tướng bên trong nhận 15% Khuếch Đại Sát Thương và 15% Tốc Độ Đánh, đồng thời rơi ra 1 vàng mỗi 5 lần tham gia hạ gục.\n\nTactician's Crown Truyền Thuyết & Huyền Thoại, 2026",
+      "op_tier": "OP",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/its-me-baby.jpg"
+    },
+    {
+      "key": "DA_Jazz19_DigOnThis",
+      "name_vi": "Tận Hưởng Nào",
+      "tier": "gold",
+      "description": "Các tướng Jazz của bạn nhận thêm 150% Máu và Khuếch Đại Sát Thương từ tộc/hệ Jazz. Nhận 1 Lucian và 1 Galio.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_KDA19_RunningWild",
+      "name_vi": "Tả Xung Hữu Đột",
+      "tier": "gold",
+      "description": "Khi Bắt Đầu Giao Tranh, 2 tướng K/DA mạnh nhất không có 3 trang bị của bạn sẽ nhận một trang bị khuyên dùng tạm thời và 30 Máu. Nhận 1 Neeko và 1 Lillia.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_KDA19_StarPower",
+      "name_vi": "Sức Mạnh Siêu Sao",
+      "tier": "gold",
+      "description": "Khi bạn nâng 1 tướng K/DA lên 2 sao, nhận miễn phí 1 tướng K/DA. Nhận 1 Lillia và 1 Neeko.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_Kennen19_HeroAugment",
+      "name_vi": "Anh Chàng Sấm Sét",
+      "tier": "silver",
+      "description": "Nhận 1 Kennen. Kennen mạnh nhất của bạn trở thành Sát Thủ Phép, được cộng thêm vĩnh viễn Sát Thương Chuẩn vào kỹ năng của hắn khi hạ gục.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_KickStart",
+      "name_vi": "Khởi Động Nhanh",
+      "tier": "silver",
+      "description": "Nhận 1 tướng 2 vàng 2 sao ngẫu nhiên và 1 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/kick-start.jpg"
+    },
+    {
+      "key": "DA_Kingslayer",
+      "name_vi": "Đồ Vương",
+      "tier": "silver",
+      "description": "Sau khi thắng giao tranh người chơi, nhận 1 vàng. Nếu đối thủ có nhiều máu hơn bạn, thay vào đó nhận 6 Vàng. Nhận 1 vàng.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/kingslayer.jpg"
+    },
+    {
+      "key": "DA_KnowledgeDownload",
+      "name_vi": "Tải Xuống Tri Thức",
+      "tier": "silver",
+      "description": "Nhận 20 XP.",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_LateGameScaling",
+      "name_vi": "Thăng Tiến Cuối Trận",
+      "tier": "gold",
+      "description": "Nhận 2 XP khi bắt đầu vòng giao tranh người chơi. Các tướng 5 vàng của bạn nhận thêm 12% Máu và 12% Tốc Độ Đánh.\n\nTactician's Crown Thành Phố Công Nghệ, 2025",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/late-game-scaling.jpg"
+    },
+    {
+      "key": "DA_LateGameSpecialist",
+      "name_vi": "Hướng Đến Hồi Kết",
+      "tier": "silver",
+      "description": "Khi bạn đạt Cấp 9, nhận 27 vàng.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/late-game-specialist.jpg"
+    },
+    {
+      "key": "DA_LatentForge",
+      "name_vi": "Lò Rèn Tiềm Ẩn",
+      "tier": "silver",
+      "description": "Sau 8 giao tranh với người chơi, nhận 1 Gói Trang Bị Tạo Tác.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/long-time-crafting.jpg"
+    },
+    {
+      "key": "DA_LegionOfThrees",
+      "name_vi": "Quân Đoàn 3 Sao",
+      "tier": "gold",
+      "description": "Nhận 1 Ấn ngẫu nhiên. Các tướng 3 vàng của bạn và mọi đồng minh được trang bị Ấn nhận 150 Máu và 12% Tốc Độ Đánh.\n\nGiải Vô Địch Ngày Phán Quyết, 2021",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/legion-of-threes.jpg"
+    },
+    {
+      "key": "DA_LevelUp",
+      "name_vi": "Thăng Cấp!",
+      "tier": "prismatic",
+      "description": "Khi bạn mua XP, nhận thêm 2 XP. Ngay lập tức nhận 10 XP.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/max-level10.jpg"
+    },
+    {
+      "key": "DA_Lillia19_HeroAugment",
+      "name_vi": "Nhảy Múa Tung Tăng",
+      "tier": "silver",
+      "description": "Nhận 1 Lillia. Lillia mạnh nhất của bạn trở thành Đấu Sĩ Phép, tung tăng khắp bàn đấu và gây sát thương phép cộng dồn theo thời gian.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_LivingForge",
+      "name_vi": "Chế Tạo Tại Chỗ",
+      "tier": "prismatic",
+      "description": "Nhận 1 Gói Trang Bị Tạo Tác ngay lập tức và sau mỗi 10 giao tranh người chơi.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/living-forge.jpg"
+    },
+    {
+      "key": "DA_LuckyGloves",
+      "name_vi": "Đo Ni Đóng Giày",
+      "tier": "prismatic",
+      "description": "Găng Đạo Tặc sẽ luôn cho tướng của bạn những trang bị lý tưởng. Nhận 2 Găng Đấu Tập và 4 vàng.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/lucky-gloves.jpg"
+    },
+    {
+      "key": "DA_LuckyGlovesPlus",
+      "name_vi": "Đo Ni Đóng Giày+",
+      "tier": "prismatic",
+      "description": "Găng Đạo Tặc sẽ luôn cho tướng của bạn những trang bị lý tưởng. Nhận ngay 2 Găng Đấu Tập, nhận thêm 1 găng sau 4 giao tranh người chơi.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/lucky-gloves.jpg"
+    },
+    {
+      "key": "DA_LuxurySubscription",
+      "name_vi": "Gói Đăng Ký Hạng Sang",
+      "tier": "prismatic",
+      "description": "Nhận 1 gói quà chứa 1 tướng 5 vàng, 1 tướng 1 vàng 2 sao và 5 vàng.\n\nKhi bắt đầu 2 giai đoạn tiếp theo, nhận gói quà này một lần nữa.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/luxury-subscription.jpg"
+    },
+    {
+      "key": "DA_MadScience",
+      "name_vi": "Khoa Học Điên Rồ",
+      "tier": "prismatic",
+      "description": "Mỗi đồng minh ngẫu nhiên trở thành khổng lồ hoặc tí hon.\n\nĐơn vị khổng lồ nhận 12% Máu tối đa cũng như 20% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Đơn vị tí hon nhận 11% Chống Chịu và 20% Tốc Độ Đánh",
+      "op_tier": "OP",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_MagicRoll",
+      "name_vi": "Xúc Xắc Ma Pháp",
+      "tier": "gold",
+      "description": "Đổ 3 xúc xắc. Nhận nhiều loại phần thưởng dựa trên tổng số đã đổ được.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/a-magic-roll.jpg"
+    },
+    {
+      "key": "DA_MakeshiftArmorI",
+      "name_vi": "Giáp Tự Chế",
+      "tier": "silver",
+      "description": "Các tướng không mang trang bị nhận 30 Giáp và Kháng Phép.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/makeshift-armor1.jpg"
+    },
+    {
+      "key": "DA_MakeshiftArmorII",
+      "name_vi": "Giáp Tự Chế II",
+      "tier": "gold",
+      "description": "Các tướng không mang trang bị nhận 50 Giáp và Kháng Phép.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/makeshift-armor2.jpg"
+    },
+    {
+      "key": "DA_MarksmanApprentice",
+      "name_vi": "Xạ Thủ Tập Sự",
+      "tier": "silver",
+      "description": "Nhận 1 Cung Gỗ. Sau 3 giao tranh người chơi, nhận 1 Kiếm B.F.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_MaxBuild",
+      "name_vi": "Đội Hình Tối Ưu",
+      "tier": "gold",
+      "description": "Nhận 10 lượt đổi Cửa Hàng miễn phí. Khi bạn đạt cấp 9, nhận 3 lượt làm mới Cửa Hàng miễn phí và 1 Máy Sao Chép Tướng.\n\nGiải Vô Địch Thiên Hà, 2020",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/max-build.jpg"
+    },
+    {
+      "key": "DA_Min_Max",
+      "name_vi": "Tối Đa Hóa",
+      "tier": "prismatic",
+      "description": "Nhận 1 Nam Châm Hoàng Kim, 4 trang bị thành phần ngẫu nhiên và 4 vàng.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/min-max.jpg"
+    },
+    {
+      "key": "DA_MissedConnections",
+      "name_vi": "Kết Nối Gián Đoạn",
+      "tier": "silver",
+      "description": "Nhận 1 bản sao của mỗi tướng 1 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/missed-connections.jpg"
+    },
+    {
+      "key": "DA_MoneyHungryPlus",
+      "name_vi": "Cơn Khát Vàng+",
+      "tier": "gold",
+      "description": "Nhận 13 vàng ngay lập tức, sau đó nhận thêm 7 vàng vào khởi đầu mỗi giai đoạn. Nhặt vàng sẽ khiến Linh Thú của bạn to hơn.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/money-hungry-plus.jpg"
+    },
+    {
+      "key": "DA_MoneyHungry_NotBroken",
+      "name_vi": "Cơn Khát Vàng",
+      "tier": "gold",
+      "description": "Nhận 7 vàng ngay lập tức, sau đó nhận thêm 7 vàng vào khởi đầu mỗi giai đoạn. Nhặt vàng sẽ khiến Linh Thú của bạn to hơn.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/money-hungry.jpg"
+    },
+    {
+      "key": "DA_MoneyMonsoon",
+      "name_vi": "Bão Vàng",
+      "tier": "prismatic",
+      "description": "Nhận 7 vàng ngay bây giờ và mỗi vòng đấu cho đến hết trận.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/money-monsoon.jpg"
+    },
+    {
+      "key": "DA_NestingAnvils",
+      "name_vi": "Gói Trang Bị Bất Ngờ",
+      "tier": "prismatic",
+      "description": "Nhận 1 Gói Trang Bị Tạo Tác. Sau khi bạn mở nó, nhận 1 Gói Trang Bị Thành Phần. Sau khi bạn mở thứ đó, nhận 6 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/nesting-anvils.jpg"
+    },
+    {
+      "key": "DA_NestingAnvilsPlus",
+      "name_vi": "Gói Trang Bị Bất Ngờ+",
+      "tier": "prismatic",
+      "description": "Nhận 1 Gói Trang Bị Tạo Tác. Sau khi bạn mở nó, nhận 1 Gói Trang Bị Thành Phần. Sau khi bạn mở thứ đó, nhận 8 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/nesting-anvils.jpg"
+    },
+    {
+      "key": "DA_NoScoutNoPivot",
+      "name_vi": "NHẮM MẮT CHƠI BỪA",
+      "tier": "gold",
+      "description": "Các tướng tham gia giao tranh người chơi không thể được đưa về hàng chờ hoặc bán. Tướng của bạn nhận 1% Máu, 1% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật sau giao tranh người chơi.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/noscoutnopivot.jpg"
+    },
+    {
+      "key": "DA_Oceansong19_EconAugment",
+      "name_vi": "Kho Báu Được Khai Quật",
+      "tier": "prismatic",
+      "description": "Sau giao tranh người chơi, mỗi tướng Beach Pop khác nhau được cường hóa bởi một nhạc cụ Beach Pop có tỉ lệ tìm thấy báu vật! Nhận 1 Taric, 1 Zoe và 1 Renekton.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_Olaf19_HeroAugment",
+      "name_vi": "Rìu Khúc Tột Đỉnh",
+      "tier": "silver",
+      "description": "Nhận 1 Olaf. Olaf mạnh nhất của bạn trở thành Xạ Thủ Vật Lý đánh xa với Kỹ Năng đơn mục tiêu và mạnh dần lên sau mỗi lần tung chiêu.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_Omelas",
+      "name_vi": "Hình Nhân Hiến Tế",
+      "tier": "gold",
+      "description": "Nhận 1 Hình Nhân với 60% Chống Chịu. Khi nó còn sống, mọi sát thương các tướng của bạn phải gánh chịu sẽ được chuyển hướng sang hình nhân.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_OneBuffTwoBuff",
+      "name_vi": "Một Bùa, Hai Bùa",
+      "tier": "prismatic",
+      "description": "Nhận 1 Bùa Đỏ, 1 Bùa Xanh và 1 Máy Sao Chép Tướng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/one-buff-two-buff.jpg"
+    },
+    {
+      "key": "DA_OneTwoFive",
+      "name_vi": "Một, Hai, Năm!",
+      "tier": "silver",
+      "description": "Nhận 1 trang bị thành phần ngẫu nhiên, 2 vàng và 1 tướng 5 vàng ngẫu nhiên",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/one-two-five.jpg"
+    },
+    {
+      "key": "DA_OneTwosThree",
+      "name_vi": "Một, Hai, Ba",
+      "tier": "silver",
+      "description": "Nhận 2 tướng 1 vàng, 2 tướng 2 vàng và 1 tướng 3 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/one-twos-three.jpg"
+    },
+    {
+      "key": "DA_PandorasBench",
+      "name_vi": "Hàng Chờ Pandora",
+      "tier": "silver",
+      "description": "Ở đầu mỗi vòng đấu, các tướng ở 3 ô ngoài cùng bên phải hàng chờ sẽ được chuyển đổi thành tướng ngẫu nhiên cùng giá tiền. Nhận 1 vàng.",
+      "op_tier": "S",
+      "image_url": "https://tft-api.op.gg/api/v3/meta/augment-icons/DA_PandorasBench.png"
+    },
+    {
+      "key": "DA_PandorasBox",
+      "name_vi": "Hộp Pandora",
+      "tier": "prismatic",
+      "description": "Tất cả tướng trên sân đấu của bạn sẽ vĩnh viễn chuyển thành tướng ngẫu nhiên với giá cao hơn 1 bậc (tối đa 5). Sau đó rèn lại tất cả trang bị của bạn, nhận 1 nâng cấp vàng ngẫu nhiên và nhận 1 trang bị hoàn chỉnh ngẫu nhiên.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_PandorasItemsI",
+      "name_vi": "Hộp Pandora",
+      "tier": "silver",
+      "description": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên.\n\nNhận 1 trang bị thành phần ngẫu nhiên.",
+      "op_tier": "OP",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/pandoras-items.jpg"
+    },
+    {
+      "key": "DA_PandorasItemsIII",
+      "name_vi": "Hộp Pandora III",
+      "tier": "prismatic",
+      "description": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên.\n\nNhận 1 trang bị Rực Rỡ.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/pandoras-radiant-box.jpg"
+    },
+    {
+      "key": "DA_PandorasItemsIIPlus",
+      "name_vi": "Trang Bị Pandora II+",
+      "tier": "gold",
+      "description": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên.\n\nNhận 2 trang bị thành phần ngẫu nhiên và 4 vàng.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/pandoras-items-ii-plus.jpg"
+    },
+    {
+      "key": "DA_PartialAscension",
+      "name_vi": "Bán Thăng Hoa",
+      "tier": "silver",
+      "description": "Sau 12 giây giao tranh, các tướng của bạn nhận thêm 20% Khuếch Đại Sát Thương.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/commander-partial-ascension.jpg"
+    },
+    {
+      "key": "DA_PatienceIsAVirtue",
+      "name_vi": "Kiên Nhẫn Là Một Đức Tính",
+      "tier": "silver",
+      "description": "Nhận ngay 5 lượt đổi lại. Mỗi vòng đấu, nhận 1 lượt đổi miễn phí nếu bạn không mua tướng ở vòng đấu trước.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/patience-is-a-virtue.jpg"
+    },
+    {
+      "key": "DA_PatientStudy",
+      "name_vi": "Kiên Nhẫn Học Tập",
+      "tier": "gold",
+      "description": "Sau giao tranh người chơi, nhận thêm 2 XP nếu bạn thắng hoặc 3 XP nếu bạn thua.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/learning-from-experience2.jpg"
+    },
+    {
+      "key": "DA_Pentakill19_GatheringStorm",
+      "name_vi": "Cuồng Phong Tích Tụ",
+      "tier": "gold",
+      "description": "Các tướng Pentakill của bạn nhận vĩnh viễn 8 Máu mỗi khi tộc/hệ Pentakill hành quyết một kẻ địch. Nhận 1 Olaf, 1 Gnar và 1 Karthus.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_Pilfer",
+      "name_vi": "Ăn Trộm",
+      "tier": "gold",
+      "description": "Mỗi vòng đấu, nhận 1 bản sao 1 sao của tướng đầu tiên bạn tiêu diệt ở vòng giao tranh trước. Lần đầu tiên bạn nhận được số lượng tướng trị giá 21 vàng theo cách này, nhận 1 Găng Đạo Tặc.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/pilfer.jpg"
+    },
+    {
+      "key": "DA_Pinata",
+      "name_vi": "Piñata",
+      "tier": "gold",
+      "description": "Nhận 1 Hình Nhân mang 3 Đai Khổng Lồ. Các hình nhân của bạn sẽ rơi ra 1 vàng với mỗi 700 sát thương gánh chịu.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_PlotArmor",
+      "name_vi": "Hào Quang Nhân Vật Chính",
+      "tier": "gold",
+      "description": "Đội của bạn nhận 10 Giáp và Kháng Phép. Sau khi còn dưới 50% Máu, tăng hiệu ứng này lên thành 40 cho đến hết giao tranh.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/plot-armor.jpg"
+    },
+    {
+      "key": "DA_PortableForge",
+      "name_vi": "Lò Rèn Thần Thoại",
+      "tier": "gold",
+      "description": "Chọn 1 trong 4 Tạo Tác. Tạo Tác là những trang bị mạnh mẽ hơn với hiệu ứng đặc biệt.",
+      "op_tier": "OP",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/portable-forge.jpg"
+    },
+    {
+      "key": "DA_PrismaticDestiny",
+      "name_vi": "Vận Mệnh Kim Cương",
+      "tier": "prismatic",
+      "description": "Nhận 1 Nâng Cấp Kim Cương ngẫu nhiên và 2 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic-destiny.jpg"
+    },
+    {
+      "key": "DA_PrismaticDestinyPlus",
+      "name_vi": "Vận Mệnh Kim Cương+",
+      "tier": "prismatic",
+      "description": "Nhận 1 Nâng Cấp Kim Cương ngẫu nhiên và 7 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic-destiny-plus.jpg"
+    },
+    {
+      "key": "DA_PrismaticTicket",
+      "name_vi": "Vé Kim Cương",
+      "tier": "prismatic",
+      "description": "Mỗi khi cửa hàng được đổi lại, bạn có 45% tỉ lệ nhận được thêm 1 lượt đổi miễn phí.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gacha-addict.jpg"
+    },
+    {
+      "key": "DA_PromisedProtection",
+      "name_vi": "Thệ Ước Bảo Hộ",
+      "tier": "gold",
+      "description": "Nhận 1 Lời Thề Hộ Vệ. Lời Thề Hộ Vệ cho chủ sở hữu thêm 20% Năng Lượng từ mọi nguồn và 175 Máu tối đa.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/promised-protection.jpg"
+    },
+    {
+      "key": "DA_QuickStreaks",
+      "name_vi": "Tích Chuỗi Nhanh",
+      "tier": "silver",
+      "description": "Bạn nhận được gấp đôi tiến trình chuỗi thắng và chuỗi thua. Nhận 2 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/quick-streaks.jpg"
+    },
+    {
+      "key": "DA_RadiantRascal",
+      "name_vi": "Quang Lân Tiểu Yêu",
+      "tier": "prismatic",
+      "description": "Nhận 1 trang bị Găng Đạo Tặc Ánh Sáng. Vật phẩm này sẽ lắp 2 trang bị Ánh Sáng ngẫu nhiên mỗi vòng đấu.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/roll-the-dice.jpg"
+    },
+    {
+      "key": "DA_RadiantRelic",
+      "name_vi": "Kho Thần Tích",
+      "tier": "prismatic",
+      "description": "Chọn 1 trong 5 Trang Bị Ánh Sáng. Nhận 1 Nam Châm Ma Thuật.",
+      "op_tier": "OP",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/radiant-relics.jpg"
+    },
+    {
+      "key": "DA_RanduinsOmenAugment",
+      "name_vi": "Khiên Băng Randuin",
+      "tier": "gold",
+      "description": "Nhận 1 Khiên Băng Randuin, trang bị trao 33 Giáp & Kháng Phép cho chủ sở hữu và đồng minh trong phạm vi 1 ô.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_Recombobulator",
+      "name_vi": "Xoay Bài Tự Động",
+      "tier": "silver",
+      "description": "Tất cả tướng trên sân đấu của bạn sẽ vĩnh viễn chuyển thành tướng ngẫu nhiên với giá cao hơn 1 bậc (tối đa 5). Nhận 2 Nam Châm Ma Thuật và 3 lượt đổi miễn phí.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/recombobulator.jpg"
+    },
+    {
+      "key": "DA_Renegade19_HighRolling",
+      "name_vi": "Đặt Cược Rủi Ro",
+      "tier": "gold",
+      "description": "Khi tướng Ngoại Đạo tiêu diệt kẻ địch, có cơ hội rớt ra báu vật, xác suất tăng theo Tỉ Lệ Chí Mạng. Giá trị của báu vật cũng có thể chí mạng, cho ra báu vật còn giá trị hơn. Nhận 1 Qiyana.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_Renekton19_HeroAugment",
+      "name_vi": "Cứu Hộ Sẵn Sàng",
+      "tier": "gold",
+      "description": "Nhận 1 Renekton. Renekton mạnh nhất của bạn trở thành một Đấu Sĩ Vật Lý, bắt đầu giao tranh bằng cách tắm nắng và sẽ lao vào hành động khi một đồng minh gặp nguy hiểm.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_Replication",
+      "name_vi": "Nhân Bản",
+      "tier": "gold",
+      "description": "Chọn 1 trong 3 trang bị thành phần. Trong 2 vòng đấu tiếp theo, nhận 1 bản sao của trang bị thành phần đó.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/replication.jpg"
+    },
+    {
+      "key": "DA_ReunionShowI",
+      "name_vi": "Chương Trình Đoàn Tụ",
+      "tier": "silver",
+      "description": "Nhận các tướng có tổng trị giá 10 vàng sở hữu chung một tộc/hệ.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_ReunionShowII",
+      "name_vi": "Chương Trình Đoàn Tụ II",
+      "tier": "gold",
+      "description": "Nhận số tướng trị giá 16 vàng, tất cả cùng chung một tộc/hệ.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_RollingForDays",
+      "name_vi": "Xúc Xắc Vô Tận",
+      "tier": "silver",
+      "description": "Nhận 10 lượt đổi Cửa Hàng miễn phí.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/commander-rolling-for-days.jpg"
+    },
+    {
+      "key": "DA_Royalties",
+      "name_vi": "Tiền Bản Quyền",
+      "tier": "prismatic",
+      "description": "Nhận 1 Vương Miện Chiến Thuật và 2 vàng. Mỗi vòng đấu cho đến hết trận, nhận 2 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_SalvageBin",
+      "name_vi": "Nhà Máy Tái Chế",
+      "tier": "gold",
+      "description": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên ngay lập tức, và 1 trang bị thành phần sau 8 vòng giao tranh người chơi. Bán tướng sẽ tách trang bị hoàn chỉnh của tướng đó ra thành trang bị thành phần (ngoại trừ các trang bị Chiến Thuật và Ấn).",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/salvage-bin.jpg"
+    },
+    {
+      "key": "DA_SalvageBinPlus",
+      "name_vi": "Nhà Máy Tái Chế+",
+      "tier": "gold",
+      "description": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên ngay lập tức, và 1 trang bị thành phần sau 4 vòng giao tranh người chơi. Bán tướng sẽ tách trang bị hoàn chỉnh của tướng đó ra thành trang bị thành phần (ngoại trừ các trang bị Chiến Thuật và Ấn).",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/salvage-bin.jpg"
+    },
+    {
+      "key": "DA_SeraphimsStaff",
+      "name_vi": "Trượng Đại Thiên Sứ",
+      "tier": "gold",
+      "description": "Nhận 1 Quyền Trượng Thiên Thần. Quyền Trượng Thiên Thần tăng thêm 2 Hồi Phục Năng Lượng nếu chủ sở hữu có 110% Sức Mạnh Phép Thuật trở lên.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/seraphims-staff.jpg"
+    },
+    {
+      "key": "DA_Sett19_HeroAugment",
+      "name_vi": "Cú Chốt",
+      "tier": "silver",
+      "description": "Nhận 1 Sett. Sett mạnh nhất của bạn trở thành Đấu Sĩ Vật Lý với một cú đấm có thể hành quyết kẻ địch, hất bay chúng đi.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_ShimmerscaleEssence",
+      "name_vi": "Tinh Túy Kim Long",
+      "tier": "prismatic",
+      "description": "Nhận 1 Kiếm Của Tay Bạc. Sau 6 giao tranh người chơi, nhận 1 Giáp Đại Hãn.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/shimmerscale-essence.jpg"
+    },
+    {
+      "key": "DA_ShoppingSpree",
+      "name_vi": "Tín Đồ Mua Sắm",
+      "tier": "prismatic",
+      "description": "Khi bạn thăng cấp, nhận số lượt đổi Cửa Hàng tương đương với cấp của bạn +1. Nhận 7 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/high-end-sector.jpg"
+    },
+    {
+      "key": "DA_SilverDestiny",
+      "name_vi": "Vận Mệnh Bạc",
+      "tier": "silver",
+      "description": "Nhận 1 Nâng Cấp Bạc và 2 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver-destiny.jpg"
+    },
+    {
+      "key": "DA_SilverDestinyPlus",
+      "name_vi": "Vận Mệnh Bạc+",
+      "tier": "silver",
+      "description": "Nhận 1 Nâng Cấp Bạc và 4 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver-destiny.jpg"
+    },
+    {
+      "key": "DA_SilverDestinyPlusPlus",
+      "name_vi": "Vận Mệnh Bạc++",
+      "tier": "silver",
+      "description": "Nhận 1 Nâng Cấp Bạc và 7 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver-destiny.jpg"
+    },
+    {
+      "key": "DA_SilverSpoon",
+      "name_vi": "Đặc Quyền Phú Gia",
+      "tier": "silver",
+      "description": "Nhận 10 XP.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver-spoon.jpg"
+    },
+    {
+      "key": "DA_Slammin",
+      "name_vi": "Hạ Đo Ván",
+      "tier": "gold",
+      "description": "Nhận 3 vàng. Sau mỗi giao tranh người chơi, nếu không có trang bị nào của bạn nằm ở hàng chờ (ngoài các trang bị tiêu thụ), nhận 2 XP.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/slammin.jpg"
+    },
+    {
+      "key": "DA_SlamminPlus",
+      "name_vi": "Hạ Đo Ván+",
+      "tier": "gold",
+      "description": "Nhận ngay 4 vàng và 10 XP. Sau mỗi giao tranh người chơi, nếu không có trang bị nào của bạn nằm ở hàng chờ (ngoài các trang bị tiêu thụ), nhận 2 XP.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/slammin.jpg"
+    },
+    {
+      "key": "DA_SliceOfLife",
+      "name_vi": "Chuyện Đời Thường",
+      "tier": "silver",
+      "description": "Hai lần mỗi giai đoạn, nhận 1 tướng ngẫu nhiên. Giá của tướng tăng theo Giai Đoạn. Hiệu ứng này kết thúc sau khi nhận được 1 tướng 5 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/sliceof-life.jpg"
+    },
+    {
+      "key": "DA_SlightlyMagicRoll",
+      "name_vi": "Quay Trúng Thưởng",
+      "tier": "silver",
+      "description": "Đổ 1 con xúc xắc. Nhận thưởng dựa trên số xúc xắc đổ ra.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/slightly-magic-roll.jpg"
+    },
+    {
+      "key": "DA_SmallGrabBag",
+      "name_vi": "Túi Đồ Cỡ Nhỏ",
+      "tier": "silver",
+      "description": "Nhận 2 trang bị thành phần ngẫu nhiên.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/small-grab-bag.jpg"
+    },
+    {
+      "key": "DA_SoloLeveling",
+      "name_vi": "Tôi Thăng Cấp Một Mình",
+      "tier": "gold",
+      "description": "Trong 5 giao tranh tiếp theo, bạn chỉ được triển khai 1 tướng, nhưng tướng đó sẽ được tăng mạnh chỉ số. Nhận 1 XP với mỗi mạng hạ gục tướng đó đạt được. Sau đó, nhận 2 trang bị thành phần.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/solo-leveling.jpg"
+    },
+    {
+      "key": "DA_SoloPlate",
+      "name_vi": "Khiên Đơn Đấu",
+      "tier": "gold",
+      "description": "Nhận 1 Thú Tượng Thạch Giáp. Các đồng minh mang Thú Tượng Thạch Giáp nhận 17% Máu tối đa nếu họ đứng một mình một hàng khi bắt đầu giao tranh.",
+      "op_tier": "OP",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/solo-plate.jpg"
+    },
+    {
+      "key": "DA_SoulAwakening",
+      "name_vi": "Thức Tỉnh Linh Hồn",
+      "tier": "prismatic",
+      "description": "Bắt đầu giao tranh: Đội của bạn nhận 1.5% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật mỗi giây trong 10 giây. Khi đạt cộng dồn tối đa, gây thêm 10% sát thương chuẩn.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/soul-awakening.jpg"
+    },
+    {
+      "key": "DA_SpeedyDoubleKill",
+      "name_vi": "Song Sát Tốc Hành",
+      "tier": "gold",
+      "description": "Nhận 1 Cuồng Đao Guinsoo. Sau khi 2 người chơi đã bị loại, nhận 40 vàng.\n\nGiải Vô Địch Định Mệnh, 2021",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/speedy-double-kill.jpg"
+    },
+    {
+      "key": "DA_SpiritOfRedemption",
+      "name_vi": "Linh Hồn Chuộc Tội",
+      "tier": "gold",
+      "description": "Nhận 1 Giáp Tâm Linh. Mỗi 5 giây, Giáp Tâm Linh hồi lại cho các đồng minh trong phạm vi 1 ô 8% Máu đã mất của họ.",
+      "op_tier": "OP",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/spirit-of-redemption.jpg"
+    },
+    {
+      "key": "DA_SpreadingRoots",
+      "name_vi": "Cắm Rễ Phân Tán",
+      "tier": "gold",
+      "description": "Nhận 1 Ấn ngẫu nhiên. Sau 3 giao tranh, nhận thêm 1 Ấn nữa.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/spreading-roots.jpg"
+    },
+    {
+      "key": "DA_SpreadingRootsPlus",
+      "name_vi": "Cắm Rễ Phân Tán+",
+      "tier": "gold",
+      "description": "Nhận 2 Ấn ngẫu nhiên và 2 vàng.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/spreading-roots.jpg"
+    },
+    {
+      "key": "DA_StaffSmith1",
+      "name_vi": "Thợ Rèn Gậy",
+      "tier": "silver",
+      "description": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên được ghép từ Gậy Quá Khổ.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_Staffsmith",
+      "name_vi": "Thợ Rèn Gậy II",
+      "tier": "gold",
+      "description": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên được ghép từ Gậy Quá Khổ ngay lập tức và sau 1 vòng đấu.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/staffsmith-ii.jpg"
+    },
+    {
+      "key": "DA_StarOfTheShow",
+      "name_vi": "Ngôi Sao Tâm Điểm",
+      "tier": "prismatic",
+      "description": "Nhận 1 tướng không phải Đỡ Đòn 1 vàng 2 sao và 1 Ấn của một trong các tộc/hệ của tướng đó. Tại Vòng 3-1, nhận thêm 6 bản sao của tướng đó.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_StatsOnStats",
+      "name_vi": "Chỉ Số Chồng Chỉ Số",
+      "tier": "silver",
+      "description": "Ngay lập tức và sau mỗi 5 vòng, nhận 2 vật phẩm tiêu thụ tăng chỉ số.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_StatsOnStatsII",
+      "name_vi": "Bội Thu Chỉ Số II",
+      "tier": "gold",
+      "description": "Ngay lập tức và sau mỗi 5 vòng, nhận 3 vật phẩm tiêu thụ tăng chỉ số.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_Steamroll",
+      "name_vi": "Giữ Nhịp",
+      "tier": "silver",
+      "description": "Sau khi thắng giao tranh người chơi, nhận một lượt đổi Cửa Hàng miễn phí.",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_SubmitToThePit",
+      "name_vi": "Quy Phục Đấu Trường",
+      "tier": "gold",
+      "description": "2 hàng trước của bạn và của đối thủ ở trong Hố Đấu. Đồng minh nhận 3% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật với mỗi giây họ đứng trong Hố Đấu.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/submittothe-pit.jpg"
+    },
+    {
+      "key": "DA_SweetTreats",
+      "name_vi": "Món Quà Ngọt Ngào",
+      "tier": "prismatic",
+      "description": "Nhận 1 gói Trang Bị Tạo Tác. Đội của bạn nhận 16 Máu với mỗi trang bị đang mang trên tướng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/sweet-treats.jpg"
+    },
+    {
+      "key": "DA_Swiftstriker19_DeathByAThousandCuts",
+      "name_vi": "Ngàn Nhát Cắt",
+      "tier": "gold",
+      "description": "Sau 250 và 1000 đòn đánh của Tốc Kích, nhận một Đe Trang Bị Hoàn Chỉnh và 12 Vàng. Nhận một Ziggs và một Yunara.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_SwordOverflow",
+      "name_vi": "Đam Mê Kiếm",
+      "tier": "prismatic",
+      "description": "Nhận 4 Kiếm BF. Kiếm BF của bạn sẽ cho +4% Tốc Độ Đánh.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/sword-overflow.jpg"
+    },
+    {
+      "key": "DA_SwordSmith1",
+      "name_vi": "Thợ Rèn Kiếm",
+      "tier": "silver",
+      "description": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên được ghép từ Kiếm B.F.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_Swordsmith",
+      "name_vi": "Thợ Rèn Kiếm II",
+      "tier": "gold",
+      "description": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên được ghép từ Kiếm B.F. ngay lập tức và sau 1 vòng đấu.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/swordsmith-ii.jpg"
+    },
+    {
+      "key": "DA_TacticiansKitchen",
+      "name_vi": "Linh Thú Vào Bếp",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn ngẫu nhiên. Sau 3 vòng đấu, nhận 1 Áo Choàng Chiến Thuật.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/tacticians-kitchen.jpg"
+    },
+    {
+      "key": "DA_TankApprentice",
+      "name_vi": "Đỡ Đòn Tập Sự",
+      "tier": "silver",
+      "description": "Nhận 1 Đai Khổng Lồ. Sau 3 giao tranh người chơi, nhận 1 Áo Choàng Bạc.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_TeamBuilding",
+      "name_vi": "Xây Dựng Đội Hình",
+      "tier": "silver",
+      "description": "Nhận 1 Máy Sao Chép Tướng Cỡ Nhỏ. Nhận thêm 1 Máy Sao Chép Tướng Cỡ Nhỏ nữa sau 5 vòng giao tranh người chơi.\n\nTrang bị này cho phép bạn sao chép 1 tướng 3 vàng trở xuống.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/army-building.jpg"
+    },
+    {
+      "key": "DA_ThatsThatEspresso",
+      "name_vi": "Espresso",
+      "tier": "gold",
+      "description": "Nhận 1 Cung Gỗ. Đội của bạn nhận thêm 10% Tốc Độ Đánh. Sau 12 giây giao tranh, tăng lượng này lên 30%.",
+      "op_tier": "OP",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_TheDrop",
+      "name_vi": "Cực Bốc",
+      "tier": "silver",
+      "description": "Sau 12 giây giao tranh, đội của bạn hồi máu bằng 12% Máu tối đa và kẻ địch chịu sát thương chuẩn bằng 8% Máu tối đa.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_TheDropGold",
+      "name_vi": "Cực Bốc II",
+      "tier": "gold",
+      "description": "Sau 12 giây giao tranh, đội của bạn hồi máu bằng 16% Máu tối đa và kẻ địch chịu sát thương chuẩn bằng 12% Máu tối đa.",
+      "op_tier": "OP",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_TheGoldenDragon",
+      "name_vi": "Kim Long",
+      "tier": "gold",
+      "description": "Nhận 1 Giáp Đại Hãn. Tướng sở hữu Giáp Đại Hãn chiếm +1 vị trí trong đội hình nhưng nhận thêm 600 Máu và 15% Chống Chịu.\n\nGiáp Đại Hãn này mang lại vàng và tăng sức mạnh chiến đấu.\nGiải Vô Địch Thế Giới Rồng, 2022",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/the-golden-dragon.jpg"
+    },
+    {
+      "key": "DA_TheTower",
+      "name_vi": "Tòa Tháp",
+      "tier": "silver",
+      "description": "Nhận 1 Hình Nhân khổng lồ. Cứ mỗi 4 giây, nó phóng điện vào 3 kẻ địch gần nhất, gây sát thương chuẩn tương đương 5% Máu tối đa.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/the-tower.jpg"
+    },
+    {
+      "key": "DA_TheTraitTree",
+      "name_vi": "Cây Tộc/Hệ",
+      "tier": "prismatic",
+      "description": "Nhận 3 Ấn ngẫu nhiên và 2 vàng.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/the-trait-tree.jpg"
+    },
+    {
+      "key": "DA_TheTraitTreePlus",
+      "name_vi": "Cây Tộc/Hệ+",
+      "tier": "prismatic",
+      "description": "Nhận 3 Ấn ngẫu nhiên, 1 Búa Rèn và 4 vàng.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/the-trait-tree.jpg"
+    },
+    {
+      "key": "DA_ThreeFourTime",
+      "name_vi": "Nhịp 3/4",
+      "tier": "silver",
+      "description": "Nhận 3 vàng, 3 Máu Người Chơi, và 3 lượt đổi ngay bây giờ, cùng 1 tướng 3 vàng ngẫu nhiên trong 4 vòng đấu.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_ThreeStepsAhead",
+      "name_vi": "Đi Trước 3 Bước",
+      "tier": "prismatic",
+      "description": "Trong 3 lần thua giao tranh với người chơi tiếp theo, nhận 1 tướng 5 vàng và 2 trang bị thành phần.\n\nTactician's Crown Thần Không Gian, 2026",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_TimeSkip",
+      "name_vi": "Vượt Thời Gian",
+      "tier": "gold",
+      "description": "Vô hiệu hóa cửa hàng của bạn trong 3 vòng tiếp theo. Sau đó nhận 32 XP.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/time-skip.jpg"
+    },
+    {
+      "key": "DA_TonsOfStatsI",
+      "name_vi": "Cộng Mệt Nghỉ!",
+      "tier": "gold",
+      "description": "Đội của bạn nhận thêm 44 Máu, 4% Sức Mạnh Công Kích, 4% Sức Mạnh Phép Thuật, 4 Giáp, 4 Kháng Phép, 4% Tốc Độ Đánh và 4 Năng Lượng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.png"
+    },
+    {
+      "key": "DA_TonsOfStatsII",
+      "name_vi": "Cộng Mệt Nghỉ!",
+      "tier": "prismatic",
+      "description": "Đội của bạn nhận thêm 88 Máu, 8% Sức Mạnh Công Kích, 8% Sức Mạnh Phép Thuật, 8 Giáp, 8 Kháng Phép, 8% Tốc Độ Đánh và 8 Năng Lượng.",
+      "op_tier": "S",
+      "image_url": "https://tft-api.op.gg/api/v3/meta/augment-icons/DA_TonsOfStatsII.png"
+    },
+    {
+      "key": "DA_TradeSector",
+      "name_vi": "Khu Giao Dịch",
+      "tier": "gold",
+      "description": "Nhận 1 lượt đổi Cửa Hàng mỗi vòng đấu. Nhận 2 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/trade-sector.jpg"
+    },
+    {
+      "key": "DA_TradeSectorPlus",
+      "name_vi": "Khu Giao Dịch+",
+      "tier": "gold",
+      "description": "Nhận 1 lượt đổi Cửa Hàng mỗi vòng đấu. Nhận 8 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/trade-sector.jpg"
+    },
+    {
+      "key": "DA_TraitLadder",
+      "name_vi": "Thứ Hạng Tộc Hệ",
+      "tier": "prismatic",
+      "description": "Nhận 1 ấn ngẫu nhiên. Sau khi triển khai 2 tộc/hệ không độc nhất trong giao tranh người chơi, nhận 1 phần thưởng. Sau đó tăng số tộc/hệ cần thiết và giá trị của phần thưởng.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/trait-ladder.jpg"
+    },
+    {
+      "key": "DA_TrueDamage19_PainIntoPassion",
+      "name_vi": "Đau Thương Hóa Đam Mê",
+      "tier": "prismatic",
+      "description": "Ở Mặt A, tướng True Damage nhận 1% Tốc Độ Đánh và 10 Máu cho mỗi 30 Hào Nhoáng thu thập được. Ở Mặt B, nhận 3 Vàng sau khi thua giao tranh.\n\nNhận 1 Kennen, 1 Qiyana và 1 Senna.",
+      "op_tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/prismatic.jpg"
+    },
+    {
+      "key": "DA_TwinGuardians",
+      "name_vi": "Song Vệ",
+      "tier": "silver",
+      "description": "Nếu bạn có đúng 2 đồng minh ở hàng đầu, tăng cho họ 100 Máu, 35 Giáp và 35 Kháng Phép.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/twin-guardians.jpg"
+    },
+    {
+      "key": "DA_URF",
+      "name_vi": "U.R.F",
+      "tier": "gold",
+      "description": "Nhận 1 Xẻng Vàng. Xẻng Vàng và Chảo Vàng nhận thêm 20% Tốc Độ Đánh và 3 Hồi Năng Lượng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/urf.jpg"
+    },
+    {
+      "key": "DA_UpwardMobility",
+      "name_vi": "Đẩy Nhanh Tiến Độ",
+      "tier": "prismatic",
+      "description": "Giảm 1 vàng khi mua XP. Nhận 2 Máu và 2 lượt đổi Cửa Hàng mỗi khi bạn thăng cấp.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/upward-mobility.jpg"
+    },
+    {
+      "key": "DA_UrfsGrabBag",
+      "name_vi": "Túi Đồ Urf",
+      "tier": "prismatic",
+      "description": "Nhận 1 Xẻng Vàng, 3 trang bị thành phần ngẫu nhiên và 5 vàng.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/urfs-grab-bag-ii.jpg"
+    },
+    {
+      "key": "DA_VIPAccess",
+      "name_vi": "Hộp Mù",
+      "tier": "silver",
+      "description": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên, nhưng mất 5 vàng.",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_VIPAccessII",
+      "name_vi": "Túi Mù II",
+      "tier": "gold",
+      "description": "Nhận 1 Nâng Cấp Kim Cương ngẫu nhiên, nhưng mất 8 vàng.",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_VIPAccessIIPlus",
+      "name_vi": "Hộp Mù II",
+      "tier": "gold",
+      "description": "Nhận 1 Nâng Cấp Kim Cương ngẫu nhiên, nhưng mất 12 vàng.",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_VIPAccessPlus",
+      "name_vi": "Hộp Mù",
+      "tier": "silver",
+      "description": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên, nhưng mất 8 vàng.",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_VIPAccessPlusPlus",
+      "name_vi": "Hộp Mù",
+      "tier": "silver",
+      "description": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên, nhưng mất 14 vàng.",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_VerticalityI",
+      "name_vi": "Chỉ Một Con Đường",
+      "tier": "silver",
+      "description": "Các Tướng nhận được 1% Sức Mạnh Công Kích, 1% Sức Mạnh Phép Thuật, 1.5 Giáp và 1.5 Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/verticality1.jpg"
+    },
+    {
+      "key": "DA_VerticalityII",
+      "name_vi": "Chỉ Một Con Đường II",
+      "tier": "gold",
+      "description": "Các Tướng nhận được 2% Sức Mạnh Công Kích, 2% Sức Mạnh Phép Thuật, 2 Giáp và 2 Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/verticality2.jpg"
+    },
+    {
+      "key": "DA_VerticalityIII",
+      "name_vi": "Chỉ Một Con Đường III",
+      "tier": "prismatic",
+      "description": "Các Tướng nhận được 3.5% Sức Mạnh Công Kích, 3.5% Sức Mạnh Phép Thuật, 3 Giáp và 3 Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/verticality3.jpg"
+    },
+    {
+      "key": "DA_WandOverflow",
+      "name_vi": "Đam Mê Gậy",
+      "tier": "prismatic",
+      "description": "Nhận 4 Gậy Quá Khổ. Gậy Quá Khổ của bạn sẽ cho +5% Tốc Độ Đánh.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/wand-overflow.jpg"
+    },
+    {
+      "key": "DA_Warpath",
+      "name_vi": "Đường Ra Trận",
+      "tier": "gold",
+      "description": "Nhận 1 tướng 2 vàng 2 sao. Sau khi gây 80 sát thương lên người chơi, nhận 1 rương chứa các trang bị và tướng bậc cao.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/warpath.jpg"
+    },
+    {
+      "key": "DA_WeStickTogether",
+      "name_vi": "Kề Vai Sát Cánh",
+      "tier": "prismatic",
+      "description": "Nhận 1 Ấn tộc/hệ ngẫu nhiên và một gói trang bị hoàn chỉnh. Các đồng minh mang tộc/hệ đó nhận 25% Tốc Độ Đánh.\n\nTactician's Crown Bước Vào Arcane, 2025",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/we-stick-together.jpg"
+    },
+    {
+      "key": "DA_WorldTour",
+      "name_vi": "Lưu Diễn Thế Giới",
+      "tier": "silver",
+      "description": "Sau mỗi 7 giao tranh người chơi, nhận 1 gói trang bị hoàn chỉnh.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg"
+    },
+    {
+      "key": "DA_WorththeWait",
+      "name_vi": "Chờ Đợi Xứng Đáng",
+      "tier": "gold",
+      "description": "Nhận 1 tướng 1 vàng ngẫu nhiên. Nhận 1 bản sao nữa của tướng đó khi bắt đầu mỗi vòng đấu cho đến hết trận.",
+      "op_tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/worththe-wait.jpg"
+    },
+    {
+      "key": "DA_WorththeWaitII",
+      "name_vi": "Chờ Đợi Xứng Đáng II",
+      "tier": "prismatic",
+      "description": "Nhận 2 bản sao của 1 tướng 2 vàng ngẫu nhiên. Nhận 1 bản sao nữa của tướng đó khi bắt đầu mỗi vòng đấu cho đến hết trận.",
+      "op_tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/worththe-wait-ii.jpg"
+    },
+    {
+      "key": "DA_WovenMagic",
+      "name_vi": "Ma Thuật Đan Kết",
+      "tier": "gold",
+      "description": "Nhận 1 trang bị thành phần ngẫu nhiên. Mỗi 2200 Năng Lượng tướng của bạn tiêu hao sẽ trao thêm 1 trang bị thành phần (tối đa: 0/3).",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/woven-magic.jpg"
+    },
+    {
+      "key": "DA_YoungAndWildAndFree",
+      "name_vi": "Trẻ, Khỏe & Tự Do",
+      "tier": "silver",
+      "description": "Bạn sẽ luôn được di chuyển tự do trong Vòng Đi Chợ. Nhận 5 vàng.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/youngand-wildand-free.jpg"
+    },
+    {
+      "key": "DA_ZZRotAugment",
+      "name_vi": "Thông Đạo Zz'rot",
+      "tier": "gold",
+      "description": "Nhận 1 Thông Đạo Zz'rot, một trang bị triệu hồi 1 Bọ Hư Không lớn.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    },
+    {
+      "key": "DA_ZekesHeraldAugment",
+      "name_vi": "Tụ Bão Zeke",
+      "tier": "gold",
+      "description": "Nhận 1 Tụ Bão Zeke, trang bị cho chủ sở hữu và các đồng minh trong phạm vi 2 ô cùng hàng 33% Tốc Độ Đánh.",
+      "op_tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg"
+    }
+  ]
+}

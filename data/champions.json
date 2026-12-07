@@ -1,0 +1,2924 @@
+{
+  "patch": "19.1b",
+  "set": 19,
+  "champions": [
+    {
+      "key": "DA_19_Ahri",
+      "api_name": "DA_19_Ahri",
+      "name": "Ahri",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "K/DA",
+        "Biên Đạo"
+      ],
+      "ability": {
+        "name": "Thiêu Rụi Tất Cả",
+        "description": "Nội tại: Bắt đầu giao tranh với 6 ngọn lửa hồ ly và nhận thêm 2/2/4 ngọn sau mỗi lần dùng kỹ năng, tối đa 14 ngọn. Sau đó vào trạng thái thăng hoa, di chuyển nhanh hơn và cường hóa những lần dùng kỹ năng tiếp theo.\n\nKích hoạt: Phóng toàn bộ lửa hồ ly vào mục tiêu, mỗi ngọn gây 27/40/400 %i:scaleAP% sát thương phép. Trong trạng thái thăng hoa, thay vào đó phóng một trái tim gây 235/350/2000 %i:scaleAP% sát thương phép vào mục tiêu và chia lửa hồ ly cho mọi kẻ địch trong phạm vi 2 ô quanh mục tiêu.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.19,
+        "top4_rate": 55.9,
+        "win_rate": 15.1,
+        "games": 909701,
+        "recommended_items_vi": [
+          "Găng Bảo Thạch",
+          "Ngọn Giáo Shojin",
+          "Mũ Phù Thủy Rabadon",
+          "Chùy Đoản Côn",
+          "Bùa Xanh"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/ahri.webp"
+    },
+    {
+      "key": "DA_AkaliKDA19",
+      "api_name": "DA_AkaliKDA19",
+      "name": "Akali",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "K/DA"
+      ],
+      "ability": {
+        "name": "Cô Nàng Trượt Ván",
+        "description": "Trượt ván xuyên qua đường thẳng dài nhất gồm những kẻ địch chưa bị sơn, gây 80/120/5999 %i:scaleAD% %i:scaleAP% sát thương vật lý lên những kẻ địch trúng chiêu và xịt sơn lên chúng cũng như bất kỳ ô nào trên đường đi. Những kẻ địch bị dính sơn hoặc đứng trên các ô bị xịt sơn sẽ chịu Tổn Thương 10%.\n\nSau mỗi lần tung chiêu thứ 3, châm ngòi vệt sơn, gây 260/390/19496.75 %i:scaleAD% %i:scaleAP% sát thương vật lý lên tất cả kẻ địch bị dính sơn hoặc đang đứng trên 1 ô bị xịt sơn.\n\nTổn Thương: Tăng Sát Thương Gánh Chịu",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.76,
+        "top4_rate": 63.5,
+        "win_rate": 19.0,
+        "games": 392926,
+        "recommended_items_vi": [
+          "Bàn Tay Công Lý",
+          "Áo Choàng Bóng Tối",
+          "Huyết Kiếm",
+          "Vô Cực Kiếm",
+          "Bùa Đỏ"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/akali-kda.webp"
+    },
+    {
+      "key": "DA_Akali_TrueDamage19",
+      "api_name": "DA_Akali_TrueDamage19",
+      "name": "Akali",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "True Damage",
+        "Ngẫu Hứng"
+      ],
+      "ability": {
+        "name": "Hạ Gục Như Domino",
+        "description": "Nội Tại Mặt B: Sau mỗi 4 lần tham gia hạ gục, nhận 1/1/10 Máu Người Chơi. (?/4)\n\nKích Hoạt: Chém liên tục xuyên qua mục tiêu hiện tại, gây 520/780/9999 %i:scaleAP% sát thương phép, tăng thêm 50% lên tướng Đỡ Đòn. Trong lúc thi triển, nhận 25% Chống Chịu và không thể bị đòn đánh nhắm tới.\n\nSau đó, dịch chuyển tức thời qua mục tiêu và ném một quả bom gây 620/930/9999 %i:scaleAP% sát thương phép chia đều cho tất cả kẻ địch trong phạm vi 2/2/8 ô.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.75,
+        "top4_rate": 65.6,
+        "win_rate": 17.8,
+        "games": 112786,
+        "recommended_items_vi": [
+          "Găng Bảo Thạch",
+          "Bàn Tay Công Lý",
+          "Áo Choàng Bóng Tối",
+          "Huyết Kiếm",
+          "Mũ Phù Thủy Rabadon"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/akali-true-damage.webp"
+    },
+    {
+      "key": "DA_Alistar19",
+      "api_name": "DA_Alistar19",
+      "name": "Alistar",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Đồng Quê"
+      ],
+      "ability": {
+        "name": "Bò Xanh Khóc Trong Mưa",
+        "description": "Hồi 285/320/2000 %i:scaleAP% Máu, tăng lên tới 100% dựa trên Máu đã mất. Sau đó đập mạnh mục tiêu, hất tung những kẻ địch trong phạm vi 3 ô xung quanh mục tiêu trong 1.5/1.75/8 giây và gây 100/150/2500 %i:scaleAP% sát thương phép lên tất cả kẻ địch trúng đòn.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.55,
+        "top4_rate": 49.6,
+        "win_rate": 11.4,
+        "games": 122322,
+        "recommended_items_vi": [
+          "Lời Thề Hộ Vệ",
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa"
+        ]
+      },
+      "tier": "D",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/alistar.webp"
+    },
+    {
+      "key": "DA_Alune19",
+      "api_name": "DA_Alune19",
+      "name": "Alune",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Heartsteel",
+        "Quản Lý",
+        "Phi Thường"
+      ],
+      "ability": {
+        "name": "Tiêu Điểm",
+        "description": "Gọi một ánh đèn rọi xuống mục tiêu, gây 315/475/2250 %i:scaleAP% sát thương phép. Tất cả kẻ địch trong phạm vi 2 ô xung quanh chúng chịu 340/510/2750 %i:scaleAP% sát thương phép chia đều. Nếu mục tiêu bị hạ gục, chia đều sát thương vượt trội lên 2 kẻ địch gần nhất.\n\n? Nâng Cấp Heartsteel: ? Bắn ra 5 tia năng lượng vào mục tiêu, gây ? 30/45/72 %i:scaleAP%? 30/45/72 %i:scaleAP% sát thương phép.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.22,
+        "top4_rate": 55.3,
+        "win_rate": 14.0,
+        "games": 863212,
+        "recommended_items_vi": [
+          "Ngọn Giáo Shojin",
+          "Trượng Hư Vô",
+          "Quỷ Thư Morello",
+          "Găng Bảo Thạch",
+          "Bùa Xanh"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/alune.webp"
+    },
+    {
+      "key": "DA_Amumu19",
+      "api_name": "DA_Amumu19",
+      "name": "Amumu",
+      "cost": 3,
+      "role": null,
+      "traits": [
+        "Emo"
+      ],
+      "ability": {
+        "name": "Buồn Bã Cô Đơn",
+        "description": "Hồi 450/575/725 %i:scaleAP% Máu. Quăng dải băng vào 4 kẻ địch gần nhất, gây 100/150/240 %i:scaleAP% sát thương phép và Làm Choáng kẻ đó trong 1.25/1.5/1.75 giây.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.3,
+        "top4_rate": 54.1,
+        "win_rate": 13.3,
+        "games": 388857,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa",
+          "Vương Miện Hoàng Gia"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/amumu.webp"
+    },
+    {
+      "key": "DA_Annie19",
+      "api_name": "DA_Annie19",
+      "name": "Annie",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "Ionic Spark",
+        "Pháp Sư",
+        "Dũng Sĩ"
+      ],
+      "ability": {
+        "name": "Chúng Tôi LÀ NGƯỜI Châm Ngòi",
+        "description": "Nhận 350/400/550 %i:scaleAP% Lá Chắn trong 4 giây. Phóng ra một vùng lửa hình nón, gây 80/120/180 %i:scaleAP% sát thương phép lên kẻ địch. Thiêu Đốt 1% và gây Vết Thương Sâu lên chúng trong 4 giây.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.74,
+        "top4_rate": 45.3,
+        "win_rate": 9.1,
+        "games": 1189632,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Găng Bảo Thạch",
+          "Áo Choàng Lửa"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/annie.webp"
+    },
+    {
+      "key": "DA_Aphelios19",
+      "api_name": "DA_Aphelios19",
+      "name": "Aphelios",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "Heartsteel"
+      ],
+      "ability": {
+        "name": "BÙM BÙM NHẠC CHẤT",
+        "description": "Nội Tại: Nhận một Thăng Hoa Luân sau mỗi 4 đòn đánh, tối đa 15. Đòn đánh gây 7/10/200 %i:scaleAD% sát thương vật lý cộng thêm với mỗi Thăng Hoa Luân được trang bị. Sau khi thu thập đủ 15, nhận 30/30/500% Sức Mạnh Công Kích và tầm đánh vô hạn.\n\nKích Hoạt: Bắn tia sét vào 3 kẻ địch gần nhất gây 340/510/3300 %i:scaleAD% %i:scaleAP% sát thương vật lý, sau đó tách ra thành 16 tia sét gây 51/76.5/3300 %i:scaleAD% %i:scaleAP% sát thương vật lý lên những kẻ địch mà chúng bay qua. Nhận 75% Tốc Độ Đánh trong 4 giây.\n\n? Nâng Cấp Heartsteel: ? Bắt đầu giao tranh với 5 Thăng Hoa Luân được trang bị.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.93,
+        "top4_rate": 62.0,
+        "win_rate": 12.9,
+        "games": 241660,
+        "recommended_items_vi": [
+          "Cuồng Đao Guinsoo",
+          "Vô Cực Kiếm",
+          "Cung Xanh",
+          "Thịnh Nộ Thủy Quái",
+          "Kiếm Tử Thần"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/aphelios.webp"
+    },
+    {
+      "key": "DA_Ashe19",
+      "api_name": "DA_Ashe19",
+      "name": "Ashe",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "Pop Bãi Biển",
+        "Tốc Kích"
+      ],
+      "ability": {
+        "name": "Cảm Hứng Liên Thanh",
+        "description": "6 đòn đánh tiếp theo nhận 50% %i:scaleAP% Tốc Độ Đánh và được thay thế bằng những loạt 3 mũi tên. Mỗi mũi tên gây 35/53/80 %i:scaleAD% sát thương vật lý.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.38,
+        "top4_rate": 54.1,
+        "win_rate": 8.3,
+        "games": 302767,
+        "recommended_items_vi": [
+          "Cuồng Đao Guinsoo",
+          "Vô Cực Kiếm",
+          "Cung Xanh",
+          "Thịnh Nộ Thủy Quái",
+          "Kiếm Tử Thần"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/ashe.webp"
+    },
+    {
+      "key": "DA_Aurora19",
+      "api_name": "DA_Aurora19",
+      "name": "Aurora",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Ionic Spark",
+        "Ngoại Đạo"
+      ],
+      "ability": {
+        "name": "Hai Thế Giới Cách Biệt",
+        "description": "Chớp nhoáng thoát ra và nổ một luồng năng lượng xuyên qua tuyến đường tốt nhất. Vụ nổ gây 320/480/2000 %i:scaleAP% sát thương phép lên 2 kẻ địch có Máu cao nhất, và gây 95/145/1500 %i:scaleAP% sát thương phép lên những kẻ còn lại. Sau đó, dịch chuyển ngược lại.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.34,
+        "top4_rate": 53.4,
+        "win_rate": 11.5,
+        "games": 536160,
+        "recommended_items_vi": [
+          "Ngọn Giáo Shojin",
+          "Găng Bảo Thạch",
+          "Trượng Hư Vô",
+          "Quỷ Thư Morello",
+          "Bùa Xanh"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/aurora.webp"
+    },
+    {
+      "key": "DA_Bard19",
+      "api_name": "DA_Bard19",
+      "name": "Bard",
+      "cost": 3,
+      "role": null,
+      "traits": [
+        "Jazz",
+        "Tốc Kích"
+      ],
+      "ability": {
+        "name": "Rung Chuông Cùng Tôi Nào",
+        "description": "Nội tại: Nhận Sừng Du Hành. Khi được trang bị, sử dụng kỹ năng sẽ tạo ra XP và các đòn đánh thường sẽ cho thêm Năng Lượng.Kích hoạt: Triệu hồi một làn sóng meep gây 245/365/590 %i:scaleAP% sát thương phép lên kẻ địch trúng phải, giảm đi 30% cho mỗi kẻ địch mà làn sóng đi qua (tối thiểu 30%).",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.98,
+        "top4_rate": 40.5,
+        "win_rate": 11.7,
+        "games": 794955,
+        "recommended_items_vi": [
+          "Cuồng Đao Guinsoo",
+          "Ngọn Giáo Shojin",
+          "Găng Bảo Thạch",
+          "Quỷ Thư Morello",
+          "Trượng Hư Vô"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/bard.webp"
+    },
+    {
+      "key": "DA_BaronNashor19",
+      "api_name": "DA_BaronNashor19",
+      "name": "Baron Nashor",
+      "cost": 7,
+      "role": null,
+      "traits": [
+        "Quái Vật Solo"
+      ],
+      "ability": {
+        "name": "Tập Hợp Dàn Giao Hưởng",
+        "description": "Triệu hồi dàn nhạc 8 thành viên và một Sứ Giả Hợp Âm, hất tung toàn bộ kẻ địch trong 1 giây. Gây 550/825/2475 %i:scaleAD% sát thương vật lý và 650/1000/3000 %i:scaleAP% sát thương phép chia đều cho tất cả kẻ địch.\n\nMỗi lính đánh 4 lần, mỗi đòn gây 33/50/250 %i:scaleAD% sát thương vật lý.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 2.56,
+        "top4_rate": 87.1,
+        "win_rate": 31.7,
+        "games": 70530,
+        "recommended_items_vi": [
+          "Huyết Kiếm",
+          "Móng Vuốt Sterak",
+          "Vô Cực Kiếm",
+          "Bàn Tay Công Lý",
+          "Quyền Năng Khổng Lồ"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/baron-nashor.webp"
+    },
+    {
+      "key": "DA_Braum19",
+      "api_name": "DA_Braum19",
+      "name": "Braum",
+      "cost": 3,
+      "role": null,
+      "traits": [
+        "Illbeats",
+        "Dũng Sĩ"
+      ],
+      "ability": {
+        "name": "Cú Nện Dồn Nhịp",
+        "description": "Nhận 385/523/731 %i:scaleAP% %i:scaleHealth% Lá Chắn trong 4 giây. Sau đó, nện mạnh xuống đất, gây 120/180/300 %i:scaleAP% sát thương phép lên các kẻ địch liền kề và Làm Choáng chúng trong 1.5 giây.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.39,
+        "top4_rate": 52.2,
+        "win_rate": 12.5,
+        "games": 1062535,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa",
+          "Vương Miện Hoàng Gia"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/braum.webp"
+    },
+    {
+      "key": "DA_Briar19",
+      "api_name": "DA_Briar19",
+      "name": "Briar",
+      "cost": 3,
+      "role": null,
+      "traits": [
+        "Ionic Spark",
+        "Đồ Tể"
+      ],
+      "ability": {
+        "name": "Cắn Miếng Nào",
+        "description": "Hồi 100/150/200 %i:scaleAP% máu và đá một món ăn nhẹ về phía kẻ địch xa nhất trong phạm vi 3 ô. Lao tới mục tiêu, gây 95/145/230 %i:scaleAD% sát thương vật lý trong phạm vi 1 ô.\n\nSau đó cắn xé, tăng 200% Tốc Độ Đánh cho 3 đòn đánh tiếp theo và thay thế chúng bằng các nhát chém gây 80/120/190 %i:scaleAD% sát thương vật lý.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.56,
+        "top4_rate": 48.8,
+        "win_rate": 9.8,
+        "games": 487812,
+        "recommended_items_vi": [
+          "Huyết Kiếm",
+          "Quyền Năng Khổng Lồ",
+          "Móng Vuốt Sterak",
+          "Bàn Tay Công Lý",
+          "Áo Choàng Bóng Tối"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/briar.webp"
+    },
+    {
+      "key": "DA_Camille19",
+      "api_name": "DA_Camille19",
+      "name": "Camille",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "Rock",
+        "Đồ Tể"
+      ],
+      "ability": {
+        "name": "Bắn Móc Xuyên Tim",
+        "description": "Nội Tại: Khi mục tiêu bị hạ gục, bắn dây móc sang mục tiêu tiếp theo và gây 90/135/210 %i:scaleAD% sát thương vật lý lên kẻ đó.\n\nKích Hoạt: Tung một cú đá quét, gây 240/360/585 %i:scaleAD% %i:scaleAP% sát thương vật lý theo hình nón.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.49,
+        "top4_rate": 50.8,
+        "win_rate": 9.3,
+        "games": 561171,
+        "recommended_items_vi": [
+          "Huyết Kiếm",
+          "Quyền Năng Khổng Lồ",
+          "Móng Vuốt Sterak",
+          "Bàn Tay Công Lý",
+          "Găng Đạo Tặc"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/camille.webp"
+    },
+    {
+      "key": "DA_DrMundo19",
+      "api_name": "DA_DrMundo19",
+      "name": "Dr. Mundo",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "Hãng Đĩa",
+        "Quản Lý"
+      ],
+      "ability": {
+        "name": "Làm Ăn Lớn",
+        "description": "Nội tại: Khi Dr. Mundo có 3000 1907 Fenerbahçe Esports MSI 2021 trở lên, hắn trở nên Rồng Siêu Nhân, nhận thêm 25/25/300% 1907 Fenerbahçe Esports MSI 2021 và khiến các đòn đánh gây thêm 89/145.2/5212 %i:scaleHealth% sát thương phép.Kích hoạt: Hồi phục 555/709/7212 %i:scaleHealth% 1907 Fenerbahçe Esports MSI 2021 trong 5/5/3.5 giây và gây 25/39.4/218.48 %i:scaleHealth% %i:scaleAP% sát thương phép mỗi giây lên tất cả kẻ địch trong 2/2/5 ô.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.93,
+        "top4_rate": 60.0,
+        "win_rate": 20.0,
+        "games": 1100082,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Vương Miện Hoàng Gia",
+          "Áo Choàng Lửa"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/dr-mundo.webp"
+    },
+    {
+      "key": "DA_Draven19",
+      "api_name": "DA_Draven19",
+      "name": "Draven",
+      "cost": 3,
+      "role": null,
+      "traits": [
+        "Illbeats",
+        "Xạ Thuật Sư"
+      ],
+      "ability": {
+        "name": "Xoay Tròn Như Lưỡi Rìu",
+        "description": "Ném một đĩa nhạc khổng lồ đang xoay vào mục tiêu, gây 155/235/370 %i:scaleAD% sát thương vật lý. Đĩa nhạc để lại một vòng xoáy tồn tại trong 3 giây và gây 130/200/310 %i:scaleAD% %i:scaleAP% sát thương vật lý mỗi giây chia đều cho các kẻ địch trong phạm vi 1 ô.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.4,
+        "top4_rate": 52.3,
+        "win_rate": 12.8,
+        "games": 475846,
+        "recommended_items_vi": [
+          "Vô Cực Kiếm",
+          "Ngọn Giáo Shojin",
+          "Cung Xanh",
+          "Bùa Xanh",
+          "Cuồng Đao Guinsoo"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/draven.webp"
+    },
+    {
+      "key": "DA_Ekko19",
+      "api_name": "DA_Ekko19",
+      "name": "Ekko",
+      "cost": 3,
+      "role": null,
+      "traits": [
+        "True Damage",
+        "Dũng Sĩ",
+        "Phi Thường"
+      ],
+      "ability": {
+        "name": "Quay Ngược Thời Gian",
+        "description": "Nội Tại: Tua ngược 30% sát thương gánh chịu trong 4 giây.\n\nKích Hoạt: Hồi lại ngay lập tức toàn bộ lượng sát thương đã tua ngược + 125/150/200 %i:scaleAP% Máu. Sau đó, đập vào mục tiêu hiện tại, gây 230/345/675 %i:scaleAP% sát thương phép.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.46,
+        "top4_rate": 50.4,
+        "win_rate": 13.6,
+        "games": 874643,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Tâm Linh",
+          "Giáp Máu Warmog",
+          "Vương Miện Hoàng Gia",
+          "Áo Choàng Lửa"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/ekko.webp"
+    },
+    {
+      "key": "DA_Elise19",
+      "api_name": "DA_Elise19",
+      "name": "Elise",
+      "cost": 1,
+      "role": null,
+      "traits": [
+        "Ionic Spark",
+        "Hát Chính"
+      ],
+      "ability": {
+        "name": "Kén Nhện",
+        "description": "Biến thành Dạng Nhện, nhận 280/330/400 %i:scaleAP% Máu. Sau đó, bắn tơ nhện vào kẻ địch gây nhiều sát thương nhất trong vòng này, Làm Choáng kẻ địch đầu tiên trúng đòn trong 1.5 giây và gây 90/135/200 %i:scaleAP% sát thương phép.\n\nNhững lần tung kỹ năng tiếp theo sẽ hồi 230/300/350 %i:scaleAP% máu, sau đó bắn tơ.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.84,
+        "top4_rate": 43.6,
+        "win_rate": 8.3,
+        "games": 571856,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa",
+          "Găng Bảo Thạch"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/elise.webp"
+    },
+    {
+      "key": "DA_Evelynn19",
+      "api_name": "DA_Evelynn19",
+      "name": "Evelynn",
+      "cost": 3,
+      "role": null,
+      "traits": [
+        "K/DA",
+        "Ngoại Đạo"
+      ],
+      "ability": {
+        "name": "Hung Ác",
+        "description": "Nội Tại: Khi bắt đầu giao tranh, dịch chuyển ra phía sau mục tiêu hiện tại, sau đó tiến vào trạng thái ẩn mình trong 15 giây. Trong trạng thái ẩn mình, không thể bị đòn đánh chọn làm mục tiêu và nhận 50% Chống Chịu nếu còn ít nhất 3 đồng minh khác sống sót.\n\nKích Hoạt: Gây 230/345/550 %i:scaleAP% sát thương phép lên mục tiêu hiện tại và 90/135/215 %i:scaleAP% sát thương phép lên những kẻ địch khác trong phạm vi hình bán nguyệt. Bỏ qua 40% Kháng Phép của kẻ địch.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.52,
+        "top4_rate": 49.3,
+        "win_rate": 13.2,
+        "games": 674378,
+        "recommended_items_vi": [
+          "Găng Bảo Thạch",
+          "Bàn Tay Công Lý",
+          "Mũ Phù Thủy Rabadon",
+          "Huyết Kiếm",
+          "Áo Choàng Bóng Tối"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/evelynn.webp"
+    },
+    {
+      "key": "DA_Ezreal19",
+      "api_name": "DA_Ezreal19",
+      "name": "Ezreal",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "Heartsteel",
+        "Diễn Tiếp"
+      ],
+      "ability": {
+        "name": "Cắn Răng Chịu Đựng",
+        "description": "Bắn một tên lửa đánh dấu mục tiêu, rồi bắn phát thứ hai kích nổ dấu ấn. Vụ nổ gây 220/330/510 %i:scaleAD% %i:scaleAP% sát thương vật lý lên mục tiêu và 72.6/108.9/168.3 %i:scaleAD% %i:scaleAP% sát thương vật lý lên kẻ địch trong phạm vi 1 ô.\n\n? Nâng Cấp Heartsteel: ? Vụ nổ gây thêm 25% sát thương. Mỗi lần dùng kỹ năng thứ 3 sẽ trúng kẻ địch trong bán kính 2 ô thay vì phạm vi thường.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 5.42,
+        "top4_rate": 32.1,
+        "win_rate": 4.7,
+        "games": 463122,
+        "recommended_items_vi": [
+          "Vô Cực Kiếm",
+          "Cuồng Đao Guinsoo",
+          "Ngọn Giáo Shojin",
+          "Bùa Xanh",
+          "Cung Xanh"
+        ]
+      },
+      "tier": "D",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/ezreal.webp"
+    },
+    {
+      "key": "DA_Galio19",
+      "api_name": "DA_Galio19",
+      "name": "Galio",
+      "cost": 3,
+      "role": null,
+      "traits": [
+        "Jazz",
+        "Hát Chính"
+      ],
+      "ability": {
+        "name": "Hô Phong Hoán Vũ",
+        "description": "Nhận 435/598/906.4 %i:scaleHealth% %i:scaleAP% Lá Chắn trong 4 giây Làm choáng kẻ địch gây nhiều sát thương nhất trong giao tranh này trong 1 giây và gây 120/180/300 %i:scaleAP% sát thương phép lên chúng.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.46,
+        "top4_rate": 50.4,
+        "win_rate": 15.0,
+        "games": 1954196,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa",
+          "Găng Đạo Tặc"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/galio.webp"
+    },
+    {
+      "key": "DA_Garen19",
+      "api_name": "DA_Garen19",
+      "name": "Garen",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Synthwave",
+        "Biên Đạo"
+      ],
+      "ability": {
+        "name": "Thanh Kiếm Chân Lý",
+        "description": "Hồi 456/630.8/2905.44 %i:scaleHealth% %i:scaleAP% Máu, sau đó bắn một luồng sóng về phía mục tiêu hiện tại, gây 70/105/2800 %i:scaleAD% sát thương vật lý lên kẻ địch trúng chiêu và Làm Suy Yếu chúng 10% trong 4 giây.\n\nSuy Yếu: Giảm Sát Thương Gây Ra",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.86,
+        "top4_rate": 61.9,
+        "win_rate": 19.5,
+        "games": 1095176,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Móng Vuốt Sterak",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/garen.webp"
+    },
+    {
+      "key": "DA_Gnar19",
+      "api_name": "DA_Gnar19",
+      "name": "Gnar",
+      "cost": 1,
+      "role": null,
+      "traits": [
+        "Pentakill",
+        "Xạ Thuật Sư"
+      ],
+      "ability": {
+        "name": "Rock Căng Cực",
+        "description": "Nội Tại: Mỗi đòn đánh thứ 3 sẽ được thay thế bằng một tảng đá gây 120/180/270 %i:scaleAD% sát thương vật lý và trao cho Gnar 9% %i:scaleAP% Tốc Độ Đánh.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.43,
+        "top4_rate": 52.2,
+        "win_rate": 10.6,
+        "games": 865847,
+        "recommended_items_vi": [
+          "Cuồng Đao Guinsoo",
+          "Vô Cực Kiếm",
+          "Diệt Khổng Lồ",
+          "Thịnh Nộ Thủy Quái",
+          "Bùa Đỏ"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/gnar.webp"
+    },
+    {
+      "key": "DA_Gragas19",
+      "api_name": "DA_Gragas19",
+      "name": "Gragas",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "K/DA",
+        "Dũng Sĩ"
+      ],
+      "ability": {
+        "name": "Hội Hâm Mộ Đi Quẩy",
+        "description": "Trở nên phấn khích trong 5 giây, hồi 75/95.2/129.56 %i:scaleHealth% %i:scaleAP% máu mỗi giây và gây thêm 117/182.6/284.68 %i:scaleHealth% %i:scaleAP% sát thương phép trên đòn đánh.\n\nVới mỗi đồng minh K/DA 3 sao, tăng cả hai hiệu ứng thêm 15%. (Tổng Tăng: ?)",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.74,
+        "top4_rate": 45.2,
+        "win_rate": 12.2,
+        "games": 997704,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Vương Miện Hoàng Gia",
+          "Áo Choàng Lửa"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/gragas.webp"
+    },
+    {
+      "key": "DA_Graves19",
+      "api_name": "DA_Graves19",
+      "name": "Graves",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Pop Bãi Biển",
+        "Ngoại Đạo"
+      ],
+      "ability": {
+        "name": "Tay Trái Tự Do",
+        "description": "Trong 2 đòn đánh tiếp theo, nhận 125% Tốc Độ Đánh, lướt tới mục tiêu và thay thế các đòn đánh bằng 5 viên đạn theo hình nón, mỗi viên gây 47/70/360 %i:scaleAD% %i:scaleAP% sát thương vật lý. Khi hạ gục, cường hóa thêm 1 đòn đánh.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.14,
+        "top4_rate": 58.0,
+        "win_rate": 12.4,
+        "games": 723832,
+        "recommended_items_vi": [
+          "Bàn Tay Công Lý",
+          "Móng Vuốt Sterak",
+          "Huyết Kiếm",
+          "Áo Choàng Bóng Tối",
+          "Chùy Đoản Côn"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/graves.webp"
+    },
+    {
+      "key": "DA_Gwen19",
+      "api_name": "DA_Gwen19",
+      "name": "Gwen",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "Ionic Spark",
+        "Du Dương"
+      ],
+      "ability": {
+        "name": "Lấp Lánh Trong Đêm",
+        "description": "Nội Tại: Đòn đánh gây thêm 60/90/1000 %i:scaleAP% sát thương phép lên mục tiêu và 22/35/500 %i:scaleAP% sát thương phép lên những kẻ địch khác trong phạm vi hình nón. Lướt tới các mục tiêu mới.\n\nKích Hoạt: Triệu hồi một chiếc kéo khổng lồ trên đấu trường. Sau một khoảng trễ ngắn, chiếc kéo cắt ngang qua mục tiêu, gây 90/135/4000 %i:scaleAP% sát thương phép lên tất cả kẻ địch trúng phải, cộng thêm 830/1300/8000 %i:scaleAP% sát thương chia đều giữa chúng. Nếu đánh trúng 1 kẻ địch trở xuống, hoàn lại 50/50/200 Năng Lượng.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.08,
+        "top4_rate": 58.2,
+        "win_rate": 11.7,
+        "games": 416637,
+        "recommended_items_vi": [
+          "Găng Bảo Thạch",
+          "Bàn Tay Công Lý",
+          "Huyết Kiếm",
+          "Mũ Phù Thủy Rabadon",
+          "Trượng Hư Vô"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/gwen.webp"
+    },
+    {
+      "key": "DA_Illaoi19",
+      "api_name": "DA_Illaoi19",
+      "name": "Illaoi",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "Illbeats",
+        "Hát Chính"
+      ],
+      "ability": {
+        "name": "Tiền Bản Quyền Bom Tấn",
+        "description": "Kích Hoạt: Hồi 275/325/525 %i:scaleAP% máu và gây 120/180/270 %i:scaleAP% sát thương phép trên một đường thẳng dài 2 ô.\n\nNhiệm Vụ: Khi thi triển trong giao tranh người chơi, Illaoi nhận 2 Danh Vọng + 1 cho mỗi 10 vàng bạn đang sở hữu, tối đa 70 vàng. Khi có 185 Danh Vọng, Illaoi đạt chứng nhận Đĩa Bạch Kim, nhận 15% Chống Chịu và thay vào đó tạo ra 1 vàng khi thi triển.\n\n? (Danh Vọng hiện tại: ?/185)? Illaoi đã trở thành Ngôi Sao Bạch Kim!?  (Vàng Đã Tạo: ?)",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.92,
+        "top4_rate": 41.9,
+        "win_rate": 9.7,
+        "games": 506458,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Tâm Linh",
+          "Giáp Máu Warmog",
+          "Áo Choàng Lửa",
+          "Lời Thề Hộ Vệ"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/illaoi.webp"
+    },
+    {
+      "key": "DA_Janna19",
+      "api_name": "DA_Janna19",
+      "name": "Janna",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "Ân Phong",
+        "Cổ Phong",
+        "Phi Thường"
+      ],
+      "ability": {
+        "name": "Thánh Ca Cuồng Phong Thiên Giới",
+        "description": "Phóng thiên long vào tối đa 3 kẻ địch ở gần, mỗi thiên long gây 155/250/9999 %i:scaleAP% sát thương phép.\n\nSau 4/4/1 lần thi triển, Cuồng Phong Thiên Giới bao phủ đấu trường, gây 1800/2700/9000 %i:scaleAP% sát thương phép lên tất cả kẻ địch trong 45 giây.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.17,
+        "top4_rate": 54.6,
+        "win_rate": 17.9,
+        "games": 191180,
+        "recommended_items_vi": [
+          "Ngọn Giáo Shojin",
+          "Găng Bảo Thạch",
+          "Quỷ Thư Morello",
+          "Bùa Xanh",
+          "Mũ Phù Thủy Rabadon"
+        ]
+      },
+      "tier": "D",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/janna.webp"
+    },
+    {
+      "key": "DA_Jax19",
+      "api_name": "DA_Jax19",
+      "name": "Jax",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "EDM",
+        "Vệ Sĩ",
+        "Tốc Kích"
+      ],
+      "ability": {
+        "name": "Nghiền Nát Tức Thì",
+        "description": "Đập mục tiêu hiện tại, gây 200/300/480 %i:scaleAP% sát thương phép và hồi máu bằng 20% lượng sát thương gây ra. Nhận 15% Tốc Độ Đánh cho đến hết giao tranh.\n\n? Nâng Cấp EDM: ? Bắn tia năng lượng vào 2 kẻ địch gần nhất gây ? 50/75/115 %i:scaleAP%? 50/75/115 %i:scaleAP% sát thương phép, giảm đi 40% với mỗi kẻ địch tia năng lượng xuyên qua.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.83,
+        "top4_rate": 43.2,
+        "win_rate": 12.2,
+        "games": 751548,
+        "recommended_items_vi": [
+          "Quyền Năng Khổng Lồ",
+          "Huyết Kiếm",
+          "Ngọn Giáo Shojin",
+          "Bàn Tay Công Lý",
+          "Găng Bảo Thạch"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/jax.webp"
+    },
+    {
+      "key": "DA_Jhin19",
+      "api_name": "DA_Jhin19",
+      "name": "Jhin",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Cổ Điển",
+        "Diễn Tiếp"
+      ],
+      "ability": {
+        "name": "Tứ Tấu Đàn Dây",
+        "description": "Nội Tại: Chuyển hóa 1% Tốc Độ Đánh cộng thêm thành 0,8% Sức Mạnh Công Kích.\n\nCác đòn đánh triệu hồi những cây vĩ cầm cùng lúc tấn công, gây 27/41/124 %i:scaleAD% sát thương vật lý và Mê Hoặc mục tiêu trong 4 giây. Mỗi đòn đánh thứ 4 được cường hóa, gây 94/141/848 %i:scaleAD% %i:scaleAP% sát thương vật lý và đặt lại các cây vĩ cầm.\n\nTừ chuỗi thứ 4 trở đi, tất cả vĩ cầm sẽ ở lại, Jhin nhận được tầm đánh vô hạn và đòn đánh xuyên thấu, gây sát thương giảm đi 60% với mỗi mục tiêu trúng đòn.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.1,
+        "top4_rate": 57.0,
+        "win_rate": 17.3,
+        "games": 710953,
+        "recommended_items_vi": [
+          "Vô Cực Kiếm",
+          "Cung Xanh",
+          "Kiếm Tử Thần",
+          "Cuồng Đao Guinsoo",
+          "Diệt Khổng Lồ"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/jhin.webp"
+    },
+    {
+      "key": "DA_Jinx19",
+      "api_name": "DA_Jinx19",
+      "name": "Jinx",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Ionic Spark",
+        "Nhạc Sĩ Tạo Hit"
+      ],
+      "ability": {
+        "name": "BÙM BÙM PẰNG PẰNG",
+        "description": "Bắn liên tục ? %i:scaleAS% tên lửa vào những kẻ địch ở gần, mỗi quả gây 49/74/380 %i:scaleAD% %i:scaleAP% sát thương vật lý.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.3,
+        "top4_rate": 53.8,
+        "win_rate": 11.9,
+        "games": 784627,
+        "recommended_items_vi": [
+          "Cuồng Đao Guinsoo",
+          "Vô Cực Kiếm",
+          "Cung Xanh",
+          "Kiếm Tử Thần",
+          "Thịnh Nộ Thủy Quái"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/jinx.webp"
+    },
+    {
+      "key": "DA_KSante19",
+      "api_name": "DA_KSante19",
+      "name": "K'Sante",
+      "cost": 3,
+      "role": null,
+      "traits": [
+        "Heartsteel",
+        "Vệ Sĩ"
+      ],
+      "ability": {
+        "name": "Đến Rồi Đây!",
+        "description": "Nhận 550/650/800 %i:scaleAP% Lá Chắn trong 4 giây Lao tới và đẩy lùi mục tiêu, Làm Choáng chúng và những kẻ địch khác trúng chiêu trong 1.25 giây. Sau đó đập mạnh chúng, gây 150/225/360 %i:scaleAD% sát thương vật lý. Sau khi lao tới, Khiêu Khích những kẻ địch ở gần.\n\n? Nâng Cấp Heartsteel: ? Nhận ? 25? 25 Giáp & Kháng Phép và gây ? 50/75/120 %i:scaleArmor% %i:scaleMR%? 50/75/120 %i:scaleArmor% %i:scaleMR% sát thương vật lý cộng thêm trên đòn đánh.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.39,
+        "top4_rate": 51.6,
+        "win_rate": 14.3,
+        "games": 1975656,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa",
+          "Găng Đạo Tặc"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/ksante.webp"
+    },
+    {
+      "key": "DA_Kaisa19",
+      "api_name": "DA_Kaisa19",
+      "name": "Kai'Sa",
+      "cost": 3,
+      "role": null,
+      "traits": [
+        "K/DA",
+        "Xạ Thuật Sư"
+      ],
+      "ability": {
+        "name": "Mưa Đạn",
+        "description": "Nội Tại: Cứ mỗi 3 đòn đánh, bắn 3 tên lửa gây 39/59/95 %i:scaleAD% %i:scaleAP% sát thương vật lý.\n\nKích Hoạt: Nhận 15% Tốc Độ Đánh cho đến hết giao tranh.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.72,
+        "top4_rate": 45.6,
+        "win_rate": 10.3,
+        "games": 626545,
+        "recommended_items_vi": [
+          "Cuồng Đao Guinsoo",
+          "Vô Cực Kiếm",
+          "Thịnh Nộ Thủy Quái",
+          "Cung Xanh",
+          "Bùa Đỏ"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/kaisa.webp"
+    },
+    {
+      "key": "DA_Karthus19",
+      "api_name": "DA_Karthus19",
+      "name": "Karthus",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "Pentakill",
+        "Pháp Sư"
+      ],
+      "ability": {
+        "name": "Khúc Cầu Hồn",
+        "description": "Sau một khoảng trễ ngắn, gây 440/660/1000 %i:scaleAP% sát thương phép lên mục tiêu hiện tại. Nếu hạ gục mục tiêu, tái kích hoạt kỹ năng này với 70% hiệu lực.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.8,
+        "top4_rate": 44.9,
+        "win_rate": 7.4,
+        "games": 506998,
+        "recommended_items_vi": [
+          "Găng Bảo Thạch",
+          "Bùa Xanh",
+          "Quyền Trượng Thiên Thần",
+          "Mũ Phù Thủy Rabadon",
+          "Ngọn Giáo Shojin"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/karthus.webp"
+    },
+    {
+      "key": "DA_Katarina19",
+      "api_name": "DA_Katarina19",
+      "name": "Katarina",
+      "cost": 1,
+      "role": null,
+      "traits": [
+        "Cổ Điển",
+        "Đồ Tể"
+      ],
+      "ability": {
+        "name": "Bản Sonata Lưỡi Kiếm",
+        "description": "Xoay tròn, chém những kẻ địch liền kề gây 120/180/285 %i:scaleAP% sát thương phép. Sau đó, xẻ thịt mục tiêu hiện tại, gây 240/360/610 %i:scaleAP% sát thương phép lên chúng. Kẻ địch trúng chiêu bị Mê Hoặc trong 8 giây.\n\nKẻ địch bị Mê Hoặc sẽ trao hiệu ứng thưởng cho tướng Cổ Điển.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 5.43,
+        "top4_rate": 32.5,
+        "win_rate": 5.0,
+        "games": 215973,
+        "recommended_items_vi": [
+          "Găng Bảo Thạch",
+          "Bàn Tay Công Lý",
+          "Huyết Kiếm",
+          "Áo Choàng Bóng Tối",
+          "Quyền Năng Khổng Lồ"
+        ]
+      },
+      "tier": "D",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/katarina.webp"
+    },
+    {
+      "key": "DA_Kayle19",
+      "api_name": "DA_Kayle19",
+      "name": "Kayle",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Pentakill",
+        "Tốc Kích"
+      ],
+      "ability": {
+        "name": "Bậc Thang Tới Địa Ngục",
+        "description": "Nội Tại: Đòn đánh gây thêm 40/60/500 %i:scaleAP% sát thương phép.\n\nKích Hoạt: Trong 4 giây, nhận 80% Tốc Độ Đánh, tầm đánh vô hạn và triệu hồi một thanh kiếm với mỗi đòn đánh. Sau đó, trút mưa kiếm xuống mục tiêu, gây 180/270/2000 %i:scaleAP% lên tất cả kẻ địch trong phạm vi 2 ô, cộng thêm 45/68/480 %i:scaleAP% sát thương phép lên mục tiêu với mỗi thanh kiếm.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.23,
+        "top4_rate": 56.0,
+        "win_rate": 10.4,
+        "games": 487307,
+        "recommended_items_vi": [
+          "Cuồng Đao Guinsoo",
+          "Găng Bảo Thạch",
+          "Trượng Hư Vô",
+          "Chùy Đoản Côn",
+          "Diệt Khổng Lồ"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/kayle.webp"
+    },
+    {
+      "key": "DA_Kayn19",
+      "api_name": "DA_Kayn19",
+      "name": "Kayn",
+      "cost": 1,
+      "role": null,
+      "traits": [
+        "Heartsteel",
+        "Đồ Tể"
+      ],
+      "ability": {
+        "name": "Bóng Đêm Huyền Bí",
+        "description": "Lướt và chém, gây 120/185/285 %i:scaleAD% %i:scaleAP% sát thương vật lý lên kẻ địch trên một đường dài 2 ô.\n\n? Nâng Cấp Heartsteel: ? Khi còn 70% Máu, biến thành Sát Thủ Bóng Tối, thoáng trở nên không thể bị chọn làm mục tiêu và gây thêm 35% sát thương phép cho đến hết giao tranh.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.83,
+        "top4_rate": 43.7,
+        "win_rate": 8.1,
+        "games": 572886,
+        "recommended_items_vi": [
+          "Huyết Kiếm",
+          "Quyền Năng Khổng Lồ",
+          "Bàn Tay Công Lý",
+          "Móng Vuốt Sterak",
+          "Áo Choàng Bóng Tối"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/kayn.webp"
+    },
+    {
+      "key": "DA_Kennen19",
+      "api_name": "DA_Kennen19",
+      "name": "Kennen",
+      "cost": 1,
+      "role": null,
+      "traits": [
+        "True Damage",
+        "Vệ Sĩ"
+      ],
+      "ability": {
+        "name": "Điện Giật",
+        "description": "Nội Tại: Giảm tất cả sát thương nhận vào đi 13/16/21 %i:scaleAP%. Mỗi giây, giật sét những kẻ địch liền kề, gây 12/18/30 %i:scaleAP% sát thương phép.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 5.12,
+        "top4_rate": 38.1,
+        "win_rate": 7.3,
+        "games": 346747,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Găng Bảo Thạch",
+          "Bàn Tay Công Lý",
+          "Giáp Máu Warmog",
+          "Áo Choàng Lửa"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/kennen.webp"
+    },
+    {
+      "key": "DA_Kobuko19",
+      "api_name": "DA_Kobuko19",
+      "name": "Kobuko",
+      "cost": 1,
+      "role": null,
+      "traits": [
+        "Hyperpop",
+        "Hát Chính"
+      ],
+      "ability": {
+        "name": "Khuấy Động Nào!",
+        "description": "Nội Tại: Kobuko mạnh nhất của bạn nhận Máu cộng thêm bằng 75% lượng Phấn Khích Hyperpop của bạn. (Máu Hiện Tại: ?)\n\nKích Hoạt: Tăng Cường Sức Mạnh trong 8 giây, hồi 42/57.6/82.68 %i:scaleHealth% %i:scaleAP% máu mỗi giây.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.21,
+        "top4_rate": 54.9,
+        "win_rate": 18.4,
+        "games": 494330,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa",
+          "Vuốt Rồng"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/kobuko.webp"
+    },
+    {
+      "key": "DA_LeeSin19",
+      "api_name": "DA_LeeSin19",
+      "name": "Lee Sin",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "Cổ Phong"
+      ],
+      "ability": {
+        "name": "Combo Thượng Giới Đại Náo Thiên Cung",
+        "description": "Tung ra combo 2/2/99 đòn tấn công uy lực, bắt đầu bằng Long Kích rồi lần lượt thực hiện các chiêu thức tiếp theo. Các lần thi triển sau sẽ kéo dài combo.\n\nLong Kích: Gây 190/300/10560 %i:scaleAD% %i:scaleAP% sát thương vật lý lên mục tiêu. Những kẻ địch khác trong phạm vi 2 ô chịu 40% sát thương từ đòn đánh này.\n\nCuồng Phong Quyền: Gây 256.5/405/14256 %i:scaleAD% %i:scaleAP% sát thương vật lý lên mục tiêu và hất tung chúng trong 1/1/10 giây. Những kẻ địch khác trong phạm vi 1 ô chịu 50% sát thương từ đòn đánh này.\n\nThiên Quyền: Gây 475/750/26400 %i:scaleAD% %i:scaleAP% sát thương vật lý lên mục tiêu và đánh dấu chúng. Nếu mục tiêu đã bị đánh dấu, cú đấm sẽ đánh thẳng vào điểm yếu của kẻ đó, gây 400% sát thương chuẩn cộng thêm.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.61,
+        "top4_rate": 65.8,
+        "win_rate": 22.4,
+        "games": 154521,
+        "recommended_items_vi": [
+          "Cuộn Quái Thú",
+          "Huyết Kiếm",
+          "Móng Vuốt Sterak",
+          "Quyền Năng Khổng Lồ",
+          "Áo Choàng Bóng Tối"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/lee-sin.webp"
+    },
+    {
+      "key": "DA_Leona19",
+      "api_name": "DA_Leona19",
+      "name": "Leona",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "K/DA",
+        "Vệ Sĩ",
+        "Quản Lý"
+      ],
+      "ability": {
+        "name": "Màn Trình Diễn Ánh Sáng Đồng Bộ",
+        "description": "Nhận 600/750/2000 %i:scaleAP% Lá Chắn trong 4 giây. Gọi xuống 7/7/25 tia sáng lên kẻ địch xung quanh, mỗi tia gây 50/75/1500 %i:scaleAP% sát thương phép và giảm Kháng Phép của mục tiêu đi 4.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.23,
+        "top4_rate": 54.6,
+        "win_rate": 16.0,
+        "games": 2024152,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa",
+          "Vương Miện Hoàng Gia"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/leona.webp"
+    },
+    {
+      "key": "DA_Lillia19",
+      "api_name": "DA_Lillia19",
+      "name": "Lillia",
+      "cost": 1,
+      "role": null,
+      "traits": [
+        "K/DA",
+        "Vệ Sĩ"
+      ],
+      "ability": {
+        "name": "Chúng Tôi Yêu K/DA",
+        "description": "Hồi 280/350/550 %i:scaleAP% Máu và tấn công mục tiêu, gây 120/180/270 %i:scaleAP% sát thương phép lên kẻ địch trong vòng tròn 1 Ô và gây 10% Suy Yếu lên chúng trong 5 giây.\n\nSuy Yếu: Giảm Sát Thương Gây Ra",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.65,
+        "top4_rate": 47.2,
+        "win_rate": 12.4,
+        "games": 872404,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa",
+          "Găng Đạo Tặc"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/lillia.webp"
+    },
+    {
+      "key": "DA_Locke19",
+      "api_name": "DA_Locke19",
+      "name": "Locke",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Rock",
+        "Tốc Kích"
+      ],
+      "ability": {
+        "name": "Truy Đuổi Tội Lỗi (Bài Hát Đinh Hồn)",
+        "description": "Nội Tại: Đòn đánh gây thêm 45/68/500 %i:scaleAP% sát thương phép. Mọi sát thương Locke gây lên kẻ địch được tăng thêm 15% với mỗi dấu ấn hắn đã đặt lên chúng.\n\nKích Hoạt: Phóng 3 Đinh Hồn vào kẻ địch xa nhất trong phạm vi 4 ô, mỗi chiếc gây 15/22/400 %i:scaleAP% sát thương phép và đánh dấu mọi kẻ địch trúng chiêu. Sau đó, dịch chuyển đến kẻ địch đó và gây 125/185/2500 %i:scaleAP% sát thương phép.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.24,
+        "top4_rate": 55.9,
+        "win_rate": 10.8,
+        "games": 589874,
+        "recommended_items_vi": [
+          "Găng Bảo Thạch",
+          "Bàn Tay Công Lý",
+          "Áo Choàng Bóng Tối",
+          "Găng Đạo Tặc",
+          "Huyết Kiếm"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/locke.webp"
+    },
+    {
+      "key": "DA_Lucian19",
+      "api_name": "DA_Lucian19",
+      "name": "Lucian",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "Jazz",
+        "Nhạc Sĩ Tạo Hit",
+        "Diễn Tiếp"
+      ],
+      "ability": {
+        "name": "Truy Cùng Diệt Tận",
+        "description": "Lướt tới một ô gần đó, sau đó bắn 2 phát vào mục tiêu, mỗi phát gây 93/142/218 %i:scaleAD% %i:scaleAP% sát thương vật lý.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.48,
+        "top4_rate": 50.1,
+        "win_rate": 14.6,
+        "games": 1171770,
+        "recommended_items_vi": [
+          "Vô Cực Kiếm",
+          "Cung Xanh",
+          "Ngọn Giáo Shojin",
+          "Bùa Đỏ",
+          "Kiếm Tử Thần"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/lucian.webp"
+    },
+    {
+      "key": "DA_Lulu19",
+      "api_name": "DA_Lulu19",
+      "name": "Lulu",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "Hyperpop",
+        "Biên Đạo"
+      ],
+      "ability": {
+        "name": "Cô Nàng Phấn Khích",
+        "description": "Luân phiên giữa 2 hiệu ứng:\n\nBiến Hóa!: Cho một đồng minh 80/90/100% %i:scaleAP% Tốc Độ Đánh giảm dần và 20/30/45 %i:scaleAP% sát thương phép trên đòn đánh trong 5 giây.\n\nKhổng Lồ Hóa: Tăng Máu của một đồng minh thêm 175/260/395 %i:scaleAP% trong 5 giây. Khi đang kích hoạt, kẻ địch liền kề nhận 20/30/45 %i:scaleAP% sát thương phép mỗi giây.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.12,
+        "top4_rate": 56.7,
+        "win_rate": 18.3,
+        "games": 522337,
+        "recommended_items_vi": [
+          "Ngọn Giáo Shojin",
+          "Bùa Xanh",
+          "Quyền Trượng Thiên Thần",
+          "Găng Đạo Tặc",
+          "Găng Bảo Thạch"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/lulu.webp"
+    },
+    {
+      "key": "DA_Lux19",
+      "api_name": "DA_Lux19",
+      "name": "Lux",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "Ionic Spark",
+        "Phi Thường"
+      ],
+      "ability": {
+        "name": "Tia Lux Lux!",
+        "description": "Tung một lăng kính lên không trung, sau đó bắn một tia sáng vào nó. Tia sáng phân tách, gây 300/450/675 %i:scaleAP% sát thương phép lên mục tiêu, và 160/240/360 %i:scaleAP% sát thương lên một kẻ địch khác ở gần. Với mỗi kẻ bị hạ gục, nhận 8 Năng Lượng.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.89,
+        "top4_rate": 42.3,
+        "win_rate": 8.5,
+        "games": 438479,
+        "recommended_items_vi": [
+          "Găng Bảo Thạch",
+          "Bùa Xanh",
+          "Trượng Hư Vô",
+          "Kiếm Súng Hextech",
+          "Mũ Phù Thủy Rabadon"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/lux.webp"
+    },
+    {
+      "key": "DA_Malzahar19",
+      "api_name": "DA_Malzahar19",
+      "name": "Malzahar",
+      "cost": 3,
+      "role": null,
+      "traits": [
+        "Nhạc Sĩ",
+        "Phi Thường"
+      ],
+      "ability": {
+        "name": "Tạp Âm Cấm Kỵ",
+        "description": "Bắn một tia năng lượng vào mục tiêu trong 2 giây, gây 260/390/625 %i:scaleAP% sát thương phép. Năng lượng phát nổ 4 lần theo nhịp, Cào Xé kẻ địch 30% trong phạm vi 1 ô trong 4 giây và gây 36/54/86 %i:scaleAP% sát thương phép mỗi lần nổ.\n\nCào Xé: Giảm Kháng Phép",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.21,
+        "top4_rate": 55.9,
+        "win_rate": 14.8,
+        "games": 633136,
+        "recommended_items_vi": [
+          "Găng Bảo Thạch",
+          "Kiếm Súng Hextech",
+          "Chùy Đoản Côn",
+          "Mũ Phù Thủy Rabadon",
+          "Quyền Trượng Thiên Thần"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/malzahar.webp"
+    },
+    {
+      "key": "DA_Mel19",
+      "api_name": "DA_Mel19",
+      "name": "Mel",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "R&B",
+        "Pháp Sư"
+      ],
+      "ability": {
+        "name": "Chuỗi Blues",
+        "description": "Bắn 30/30/60 tia năng lượng chia cho 3 kẻ địch gần nhất, mỗi tia gây 19/29/200 %i:scaleAP% sát thương phép và gây 1 cộng dồn Blues. Với mỗi 3 cộng dồn Blues, kẻ địch chịu thêm 5% sát thương từ Kỹ Năng này.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.1,
+        "top4_rate": 57.2,
+        "win_rate": 16.6,
+        "games": 1388778,
+        "recommended_items_vi": [
+          "Trượng Hư Vô",
+          "Quỷ Thư Morello",
+          "Ngọn Giáo Shojin",
+          "Găng Bảo Thạch",
+          "Bùa Xanh"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/mel.webp"
+    },
+    {
+      "key": "DA_MissFortune19",
+      "api_name": "DA_MissFortune19",
+      "name": "Miss Fortune",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "8-Bit",
+        "Nhạc Sĩ Tạo Hit"
+      ],
+      "ability": {
+        "name": "Phù Thủy Bi Lăn",
+        "description": "Bắn 1 viên bi lăn về phía mục tiêu, gây 165/250/2245 %i:scaleAD% %i:scaleAP% sát thương vật lý. Sau khi trúng 1 kẻ địch, nó tiếp tục nảy cho đến khi gây sát thương lên kẻ địch 12 lần, mỗi lần trúng giảm 30% sát thương. (Sát thương tối thiểu: 20%)",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.93,
+        "top4_rate": 59.9,
+        "win_rate": 19.4,
+        "games": 442084,
+        "recommended_items_vi": [
+          "Vô Cực Kiếm",
+          "Ngọn Giáo Shojin",
+          "Cuồng Đao Guinsoo",
+          "Cung Xanh",
+          "Kiếm Tử Thần"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/miss-fortune.webp"
+    },
+    {
+      "key": "DA_Mordekaiser19",
+      "api_name": "DA_Mordekaiser19",
+      "name": "Mordekaiser",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "Pentakill"
+      ],
+      "ability": {
+        "name": "Bàn Tay Diệt Vong",
+        "description": "Nhận 40% Chống Chịu trong thời gian ngắn. Triệu hồi một móng vuốt gây 100/150/800 %i:scaleAP% sát thương phép trên một đường thẳng cực rộng. 4 kẻ địch gần nhất chịu thêm 25% sát thương và bị kéo về phía Mordekaiser.\n\nTrong phần còn lại của giao tranh, nhận 20% Hút Máu Toàn Phần, tăng 1 Tầm Đánh và thay thế đòn đánh bằng cú nện gây 300/480/3000 %i:scaleAP% sát thương phép lên mục tiêu và 70/105/1500 %i:scaleAP% sát thương lên những kẻ địch khác trong phạm vi 2 ô.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.95,
+        "top4_rate": 61.7,
+        "win_rate": 11.3,
+        "games": 304102,
+        "recommended_items_vi": [
+          "Huyết Kiếm",
+          "Áo Choàng Bóng Tối",
+          "Cuồng Đao Guinsoo",
+          "Bàn Tay Công Lý",
+          "Găng Bảo Thạch"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/mordekaiser.webp"
+    },
+    {
+      "key": "DA_Nasus19",
+      "api_name": "DA_Nasus19",
+      "name": "Nasus",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "Cổ Điển",
+        "Vệ Sĩ"
+      ],
+      "ability": {
+        "name": "Hộ Thần Nghệ Thuật",
+        "description": "Tạo ra một vùng ảnh hưởng tráng lệ rộng 2 ô, tồn tại trong 5 giây. Trong thời gian hiệu lực, Nasus hồi 100/130/225 %i:scaleAP% máu mỗi giây và các đồng minh trong vùng được hồi 20/30/50 %i:scaleAP% máu. Kẻ địch chịu 30/45/70 %i:scaleAP% sát thương phép và bị Mê Hoặc nếu có Máu tối đa thấp hơn Nasus.\n\nKẻ địch bị Mê Hoặc sẽ trao hiệu ứng thưởng cho tướng Cổ Điển.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.44,
+        "top4_rate": 50.7,
+        "win_rate": 14.8,
+        "games": 966364,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa",
+          "Nỏ Sét"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/nasus.webp"
+    },
+    {
+      "key": "DA_Neeko19",
+      "api_name": "DA_Neeko19",
+      "name": "Neeko",
+      "cost": 1,
+      "role": null,
+      "traits": [
+        "K/DA",
+        "Diễn Tiếp",
+        "Phi Thường"
+      ],
+      "ability": {
+        "name": "Fan Club K/DA",
+        "description": "Triệu tập câu lạc bộ người hâm mộ K/DA, ném 3 dải hoa giấy vào mục tiêu, mỗi dải gây 70/105/155 %i:scaleAP% sát thương phép. Nếu chúng hạ gục kẻ địch, vĩnh viễn nhận 1% Sức Mạnh Phép Thuật.\n\nThưởng Hiện Tại: ? Sức Mạnh Phép Thuật",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.64,
+        "top4_rate": 47.3,
+        "win_rate": 12.2,
+        "games": 839177,
+        "recommended_items_vi": [
+          "Găng Bảo Thạch",
+          "Ngọn Giáo Shojin",
+          "Chùy Đoản Côn",
+          "Mũ Phù Thủy Rabadon",
+          "Bùa Xanh"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/neeko.webp"
+    },
+    {
+      "key": "DA_Nidalee19",
+      "api_name": "DA_Nidalee19",
+      "name": "Nidalee",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "Mariachi",
+        "Biên Đạo"
+      ],
+      "ability": {
+        "name": "Tiệc Vồ/Vũ Điệu Đời Thường",
+        "description": "Tiệc Vồ Mồi: Vồ 4/4/99 lần lên kẻ địch, gây 125/185/2000 %i:scaleAP% sát thương phép, tăng thêm 40/40/75% với mỗi cú vồ.\n\nVũ Điệu Đời Thường: Hồi 325/500/2000 %i:scaleAP% Máu. Phóng một ngọn giáo vào mục tiêu, gây 360/540/3000 %i:scaleAP% sát thương phép và rải 3 bông hoa quanh chúng. Hoa gây 80/120/500 %i:scaleAP% sát thương phép lên kẻ địch trong bán kính 1 ô sau một khoảng trễ ngắn.\n\nThi triển Tiệc Vồ Mồi ở Dạng Báo và Vũ Điệu Đời Thường ở Dạng Người.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.23,
+        "top4_rate": 73.5,
+        "win_rate": 27.2,
+        "games": 395816,
+        "recommended_items_vi": [
+          "Găng Bảo Thạch",
+          "Găng Đạo Tặc",
+          "Bàn Tay Công Lý",
+          "Ngọn Giáo Shojin",
+          "Mũ Phù Thủy Rabadon"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/nidalee.webp"
+    },
+    {
+      "key": "DA_Nunu19",
+      "api_name": "DA_Nunu19",
+      "name": "Nunu & Willump",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "Disco",
+        "Hát Chính"
+      ],
+      "ability": {
+        "name": "Đã đến giờ nhảy Disco!",
+        "description": "Nội tại: Nhận 10/10/40 Hồi Năng Lượng. Từ từ lăn 1 quả cầu disco, gây ? %i:scaleAP%  sát thương phép lên tất cả kẻ địch nó đi qua.\n\nKích hoạt: Trong thời gian giao tranh còn lại, di chuyển nhanh hơn, đồng thời tăng kích thước cũng như sát thương của Quả Cầu Disco thêm 30/30/200%.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.87,
+        "top4_rate": 61.0,
+        "win_rate": 20.8,
+        "games": 620627,
+        "recommended_items_vi": [
+          "Quỷ Thư Morello",
+          "Găng Đạo Tặc",
+          "Mũ Thích Nghi",
+          "Nỏ Sét",
+          "Găng Bảo Thạch"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/nunu-willump.webp"
+    },
+    {
+      "key": "DA_Olaf19",
+      "api_name": "DA_Olaf19",
+      "name": "Olaf",
+      "cost": 1,
+      "role": null,
+      "traits": [
+        "Pentakill",
+        "Rock",
+        "Dũng Sĩ"
+      ],
+      "ability": {
+        "name": "Ragnarok Và Rock 'n' Roll",
+        "description": "Nội Tại: Khi tấn công, hồi 18.5/27.7/46.06 %i:scaleHealth% %i:scaleAP% máu.\n\nKhi bị hạ gục, thay vào đó hồi đầy máu và nhận thêm 100% Tốc Độ Đánh, nhưng liên tục mất 22% Máu tối đa mỗi giây.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.42,
+        "top4_rate": 52.2,
+        "win_rate": 10.3,
+        "games": 1337423,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Cuồng Đao Guinsoo",
+          "Áo Choàng Lửa"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/olaf.webp"
+    },
+    {
+      "key": "DA_Pyke19",
+      "api_name": "DA_Pyke19",
+      "name": "Pyke",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "Rock",
+        "Ngoại Đạo"
+      ],
+      "ability": {
+        "name": "Hành Quyết Tới Đây",
+        "description": "Nội Tại: Mỗi khi 1 kẻ địch tụt xuống dưới 10/10/93% %i:scaleAP% Máu tối đa, lập tức thi triển lên chúng, rồi lướt về mục tiêu hiện tại.\n\nKích Hoạt: Gây 320/515/4000 %i:scaleAD% sát thương vật lý lên mục tiêu và 100/150/800 %i:scaleAD% lên tất cả kẻ địch khác theo hình chữ X. Hành quyết mọi kẻ địch dưới 10/10/93% %i:scaleAP% Máu.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.93,
+        "top4_rate": 62.0,
+        "win_rate": 14.6,
+        "games": 815418,
+        "recommended_items_vi": [
+          "Áo Choàng Bóng Tối",
+          "Bàn Tay Công Lý",
+          "Huyết Kiếm",
+          "Móng Vuốt Sterak",
+          "Găng Đạo Tặc"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/pyke.webp"
+    },
+    {
+      "key": "DA_Qiyana19",
+      "api_name": "DA_Qiyana19",
+      "name": "Qiyana",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "True Damage",
+        "Ngoại Đạo"
+      ],
+      "ability": {
+        "name": "Danh Sách Nhạc Ngẫu Nhiên",
+        "description": "Nội Tại: Vòng của Qiyana thay đổi màu sắc theo chu kỳ, ban cho Kỹ Năng của cô các hiệu ứng thưởng.\n\nKích Hoạt: Lướt đi để tấn công những kẻ địch trên một đường thẳng, gây 240/360/545 %i:scaleAD% %i:scaleAP% sát thương vật lý lên mục tiêu và 120/180/272.5 %i:scaleAD% %i:scaleAP% sát thương lên những kẻ địch khác trúng chiêu.\n\nĐỏ: Gây 20% sát thương cộng thêm\nXanh Lá: Hồi máu bằng 20% lượng sát thương gây ra\nXanh Lam: Hoàn trả 10 Năng Lượng\nVàng: Nhận 1 vàng và áp dụng ngẫu nhiên một hiệu ứng khác. (Vàng Nhận Được: ?)",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 5.06,
+        "top4_rate": 39.9,
+        "win_rate": 8.5,
+        "games": 245585,
+        "recommended_items_vi": [
+          "Bàn Tay Công Lý",
+          "Áo Choàng Bóng Tối",
+          "Kiếm Tử Thần",
+          "Huyết Kiếm",
+          "Quyền Năng Khổng Lồ"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/qiyana.webp"
+    },
+    {
+      "key": "DA_Rakan19",
+      "api_name": "DA_Rakan19",
+      "name": "Rakan",
+      "cost": 7,
+      "role": null,
+      "traits": [
+        "Nhóm Nhạc Nam",
+        "Biên Đạo"
+      ],
+      "ability": {
+        "name": "Bay Lượn Như Chim Công",
+        "description": "Lao tới một nhóm kẻ địch gần đó, sau đó hất 8/8/32 lông vũ chia đều cho các kẻ địch trong phạm vi 1 ô, mỗi chiếc gây 115/190/2400 %i:scaleAP% sát thương phép.LCK Mùa Xuân 2023 chính đánh trúng kẻ địch trong phạm vi 2 ô và hất tung chúng trong chốc lát.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 2.03,
+        "top4_rate": 96.1,
+        "win_rate": 39.4,
+        "games": 193757,
+        "recommended_items_vi": [
+          "Găng Đạo Tặc",
+          "Găng Bảo Thạch",
+          "Bàn Tay Công Lý",
+          "Mũ Thích Nghi",
+          "Quỷ Thư Morello"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/rakan.webp"
+    },
+    {
+      "key": "DA_Rell19",
+      "api_name": "DA_Rell19",
+      "name": "Rell",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "R&B",
+        "Phối Nhịp"
+      ],
+      "ability": {
+        "name": "Pháo Nhịp Điệu / Kim Mã Chiến",
+        "description": "Pháo Nhịp Điệu: Trong 4 giây, nhận 650/800/2000 %i:scaleAP% Lá Chắn và triệu hồi 3 chiếc loa. Mỗi giây, chúng phát ra một đợt sóng âm, gây 104/156/1950 %i:scaleArmor% %i:scaleMR% sát thương phép lên kẻ địch trúng chiêu.\n\nKim Mã Chiến: Lao vào đám đông kẻ địch, gây 124.8/187.2/39000 %i:scaleArmor% %i:scaleMR% sát thương phép lên kẻ địch ở trung tâm và 187.2/280.8/39000 %i:scaleArmor% %i:scaleMR% sát thương chia ra cho các kẻ địch trong phạm vi 2 ô.\n\nThi triển Pháo Nhịp Điệu khi không cưỡi ngựa và Kim Mã Chiến khi đang cưỡi ngựa.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.86,
+        "top4_rate": 61.6,
+        "win_rate": 19.8,
+        "games": 643924,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa",
+          "Vương Miện Hoàng Gia"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/rell.webp"
+    },
+    {
+      "key": "DA_RenataGlasc19",
+      "api_name": "DA_RenataGlasc19",
+      "name": "Renata Glasc",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "Cổ Điển",
+        "Biên Đạo"
+      ],
+      "ability": {
+        "name": "Biện Pháp Thù Địch",
+        "description": "Bắn 1 khuông nhạc vào mục tiêu, áp dụng 2 cộng dồn Độc Tố. Các cộng dồn Độc Tố gây 160/240/580 %i:scaleAP% sát thương phép trong 15 giây. Ngoài ra, áp dụng 1 cộng dồn Độc Tố lên 2 kẻ địch ở gần, ưu tiên những kẻ địch chưa bị trúng độc.\n\nKẻ địch bị Mê Hoặc trong 3 giây khi trúng Độc Tố, tăng lên 6 giây nếu cấp sao của chúng thấp hơn của Renata.\n\nKẻ địch bị Mê Hoặc trao hiệu ứng thưởng cho các tướng Cổ Điển.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 5.16,
+        "top4_rate": 37.3,
+        "win_rate": 8.1,
+        "games": 341764,
+        "recommended_items_vi": [
+          "Quyền Trượng Thiên Thần",
+          "Kiếm Súng Hextech",
+          "Bùa Xanh",
+          "Găng Bảo Thạch",
+          "Ngọn Giáo Shojin"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/renata-glasc.webp"
+    },
+    {
+      "key": "DA_Renekton19",
+      "api_name": "DA_Renekton19",
+      "name": "Renekton",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "Pop Bãi Biển",
+        "Hát Chính"
+      ],
+      "ability": {
+        "name": "Rock Cá Sấu",
+        "description": "Hóa lớn, nhận 180/230/325 %i:scaleAP% Máu tối đa cho đến hết giao tranh. Sau đó xoay tròn, gây 176/281.8/486.24 %i:scaleHealth% %i:scaleAD% sát thương vật lý lên những kẻ địch liền kề.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.72,
+        "top4_rate": 46.6,
+        "win_rate": 8.2,
+        "games": 566529,
+        "recommended_items_vi": [
+          "Vô Cực Kiếm",
+          "Bàn Tay Công Lý",
+          "Móng Vuốt Sterak",
+          "Thú Tượng Thạch Giáp",
+          "Huyết Kiếm"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/renekton.webp"
+    },
+    {
+      "key": "DA_Samira19",
+      "api_name": "DA_Samira19",
+      "name": "Samira",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "Cổ Điển",
+        "Ngoại Đạo",
+        "Xạ Thuật Sư"
+      ],
+      "ability": {
+        "name": "Đạn Và Hoa Hồng",
+        "description": "Nội Tại: Khi Samira chí mạng một kẻ địch, kẻ đó bị Mê Hoặc trong 7 giây.\n\nKích Hoạt: Bắn 10 viên đạn vào mục tiêu hiện tại, mỗi viên gây 42/63/95 %i:scaleAD% %i:scaleAP% sát thương.\n\nNhững kẻ địch bị Mê Hoặc sẽ ban hiệu ứng thưởng cho tướng Cổ Điển.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.98,
+        "top4_rate": 40.8,
+        "win_rate": 8.8,
+        "games": 354917,
+        "recommended_items_vi": [
+          "Vô Cực Kiếm",
+          "Cung Xanh",
+          "Ngọn Giáo Shojin",
+          "Cuồng Đao Guinsoo",
+          "Kiếm Tử Thần"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/samira.webp"
+    },
+    {
+      "key": "DA_Senna19",
+      "api_name": "DA_Senna19",
+      "name": "Senna",
+      "cost": 3,
+      "role": null,
+      "traits": [
+        "True Damage",
+        "Nhạc Sĩ Tạo Hit"
+      ],
+      "ability": {
+        "name": "Âm Dội Hủy Diệt",
+        "description": "Bắn vào mục tiêu, gây 200/300/480 %i:scaleAD% %i:scaleAP% sát thương vật lý và đánh dấu chúng. Nếu mục tiêu đã bị đánh dấu, thay vào đó kích nổ dấu ấn, gây 300/450/720 %i:scaleAD% %i:scaleAP% sát thương.\n\nKhi kích nổ dấu ấn hoặc hạ gục kẻ địch bị đánh dấu, nhận 8% Khuếch Đại Sát Thương cho đến hết giao tranh.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 5.13,
+        "top4_rate": 37.9,
+        "win_rate": 7.2,
+        "games": 222877,
+        "recommended_items_vi": [
+          "Vô Cực Kiếm",
+          "Ngọn Giáo Shojin",
+          "Cuồng Đao Guinsoo",
+          "Cung Xanh",
+          "Kiếm Tử Thần"
+        ]
+      },
+      "tier": "D",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/senna.webp"
+    },
+    {
+      "key": "DA_Seraphine19_Indie",
+      "api_name": "DA_Seraphine19_Indie",
+      "name": "Seraphine",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "Ca Sĩ Độc Lập"
+      ],
+      "ability": {
+        "name": "Livestream Nổi Bật",
+        "description": "Indie: Tung ra luồng nốt nhạc về phía mục tiêu trong khi tạo dáng cho người hâm mộ, gây 550/825/1160 %i:scaleAP% sát thương phép trong 2,5 giây.\n\nTân Binh: Tung thêm nốt nhạc vào những kẻ địch ở gần.\n\nSiêu Sao: Tung nốt cao vào mọi kẻ địch.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.13,
+        "top4_rate": 56.1,
+        "win_rate": 20.2,
+        "games": 671369,
+        "recommended_items_vi": [
+          "Trượng Hư Vô",
+          "Ngọn Giáo Shojin",
+          "Quỷ Thư Morello",
+          "Găng Bảo Thạch",
+          "Bùa Xanh"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/seraphine.webp"
+    },
+    {
+      "key": "DA_Sett19",
+      "api_name": "DA_Sett19",
+      "name": "Sett",
+      "cost": 1,
+      "role": null,
+      "traits": [
+        "Heartsteel",
+        "Hát Chính"
+      ],
+      "ability": {
+        "name": "Sống Đời Của Ta",
+        "description": "Nội Tại: Nhận thêm 30% Máu tối đa từ mọi nguồn.\n\nKích Hoạt: Hồi 228/260/311 %i:scaleAP% %i:scaleHealth% Máu. Sau đó đánh mục tiêu hai lần, gây 49/88/159 %i:scaleHealth% sát thương vật lý mỗi đòn.\n\n? Nâng Cấp Heartsteel: ? Mỗi 4 giây, hồi 4% Máu tối đa, tăng thêm tối đa 100% dựa trên Máu đã mất.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 5.26,
+        "top4_rate": 35.4,
+        "win_rate": 5.3,
+        "games": 538192,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa",
+          "Bàn Tay Công Lý"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/sett.webp"
+    },
+    {
+      "key": "DA_Shyvana19",
+      "api_name": "DA_Shyvana19",
+      "name": "Shyvana",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Ionic Spark",
+        "Hát Chính"
+      ],
+      "ability": {
+        "name": "Long Lực",
+        "description": "Nội tại: Khi còn 70/70/95% Máu, biến thành Dạng Rồng. Trong Dạng Rồng, nhận 250/450/3000 Máu tối đa và 150/150/250% Tốc Độ Đánh; mỗi đòn đánh thứ 3 gây thêm 100/150/3000 %i:scaleAP% sát thương phép trong vùng 1 ô.\n\nKích hoạt: Nhận ? %i:scaleHealth% %i:scaleAP% Lá Chắn trong 4 giây.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.22,
+        "top4_rate": 55.6,
+        "win_rate": 12.4,
+        "games": 957502,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Tâm Linh",
+          "Giáp Máu Warmog",
+          "Áo Choàng Lửa",
+          "Vương Miện Hoàng Gia"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/shyvana.webp"
+    },
+    {
+      "key": "DA_Smeech19",
+      "api_name": "DA_Smeech19",
+      "name": "Smeech",
+      "cost": 7,
+      "role": null,
+      "traits": [
+        "Jazz",
+        "Đồ Tể"
+      ],
+      "ability": {
+        "name": "Nổi Lên",
+        "description": "Nội Tại: Nhận từ 1/1/4 đến 4/4/10 Nhịp mỗi đòn đánh. Mỗi 4 giây, thi triển.\n\nKích Hoạt: Nhận 250/375/40000 %i:scaleAP% Lá Chắn trong 3/3/10 giây và gây 100/150/4000 %i:scaleAD% sát thương vật lý lên tất cả kẻ địch trong phạm vi 2 ô. Sau đó tấn công mục tiêu hiện tại 4 lần, mỗi lần gây 215/325/2600 %i:scaleAD% sát thương vật lý + 12/18/350 %i:scaleAD% cho mỗi Nhịp.\n\nSau khi tung ra 15 Nhịp, nhận 1 Ấn của một tộc/hệ bạn chưa kích hoạt và tăng số Nhịp cần thiết.\n\n(Nhịp đã tung: ?/15)",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 2.71,
+        "top4_rate": 83.1,
+        "win_rate": 33.3,
+        "games": 630903,
+        "recommended_items_vi": [
+          "Huyết Kiếm",
+          "Móng Vuốt Sterak",
+          "Quyền Năng Khổng Lồ",
+          "Bàn Tay Công Lý",
+          "Áo Choàng Bóng Tối"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/smeech.webp"
+    },
+    {
+      "key": "DA_Sona19",
+      "api_name": "DA_Sona19",
+      "name": "Sona",
+      "cost": 7,
+      "role": null,
+      "traits": [
+        "Nhà Sản Xuất",
+        "Kết Hợp"
+      ],
+      "ability": {
+        "name": "Kết Hợp Cùng Sona",
+        "description": "Nội tại: Không thể đánh. Thay vào đó, mỗi 3 giây, nhận ? Năng Lượng, gây 120/180/1000 %i:scaleAP% sát thương phép lên 3/3/10 kẻ địch gần nhất và cho 2/2/5 đồng minh 40/65/9999 %i:scaleAP% Lá Chắn trong 3/3/10 giây. Sona Không Thể Bị Cản Phá.\n\nKích hoạt: Phóng sóng âm khắp chiến trường, gây 1500/2400/9999999 %i:scaleAP% sát thương phép chia đều cho toàn bộ kẻ địch và Làm Choáng chúng trong 2/2/30 giây. Đồng minh nhận tổng cộng 250/450/99999 %i:scaleAP% Lá Chắn chia đều cho nhau trong 5/5/10 giây.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 2.63,
+        "top4_rate": 81.4,
+        "win_rate": 42.8,
+        "games": 110778,
+        "recommended_items_vi": [
+          "Mũ Thích Nghi",
+          "Bùa Xanh",
+          "Găng Bảo Thạch",
+          "Quyền Trượng Thiên Thần",
+          "Ngọn Giáo Shojin"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/sona.webp"
+    },
+    {
+      "key": "DA_Swain19",
+      "api_name": "DA_Swain19",
+      "name": "Swain",
+      "cost": 3,
+      "role": null,
+      "traits": [
+        "Rock",
+        "Pháp Sư",
+        "Hát Chính"
+      ],
+      "ability": {
+        "name": "Luận Án Của Ác Quỷ",
+        "description": "Tiến vào Dạng Quỷ, nhận 220/275/400 %i:scaleAP% Máu tối đa và gây 20/30/48 %i:scaleAP% sát thương phép lên kẻ địch liền kề mỗi giây. Những lần tung chiêu tiếp theo hồi lại 275/350/475 %i:scaleAP% Máu và tăng sát thương thêm 5/8/12 %i:scaleAP%.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.53,
+        "top4_rate": 49.4,
+        "win_rate": 12.4,
+        "games": 1744184,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa",
+          "Găng Đạo Tặc"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/swain.webp"
+    },
+    {
+      "key": "DA_Syndra19",
+      "api_name": "DA_Syndra19",
+      "name": "Syndra",
+      "cost": 3,
+      "role": null,
+      "traits": [
+        "Pop Bãi Biển",
+        "Biên Đạo"
+      ],
+      "ability": {
+        "name": "Giao Bóng",
+        "description": "Đập 1 quả bóng chuyền vào mục tiêu, gây 330/495/790 %i:scaleAP% sát thương phép. Bóng sẽ nảy sang kẻ địch có ít trang bị nhất phía sau mục tiêu, gây 110/165/265 %i:scaleAP% sát thương phép.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.46,
+        "top4_rate": 51.7,
+        "win_rate": 10.0,
+        "games": 387696,
+        "recommended_items_vi": [
+          "Găng Bảo Thạch",
+          "Ngọn Giáo Shojin",
+          "Bùa Xanh",
+          "Mũ Phù Thủy Rabadon",
+          "Quyền Trượng Thiên Thần"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/syndra.webp"
+    },
+    {
+      "key": "DA_Taliyah19",
+      "api_name": "DA_Taliyah19",
+      "name": "Taliyah",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "Pop Bãi Biển",
+        "Diễn Tiếp"
+      ],
+      "ability": {
+        "name": "Lướt Sóng Khán Giả",
+        "description": "Ném 3 tảng đá vào mục tiêu, mỗi tảng gây 200/300/2000 %i:scaleAP% sát thương phép.\n\nMỗi lần tung chiêu thứ 3/3/1, nhanh chóng đổi vị trí và thay vào đó lướt đi theo một đường thẳng. Kẻ địch trúng chiêu chịu sát thương phép bằng 160/240/2000 %i:scaleAP% + 3/4/50% %i:scaleAP% Máu tối đa và bị hất tung trong chốc lát.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.79,
+        "top4_rate": 65.0,
+        "win_rate": 14.0,
+        "games": 263781,
+        "recommended_items_vi": [
+          "Găng Bảo Thạch",
+          "Ngọn Giáo Shojin",
+          "Mũ Phù Thủy Rabadon",
+          "Bùa Xanh",
+          "Trượng Hư Vô"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/taliyah.webp"
+    },
+    {
+      "key": "DA_Taric19",
+      "api_name": "DA_Taric19",
+      "name": "Taric",
+      "cost": 1,
+      "role": null,
+      "traits": [
+        "Pop Bãi Biển",
+        "Dũng Sĩ"
+      ],
+      "ability": {
+        "name": "Âm Dội Du Dương",
+        "description": "Cho Taric và một đồng minh bị thương ở gần 275/350/500 %i:scaleAP% Lá Chắn trong 4 giây.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.48,
+        "top4_rate": 51.7,
+        "win_rate": 10.2,
+        "games": 827158,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa",
+          "Giáp Vai Nguyệt Thần"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/taric.webp"
+    },
+    {
+      "key": "DA_Teemo19",
+      "api_name": "DA_Teemo19",
+      "name": "Teemo",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "Hyperpop",
+        "Khuấy Động"
+      ],
+      "ability": {
+        "name": "Gây Sốt",
+        "description": "Nội Tại: Đòn đánh áp dụng Lây Lan, gây 85/130/1337 %i:scaleAP% sát thương phép trong 15 giây. Kẻ địch bị lây nhiễm sẽ biến thành thây ma khi bị hạ gục, tìm kiếm những kẻ địch chưa bị ảnh hưởng và phát nổ, gây 70/105/800 %i:scaleAP% sát thương lên kẻ địch liền kề và áp dụng Lây Lan.\n\nKích Hoạt: Phóng ra một cây nấm áp dụng Lây Lan lên kẻ địch trong bán kính 3 ô và gây 460/725/13337 %i:scaleAP% sát thương phép, giảm đi 20% với mỗi ô cách xa tâm.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.18,
+        "top4_rate": 74.0,
+        "win_rate": 26.2,
+        "games": 345265,
+        "recommended_items_vi": [
+          "Ngọn Giáo Shojin",
+          "Găng Bảo Thạch",
+          "Mũ Phù Thủy Rabadon",
+          "Bùa Xanh",
+          "Trượng Hư Vô"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/teemo.webp"
+    },
+    {
+      "key": "DA_Thresh19",
+      "api_name": "DA_Thresh19",
+      "name": "Thresh",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Cổ Điển",
+        "Hát Chính"
+      ],
+      "ability": {
+        "name": "Con Đường Tăm Tối (Điệp Khúc)",
+        "description": "Nội Tại: Sau mỗi 6 giây, Mê Hoặc kẻ địch ở xa nhất chưa bị Mê Hoặc trong 12 giây.\n\nKích Hoạt: Hồi 300/400/2000 %i:scaleAP% máu. Sau đó, hút 80/100/1000 %i:scaleAP% Máu tối đa từ tối đa 3 kẻ địch gần đó trong 3 giây. Trong khi hút máu, nhận 15% Chống Chịu.\n\nKẻ địch bị Mê Hoặc sẽ trao hiệu ứng thưởng cho tướng Cổ Điển.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.07,
+        "top4_rate": 57.4,
+        "win_rate": 18.0,
+        "games": 669334,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Tâm Linh",
+          "Vương Miện Hoàng Gia",
+          "Giáp Máu Warmog",
+          "Áo Choàng Lửa"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/thresh.webp"
+    },
+    {
+      "key": "DA_Tibbers19",
+      "api_name": "DA_Tibbers19",
+      "name": "Tibbers",
+      "cost": 3,
+      "role": null,
+      "traits": [
+        "Ionic Spark",
+        "Vệ Sĩ"
+      ],
+      "ability": {
+        "name": "Bạn Thân Của Phái Đẹp",
+        "description": "Nội Tại: Khi còn 30% Máu hoặc khi Annie mạnh nhất của bạn bị hạ gục, trở nên điên cuồng, nhận 300/500/800 Máu tối đa, 100% Sức Mạnh Công Kích và 200% Tốc Độ Đánh giảm dần trong 6 giây.\n\nKích Hoạt: Nhận 550/650/800 %i:scaleAP% Lá Chắn trong 4 giây. Nếu đang điên cuồng, làm mới lượng Tốc Độ Đánh đang giảm dần.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.24,
+        "top4_rate": 55.2,
+        "win_rate": 11.7,
+        "games": 424702,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa",
+          "Găng Đạo Tặc"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tibbers.webp"
+    },
+    {
+      "key": "DA_Tristana19",
+      "api_name": "DA_Tristana19",
+      "name": "Tristana",
+      "cost": 2,
+      "role": null,
+      "traits": [
+        "Hyperpop",
+        "Nhạc Sĩ Tạo Hit"
+      ],
+      "ability": {
+        "name": "Kẻ Lắc Lư",
+        "description": "Ném bom vào 3 kẻ địch ở gần và kích nổ chúng, mỗi quả gây 140/210/315 %i:scaleAD% %i:scaleAP% sát thương vật lý. Vụ nổ cuối cùng, thay vào đó gây 280/420/630 %i:scaleAD% %i:scaleAP% sát thương.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.12,
+        "top4_rate": 56.4,
+        "win_rate": 19.2,
+        "games": 465430,
+        "recommended_items_vi": [
+          "Vô Cực Kiếm",
+          "Kiếm Tử Thần",
+          "Cuồng Đao Guinsoo",
+          "Ngọn Giáo Shojin",
+          "Diệt Khổng Lồ"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tristana.webp"
+    },
+    {
+      "key": "DA_TwistedFate19",
+      "api_name": "DA_TwistedFate19",
+      "name": "Twisted Fate",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "Tango",
+        "Xạ Thuật Sư"
+      ],
+      "ability": {
+        "name": "Cortado Biến Số",
+        "description": "Nội tại: Khi bắt đầu giao tranh, rút một lá bài cho mỗi tướng trong cửa hàng. Nếu cửa hàng đã được làm mới trong vòng này, nhận chiến lợi phẩm dựa trên các lá đã rút!\n\n? 1 hoặc 2 lá cùng loại: 1/1/100 Vàng\n? 3 lá cùng loại: Tướng ngẫu nhiên\n? 4 lá cùng loại: Hộp Bí Ẩn\n? 5 lá cùng loại: Hộp Bí Ẩn Hoàng Gia!\n\nKích hoạt: 5 đòn đánh tiếp theo nhận 100% Tốc Độ Đánh và được thay bằng các lá bài gây 100/150/2000 %i:scaleAP% sát thương phép lên mục tiêu, cùng 30/45/1000 %i:scaleAP% sát thương phép lên 2 kẻ địch ở gần.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.57,
+        "top4_rate": 68.4,
+        "win_rate": 19.7,
+        "games": 674717,
+        "recommended_items_vi": [
+          "Cuồng Đao Guinsoo",
+          "Găng Bảo Thạch",
+          "Kiếm Súng Hextech",
+          "Bùa Đỏ",
+          "Trượng Hư Vô"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/twisted-fate.webp"
+    },
+    {
+      "key": "DA_Varus19",
+      "api_name": "DA_Varus19",
+      "name": "Varus",
+      "cost": 1,
+      "role": null,
+      "traits": [
+        "Rock",
+        "Diễn Tiếp"
+      ],
+      "ability": {
+        "name": "Một Ngàn Mũi Tên",
+        "description": "Bắn một cơn mưa tên, gây 275/415/660 %i:scaleAD% %i:scaleAP% sát thương vật lý lên mục tiêu và 137.5/207.5/330 %i:scaleAD% %i:scaleAP% sát thương lên các kẻ địch liền kề. Làm Chậm chúng đi 20% trong 4 giây.\n\nLàm Chậm: Giảm Tốc Độ Đánh",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.79,
+        "top4_rate": 44.9,
+        "win_rate": 6.6,
+        "games": 320207,
+        "recommended_items_vi": [
+          "Ngọn Giáo Shojin",
+          "Vô Cực Kiếm",
+          "Cuồng Đao Guinsoo",
+          "Bùa Xanh",
+          "Diệt Khổng Lồ"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/varus.webp"
+    },
+    {
+      "key": "DA_Vayne19",
+      "api_name": "DA_Vayne19",
+      "name": "Vayne",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Rock",
+        "Xạ Thuật Sư"
+      ],
+      "ability": {
+        "name": "Thời Khắc Đen Tối Nhất",
+        "description": "Nội Tại: Khi thi triển hoặc khi trúng đòn, nhào lộn và nhận 50% %i:scaleAP% Chống Chịu trong 2 giây. (4 giây hồi chiêu)\n\nKích Hoạt: Nhận sức mạnh hắc ám, cường hóa 3 đòn đánh tiếp theo để gây 175/265/2400 %i:scaleAD% sát thương vật lý + 1.5/2.5/20% Máu tối đa của mục tiêu dưới dạng sát thương chuẩn.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.12,
+        "top4_rate": 58.0,
+        "win_rate": 12.5,
+        "games": 878425,
+        "recommended_items_vi": [
+          "Cuồng Đao Guinsoo",
+          "Thịnh Nộ Thủy Quái",
+          "Vô Cực Kiếm",
+          "Cung Xanh",
+          "Kiếm Tử Thần"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/vayne.webp"
+    },
+    {
+      "key": "DA_Vi19",
+      "api_name": "DA_Vi19",
+      "name": "Vi",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "EDM",
+        "Dũng Sĩ"
+      ],
+      "ability": {
+        "name": "Thả Beat Thôi Nào",
+        "description": "Triệu hồi 2 nắm đấm ảo ảnh khổng lồ. Nhận 300/400/500 %i:scaleAP% Lá Chắn trong 2 giây và ban 125/165/215 %i:scaleAP% Lá Chắn cho 2/2/10 đồng minh ở gần. Nện mục tiêu 5/5/40 lần, mỗi lần gây 130/200/1000 %i:scaleAD% sát thương vật lý lên mục tiêu và 35/55/400 %i:scaleAD% sát thương lên tất cả kẻ địch khác trong phạm vi 2 ô.\n\n? Nâng Cấp EDM: ? Nện thêm một lần nữa và hồi máu bằng 15% lượng sát thương gây ra bởi kỹ năng này.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.94,
+        "top4_rate": 60.0,
+        "win_rate": 19.2,
+        "games": 674022,
+        "recommended_items_vi": [
+          "Huyết Kiếm",
+          "Móng Vuốt Sterak",
+          "Quyền Năng Khổng Lồ",
+          "Găng Đạo Tặc",
+          "Bàn Tay Công Lý"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/vi.webp"
+    },
+    {
+      "key": "DA_Viego19",
+      "api_name": "DA_Viego19",
+      "name": "Viego",
+      "cost": 3,
+      "role": null,
+      "traits": [
+        "Pentakill",
+        "Biên Đạo",
+        "Đồ Tể"
+      ],
+      "ability": {
+        "name": "Tách Biệt",
+        "description": "Triệu hồi ? thanh kiếm quanh mục tiêu. Sau thoáng chốc, đâm xuyên chúng, gây 31/47/74 %i:scaleAD% %i:scaleAP% sát thương vật lý với mỗi thanh kiếm.\n\nCứ tham gia hạ gục 8 lần thì nhận vĩnh viễn một thanh kiếm. (Số lần tham gia hạ gục hiện tại: ?)",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.4,
+        "top4_rate": 52.0,
+        "win_rate": 11.8,
+        "games": 1043219,
+        "recommended_items_vi": [
+          "Bàn Tay Công Lý",
+          "Vô Cực Kiếm",
+          "Áo Choàng Bóng Tối",
+          "Huyết Kiếm",
+          "Quyền Năng Khổng Lồ"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/viego.webp"
+    },
+    {
+      "key": "DA_Vladimir19",
+      "api_name": "DA_Vladimir19",
+      "name": "Vladimir",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "Cổ Điển",
+        "Pháp Sư"
+      ],
+      "ability": {
+        "name": "Bóng Ma Nhà Hát",
+        "description": "Nội tại: Khi một kẻ địch bị Cào Xé, chúng sẽ bị Thu Hút cho đến hết giao tranh.\n\nKích hoạt: Gây 120/180/999 %i:scaleAP% sát thương phép lên 3 kẻ địch gần nhất, 20% Cào Xé chúng trong ? giây và hồi máu bằng ? lượng sát thương gây ra.\n\nCứ mỗi lần thi triển thứ 5/5/1, thả một chiếc đèn chùm xuống giữa sân đấu. Chiếc đèn gây 400/640/9999 %i:scaleAP% sát thương phép lên tất cả kẻ địch, giảm đi 10% với mỗi ô mà chúng cách tâm chấn.\n\nCào Xé: Giảm Kháng Phép\nCác tướng Cổ Điển có thể Thu Hút kẻ địch, nhận thêm hiệu ứng thưởng khi tấn công chúng.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 3.9,
+        "top4_rate": 60.4,
+        "win_rate": 19.6,
+        "games": 705218,
+        "recommended_items_vi": [
+          "Quỷ Thư Morello",
+          "Bùa Xanh",
+          "Mũ Thích Nghi",
+          "Găng Bảo Thạch",
+          "Ngọn Giáo Shojin"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/vladimir.webp"
+    },
+    {
+      "key": "DA_Wukong19",
+      "api_name": "DA_Wukong19",
+      "name": "Ngộ Không",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Cổ Phong"
+      ],
+      "ability": {
+        "name": "Mánh Khóe Của Vô Số Kẻ Lừa Đảo Huyền Thoại",
+        "description": "Hồi 483/644.4/2349.92 %i:scaleHealth% %i:scaleAP% Máu và phóng ra 6 phân thân theo vòng tròn 2 ô rồi nhanh chóng quay lại. Các phân thân đánh cắp 5 Giáp và Kháng Phép từ những kẻ địch chúng đi qua và gây 30/45/2500 %i:scaleAD% sát thương vật lý. Khi phân thân quay lại, Ngộ Không nhận được chỉ số chống chịu đã đánh cắp.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.51,
+        "top4_rate": 48.1,
+        "win_rate": 14.3,
+        "games": 239271,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa",
+          "Vuốt Rồng"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/wukong.webp"
+    },
+    {
+      "key": "DA_Xayah19",
+      "api_name": "DA_Xayah19",
+      "name": "Xayah",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Cổ Phong",
+        "Nhạc Sĩ Tạo Hit"
+      ],
+      "ability": {
+        "name": "Lông Vũ Bay Như Lá Trong Gió",
+        "description": "Triệu hồi 30/30/60 lông vũ tấn công mục tiêu, mỗi chiếc gây 25/38/166 %i:scaleAD% %i:scaleAP% sát thương vật lý và giảm 1 Giáp.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.68,
+        "top4_rate": 45.4,
+        "win_rate": 12.4,
+        "games": 313513,
+        "recommended_items_vi": [
+          "Vô Cực Kiếm",
+          "Ngọn Giáo Shojin",
+          "Cung Xanh",
+          "Cuồng Đao Guinsoo",
+          "Kiếm Tử Thần"
+        ]
+      },
+      "tier": "D",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/xayah.webp"
+    },
+    {
+      "key": "DA_Yasuo19",
+      "api_name": "DA_Yasuo19",
+      "name": "Yasuo",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "True Damage",
+        "Đồ Tể"
+      ],
+      "ability": {
+        "name": "Trăng Trối",
+        "description": "Lao tới và đâm về phía trước, gây 180/270/1400 %i:scaleAD% sát thương vật lý lên kẻ địch theo đường thẳng.\n\nMỗi lần tung chiêu thứ 3, hất tung mục tiêu và gây 400/600/2500 %i:scaleAD% sát thương vật lý. Sau đó đập chúng xuống, gây 210/315/2200 %i:scaleAD% %i:scaleAP% sát thương vật lý lên kẻ địch trong phạm vi 1/1/2 ô.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.31,
+        "top4_rate": 53.8,
+        "win_rate": 11.7,
+        "games": 364886,
+        "recommended_items_vi": [
+          "Huyết Kiếm",
+          "Quyền Năng Khổng Lồ",
+          "Bàn Tay Công Lý",
+          "Móng Vuốt Sterak",
+          "Vô Cực Kiếm"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/yasuo.webp"
+    },
+    {
+      "key": "DA_Yone19",
+      "api_name": "DA_Yone19",
+      "name": "Yone",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Heartsteel",
+        "Đồ Tể"
+      ],
+      "ability": {
+        "name": "Hai Mặt",
+        "description": "Nội Tại: Kỹ năng này tỉ lệ với Sức Mạnh Công Kích hoặc Sức Mạnh Phép Thuật, tùy vào chỉ số nào cao hơn. Đòn đánh gây 55/82/123 %i:scaleAD% sát thương vật lý.\n\nKích Hoạt: Chém liên hoàn vào mục tiêu và tối đa 2 kẻ địch ở gần 10/10/30 lần, mỗi lần gây 42/63/350 %i:scaleAD% sát thương vật lý. Sau loạt tấn công, tung ra một nhát chém cực mạnh gây 200/300/1500 %i:scaleAD% sát thương vật lý lên mục tiêu.\n\n? Nâng Cấp Heartsteel: ? Chiêu thức chém thêm 2 lần và bỏ qua ? 25%? 25% Giáp.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.18,
+        "top4_rate": 56.3,
+        "win_rate": 13.9,
+        "games": 918724,
+        "recommended_items_vi": [
+          "Huyết Kiếm",
+          "Quyền Năng Khổng Lồ",
+          "Bàn Tay Công Lý",
+          "Móng Vuốt Sterak",
+          "Găng Đạo Tặc"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/yone.webp"
+    },
+    {
+      "key": "DA_Yorick19",
+      "api_name": "DA_Yorick19",
+      "name": "Yorick",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Pentakill",
+        "Dũng Sĩ"
+      ],
+      "ability": {
+        "name": "Vũ Khúc Tử Thần",
+        "description": "Chơi một bản solo hoành tráng, hồi 544/712/2337 %i:scaleHealth% %i:scaleAP% Máu và tạo ra một khu vực 2 ô gây 25/40/1250 %i:scaleAP% sát thương phép mỗi giây cho các kẻ địch. Nốt nhạc cuối cùng gây 100/150/2400 %i:scaleAP% sát thương lên những kẻ địch bên trong và Làm Chậm chúng đi 20% trong 4 giây.\n\nLàm Chậm: Giảm Tốc Độ Đánh",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.17,
+        "top4_rate": 57.2,
+        "win_rate": 12.0,
+        "games": 1226757,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Áo Choàng Lửa",
+          "Lời Thề Hộ Vệ"
+        ]
+      },
+      "tier": "A",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/yorick.webp"
+    },
+    {
+      "key": "DA_Yunara19",
+      "api_name": "DA_Yunara19",
+      "name": "Yunara",
+      "cost": 1,
+      "role": null,
+      "traits": [
+        "Ionic Spark",
+        "Tốc Kích"
+      ],
+      "ability": {
+        "name": "Kết Linh Thiếu Nữ",
+        "description": "Trong phần còn lại của giao tranh, các đòn đánh bắn ra thêm 1 quả cầu gây 16/25/37 %i:scaleAD% %i:scaleAP% sát thương vật lý.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 5.31,
+        "top4_rate": 35.1,
+        "win_rate": 6.1,
+        "games": 261546,
+        "recommended_items_vi": [
+          "Cuồng Đao Guinsoo",
+          "Vô Cực Kiếm",
+          "Thịnh Nộ Thủy Quái",
+          "Cung Xanh",
+          "Diệt Khổng Lồ"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/yunara.webp"
+    },
+    {
+      "key": "DA_Yuumi19",
+      "api_name": "DA_Yuumi19",
+      "name": "Yuumi",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Illbeats",
+        "Diễn Tiếp"
+      ],
+      "ability": {
+        "name": "Đặt Đĩa Nhạc Lên Đầu Nào",
+        "description": "Ném ra một chiếc đĩa xoay gây 195/295/1500 %i:scaleAP% sát thương phép và chồng lên đầu mục tiêu, giảm Kháng Phép của kẻ đó đi 1 mỗi giây.\n\nKhi mục tiêu có 5 chiếc đĩa, chồng đĩa sẽ đổ sụp, gây 40% tổng sát thương của chồng đĩa trên mục tiêu và 40% sát thương chia đều cho 4 kẻ địch lân cận.\n\nNếu một kẻ địch bị hạ gục khi đang có đĩa, đĩa sẽ bay sang kẻ địch khác.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.08,
+        "top4_rate": 58.1,
+        "win_rate": 14.7,
+        "games": 629184,
+        "recommended_items_vi": [
+          "Găng Bảo Thạch",
+          "Trượng Hư Vô",
+          "Bùa Xanh",
+          "Quỷ Thư Morello",
+          "Ngọn Giáo Shojin"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/yuumi.webp"
+    },
+    {
+      "key": "DA_Zac19",
+      "api_name": "DA_Zac19",
+      "name": "Zac",
+      "cost": 4,
+      "role": null,
+      "traits": [
+        "Pop Bãi Biển",
+        "Dũng Sĩ"
+      ],
+      "ability": {
+        "name": "Đạn Đại Bác!",
+        "description": "Vận sức trong 2/2/1 giây, nhận 15/15/50% Chống Chịu và hồi lại 631/805.8/3005.44 %i:scaleAP% %i:scaleHealth% Máu. Sau đó nhảy và giáng xuống mục tiêu, gây 250/375/3500 %i:scaleAP% sát thương phép lên kẻ địch liền kề và hất tung chúng trong thoáng chốc.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.07,
+        "top4_rate": 59.4,
+        "win_rate": 12.3,
+        "games": 896169,
+        "recommended_items_vi": [
+          "Thú Tượng Thạch Giáp",
+          "Giáp Máu Warmog",
+          "Giáp Tâm Linh",
+          "Vương Miện Hoàng Gia",
+          "Lời Thề Hộ Vệ"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/zac.webp"
+    },
+    {
+      "key": "DA_Zeri19",
+      "api_name": "DA_Zeri19",
+      "name": "Zeri",
+      "cost": 5,
+      "role": null,
+      "traits": [
+        "Goth",
+        "Tốc Kích"
+      ],
+      "ability": {
+        "name": "Laser Xuyên Màn Đêm",
+        "description": "Lướt nhanh quanh sân đấu, nhắm 6 tia laser vào mục tiêu hiện tại. Các tia laser bắn liên tiếp, mỗi tia gây 165/245/1500 %i:scaleAD% %i:scaleAP% sát thương vật lý lên kẻ địch trúng phải và bỏ qua 40% Giáp của chúng.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.08,
+        "top4_rate": 57.0,
+        "win_rate": 18.9,
+        "games": 577576,
+        "recommended_items_vi": [
+          "Vô Cực Kiếm",
+          "Ngọn Giáo Shojin",
+          "Cung Xanh",
+          "Cuồng Đao Guinsoo",
+          "Kiếm Tử Thần"
+        ]
+      },
+      "tier": "C",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/zeri.webp"
+    },
+    {
+      "key": "DA_Ziggs19",
+      "api_name": "DA_Ziggs19",
+      "name": "Ziggs",
+      "cost": 1,
+      "role": null,
+      "traits": [
+        "Hyperpop",
+        "Pháp Sư",
+        "Tốc Kích"
+      ],
+      "ability": {
+        "name": "Bom Lấp Lánh",
+        "description": "Nội Tại: Đòn đánh gây 40/60/90 %i:scaleAP% sát thương phép cộng thêm.\n\nKích Hoạt: Ném một quả bom vào mục tiêu gây 155/235/355 %i:scaleAP% sát thương phép lên kẻ đó và 70/105/160 %i:scaleAP% sát thương phép lên những kẻ địch liền kề.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 4.35,
+        "top4_rate": 52.9,
+        "win_rate": 16.1,
+        "games": 618018,
+        "recommended_items_vi": [
+          "Cuồng Đao Guinsoo",
+          "Găng Bảo Thạch",
+          "Chùy Đoản Côn",
+          "Kiếm Súng Hextech",
+          "Mũ Phù Thủy Rabadon"
+        ]
+      },
+      "tier": "S",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/ziggs.webp"
+    },
+    {
+      "key": "DA_Zoe19",
+      "api_name": "DA_Zoe19",
+      "name": "Zoe",
+      "cost": 1,
+      "role": null,
+      "traits": [
+        "Pop Bãi Biển",
+        "Pháp Sư"
+      ],
+      "ability": {
+        "name": "Nghịch Bóng",
+        "description": "Bắn một quả bóng nảy về phía sau và chuyển hướng nó về phía kẻ địch xa nhất, gây 470/705/1200 %i:scaleAP% sát thương phép lên kẻ địch đầu tiên trúng phải. Nếu mục tiêu bị hạ gục, bóng sẽ nảy đi, gây sát thương phụ trội lên kẻ địch tiếp theo trúng đòn.",
+        "imageUrl": ""
+      },
+      "stats": {
+        "avg_placement": 5.01,
+        "top4_rate": 41.4,
+        "win_rate": 6.3,
+        "games": 337121,
+        "recommended_items_vi": [
+          "Găng Bảo Thạch",
+          "Ngọn Giáo Shojin",
+          "Bùa Xanh",
+          "Trượng Hư Vô",
+          "Mũ Phù Thủy Rabadon"
+        ]
+      },
+      "tier": "B",
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/zoe.webp"
+    }
+  ]
+}

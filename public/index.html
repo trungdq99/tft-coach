@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TFT Coach Set 19 — Đấu Trường Chân Lý Meta &amp; Flex</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f59e0b'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23111' font-family='sans-serif' font-weight='900' font-size='26'%3ETFT%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sticky Top Search & Multi-Filter Studio -->
+    <header id="search-studio" class="search-studio">
+      <div class="studio-top-row">
+        <div class="brand-cluster">
+          <div class="brand-logo" aria-hidden="true">TFT</div>
+          <div class="brand-titles">
+            <h1 class="brand-title">TFT Coach <span class="brand-accent">Set 19</span></h1>
+            <span id="patch-badge" class="patch-badge">Đang tải patch...</span>
+          </div>
+        </div>
+
+        <div class="studio-actions">
+          <button id="btn-bookmarks-only" class="btn-ghost" type="button" title="Lọc đội hình đã lưu">
+            <span class="btn-icon">★</span>
+            <span>Đã lưu</span>
+            <span id="bookmark-count" class="pill-count">0</span>
+          </button>
+          <button id="btn-clear-all" class="btn-ghost btn-danger-hover" type="button">
+            Xóa tất cả
+          </button>
+        </div>
+      </div>
+
+      <div class="filters-grid">
+        <div id="picker-champions" class="picker-slot"></div>
+        <div id="picker-traits" class="picker-slot"></div>
+        <div id="picker-items" class="picker-slot"></div>
+        <div id="picker-augments" class="picker-slot"></div>
+
+        <div class="filter-control-group">
+          <label class="filter-label" for="filter-playstyle">Lối chơi</label>
+          <select id="filter-playstyle" class="filter-select">
+            <option value="">Tất cả lối chơi</option>
+            <option value="Reroll">Reroll</option>
+            <option value="Lên cấp nhanh 8">Lên cấp nhanh 8</option>
+            <option value="Lên cấp nhanh 9">Lên cấp nhanh 9</option>
+          </select>
+        </div>
+
+        <div class="filter-control-group filter-tier-group">
+          <span class="filter-label">Bậc</span>
+          <div id="filter-tier" class="tier-pills" role="group" aria-label="Lọc theo bậc">
+            <button type="button" class="tier-pill active" data-tier="">Tất cả</button>
+            <button type="button" class="tier-pill" data-tier="S">S</button>
+            <button type="button" class="tier-pill" data-tier="A">A</button>
+            <button type="button" class="tier-pill" data-tier="B">B</button>
+            <button type="button" class="tier-pill tier-pill-flex" data-tier="FLEX">Flex Tự Ghép</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="selected-chips-bar" class="selected-chips-bar hidden"></div>
+    </header>
+
+    <!-- Main Content: Left Recommended List + Right Comp Detail Stage -->
+    <main id="app-main" class="app-main">
+      <aside id="comp-sidebar" class="comp-sidebar" aria-label="Danh sách đội hình đề xuất">
+        <div class="sidebar-header">
+          <div class="sidebar-title-row">
+            <h2 class="sidebar-title">Đề xuất đội hình</h2>
+            <span id="comp-total-badge" class="pill-count">0</span>
+          </div>
+          <div class="sidebar-subcontrols">
+            <div class="sidebar-mode-tabs" id="sidebar-type-filter">
+              <button type="button" class="mode-tab active" data-mode="all">Tất cả</button>
+              <button type="button" class="mode-tab" data-mode="meta">Meta</button>
+              <button type="button" class="mode-tab" data-mode="flex">Flex Tự Ghép</button>
+            </div>
+            <select id="sidebar-sort" class="sort-select" aria-label="Sắp xếp đội hình">
+              <option value="match">Độ khớp</option>
+              <option value="avg">Vị trí TB</option>
+              <option value="top4">Top 4%</option>
+              <option value="win">Tỉ lệ thắng</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="comp-list" class="comp-list">
+          <div class="empty-state">Đang tải dữ liệu đội hình...</div>
+        </div>
+      </aside>
+
+      <section id="comp-stage" class="comp-stage" aria-label="Chi tiết đội hình">
+        <div id="comp-header-card" class="comp-header-card">
+          <div class="empty-state">Chọn một đội hình hoặc tìm kiếm Tướng / Tộc Hệ để xem phân tích chi tiết.</div>
+        </div>
+
+        <nav id="comp-tabs-nav" class="comp-tabs-nav hidden" aria-label="Tab chi tiết đội hình">
+          <button type="button" class="comp-tab active" data-tab="overview">Tổng quát</button>
+          <button type="button" class="comp-tab" data-tab="build_path">Lộ trình xây dựng</button>
+          <button type="button" class="comp-tab" data-tab="item_priority">Độ ưu tiên trang bị</button>
+          <button type="button" class="comp-tab" data-tab="recent_winning_comps">Đội hình Thắng Gần đây</button>
+          <button type="button" class="comp-tab" data-tab="power_curve">Biểu đồ sức mạnh</button>
+          <button type="button" class="comp-tab" data-tab="champion_item_stats">
+            Tướng và trang bị
+            <span class="beta-badge">Beta</span>
+          </button>
+        </nav>
+
+        <div id="comp-tab-content" class="comp-tab-content"></div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

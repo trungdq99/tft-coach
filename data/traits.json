@@ -1,0 +1,2211 @@
+{
+  "patch": "19.1b",
+  "set": 19,
+  "traits": [
+    {
+      "key": "8Bit",
+      "name_vi": "8-Bit",
+      "category": "unique",
+      "description": "Ghi nhận lượng sát thương đội của bạn gây ra, sát thương của Miss Fortune sẽ được tính gấp ba. Khi bạn vượt qua mức điểm cao, nhận 1 phần thưởng.\n\nĐiểm Hiện Tại: —\n—\n\nĐiểm Cao:\n— 50000\n— 80000\n— 125000\n— 175000\n— 275000\n— 500000\n— 700000\n— 1000000",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Miss Fortune"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 3.94,
+          "top4_rate": 59.8,
+          "win_rate": 19.5,
+          "games": 338018
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/8-bit.svg"
+    },
+    {
+      "key": "Arcanist",
+      "name_vi": "Pháp Sư",
+      "category": "class",
+      "description": "Đội của bạn nhận Sức Mạnh Phép Thuật, tướng Pháp Sư nhận nhiều hơn.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 12% %i:scaleAP%, 25% %i:scaleAP% cho Pháp Sư",
+          "style": 2
+        },
+        {
+          "count": 4,
+          "description": "(4) 18% %i:scaleAP%, 50% %i:scaleAP% cho Pháp Sư",
+          "style": 3
+        },
+        {
+          "count": 6,
+          "description": "(6) 30% %i:scaleAP%, 75% %i:scaleAP% cho Pháp Sư",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Annie",
+        "Karthus",
+        "Mel",
+        "Swain",
+        "Vladimir",
+        "Ziggs",
+        "Zoe"
+      ],
+      "stats": [
+        {
+          "count": 2,
+          "style": 2,
+          "avg_placement": 4.23,
+          "top4_rate": 54.8,
+          "win_rate": 15.6,
+          "games": 2248271
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "avg_placement": 4.47,
+          "top4_rate": 50.3,
+          "win_rate": 11.3,
+          "games": 54277
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "avg_placement": 4.79,
+          "top4_rate": 44.7,
+          "win_rate": 5.3,
+          "games": 25458
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/arcanist.svg"
+    },
+    {
+      "key": "BeachPop",
+      "name_vi": "Pop Bãi Biển",
+      "category": "origin",
+      "description": "Nhận các nhạc cụ có thể đặt trên bàn đấu để cường hóa đồng minh liền kề. Đồng minh được cường hóa hồi 2% Máu mỗi 3 giây.\n\nTướng Beach Pop được cường hóa nhận Tốc Độ Đánh và hồi Năng Lượng mỗi 3 giây.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 3,
+          "description": "3) 1 Nhạc Cụ; 25% %i:scaleAS%, 5 %i:scaleMana%",
+          "style": 2
+        },
+        {
+          "count": 5,
+          "description": "5) 2 Nhạc Cụ; 45% %i:scaleAS%, 9 %i:scaleMana%",
+          "style": 3
+        },
+        {
+          "count": 7,
+          "description": "7) VÀ cứ mỗi 10 giây, một làn gió biển sẽ hồi 20% %i:scaleHealth% cho các tướng Beach Pop và cho họ 30 %i:scaleMana%",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Ashe",
+        "Graves",
+        "Renekton",
+        "Syndra",
+        "Taliyah",
+        "Taric",
+        "Zac",
+        "Zoe"
+      ],
+      "stats": [
+        {
+          "count": 7,
+          "avg_placement": 3.83,
+          "top4_rate": 64.1,
+          "win_rate": 13.3,
+          "games": 198960
+        },
+        {
+          "count": 3,
+          "avg_placement": 4.45,
+          "top4_rate": 51.9,
+          "win_rate": 10.6,
+          "games": 339542
+        },
+        {
+          "count": 5,
+          "avg_placement": 4.75,
+          "top4_rate": 46.4,
+          "win_rate": 6.9,
+          "games": 92840
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/beach-pop.svg"
+    },
+    {
+      "key": "BeatMaster",
+      "name_vi": "Phối Nhịp",
+      "category": "unique",
+      "description": "Ở mức 50% Máu, Rell lên ngựa và hồi đầy máu trong 1.5 giây.\n\nKhi cưỡi ngựa, Năng Lượng tối đa của cô giảm đi 45 và mỗi đòn đánh thứ 3 sẽ gây sát thương phép trên một đường thẳng bằng 70/105/500% tổng Giáp và Kháng Phép của cô.",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Rell"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 3.86,
+          "top4_rate": 61.4,
+          "win_rate": 19.9,
+          "games": 489851
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/beat-master.svg"
+    },
+    {
+      "key": "Bodyguard",
+      "name_vi": "Vệ Sĩ",
+      "category": "class",
+      "description": "Khi còn ít nhất 1 tướng Vệ Sĩ sống sót, đội của bạn nhận 15 Giáp và Kháng Phép. Các tướng Vệ Sĩ nhận nhiều hơn.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 22 %i:scaleArmor% %i:scaleMR%",
+          "style": 2
+        },
+        {
+          "count": 4,
+          "description": "(4) 55 %i:scaleArmor% %i:scaleMR%",
+          "style": 3
+        },
+        {
+          "count": 6,
+          "description": "(6) 105 %i:scaleArmor% %i:scaleMR%",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Jax",
+        "K'Sante",
+        "Kennen",
+        "Leona",
+        "Lillia",
+        "Nasus",
+        "Tibbers"
+      ],
+      "stats": [
+        {
+          "count": 2,
+          "style": 2,
+          "avg_placement": 4.26,
+          "top4_rate": 53.9,
+          "win_rate": 16.0,
+          "games": 2597418
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "avg_placement": 5.08,
+          "top4_rate": 38.2,
+          "win_rate": 7.2,
+          "games": 101946
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "avg_placement": 3.55,
+          "top4_rate": 68.8,
+          "win_rate": 18.5,
+          "games": 93962
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/bodyguard.svg"
+    },
+    {
+      "key": "BoyBand",
+      "name_vi": "Nhóm Nhạc Nam",
+      "category": "unique",
+      "description": "Rakan được hộ tống bởi — phân thân có thể đặt trên bàn đấu, mỗi phân thân sở hữu 50% Máu tối đa của Rakan, gây 30% sát thương và sao chép các trang bị hoàn chỉnh, Trang Bị Ánh Sáng và trang bị Ấn của anh.",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Rakan"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 2.03,
+          "top4_rate": 96.1,
+          "win_rate": 39.5,
+          "games": 148772
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/boy-band.svg"
+    },
+    {
+      "key": "Choreographer",
+      "name_vi": "Biên Đạo",
+      "category": "class",
+      "description": "Đồng minh bắt đầu ở 2 hàng trước sẽ nhận Lá Chắn. Tất cả các đồng minh khác sẽ nhận Khuếch Đại Sát Thương. Tướng Biên Đạo nhận gấp đôi.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 150 Lá Chắn; 6% %i:scaleDA%",
+          "style": 2
+        },
+        {
+          "count": 3,
+          "description": "(3) 225 Lá Chắn; 9% %i:scaleDA%",
+          "style": 3
+        },
+        {
+          "count": 4,
+          "description": "(4) 375 Lá Chắn; 13% %i:scaleDA%",
+          "style": 5
+        },
+        {
+          "count": 5,
+          "description": "(5) 550 Lá Chắn; 18% %i:scaleDA%",
+          "style": 6
+        }
+      ],
+      "champions": [
+        "Ahri",
+        "Garen",
+        "Lulu",
+        "Nidalee",
+        "Rakan",
+        "Renata Glasc",
+        "Syndra",
+        "Viego"
+      ],
+      "stats": [
+        {
+          "count": 2,
+          "style": 2,
+          "avg_placement": 3.96,
+          "top4_rate": 60.2,
+          "win_rate": 17.7,
+          "games": 762716
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "avg_placement": 3.78,
+          "top4_rate": 63.3,
+          "win_rate": 20.2,
+          "games": 422981
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "avg_placement": 2.99,
+          "top4_rate": 77.5,
+          "win_rate": 30.3,
+          "games": 106178
+        },
+        {
+          "count": 5,
+          "style": 5,
+          "avg_placement": 3.06,
+          "top4_rate": 76.1,
+          "win_rate": 29.8,
+          "games": 29436
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/choreographer.svg"
+    },
+    {
+      "key": "Classical",
+      "name_vi": "Cổ Điển",
+      "category": "origin",
+      "description": "Các tướng Cổ Điển sẽ Mê Hoặc kẻ địch theo những cách độc đáo. Họ nhận Khuếch Đại Sát Thương, tăng thêm 1% sau mỗi 6 giây kẻ địch bị Mê Hoặc.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 8% %i:scaleDA%; kẻ bị Mê Hoặc gây ít đi10% sát thương.",
+          "style": 2
+        },
+        {
+          "count": 4,
+          "description": "(4) 20% %i:scaleDA%; những kẻ bị Mê Hoặc sẽ ném hoa hồng khi bị hạ gục, hồi máu cho một tướng Cổ Điển bằng 10% %i:scaleHealth%",
+          "style": 3
+        },
+        {
+          "count": 6,
+          "description": "(6) 35% %i:scaleDA%; những kẻ bị Mê Hoặc có 15% tỉ lệ tham gia vào hàng chờ của bạn khi bị hạ gục.",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Jhin",
+        "Katarina",
+        "Nasus",
+        "Renata Glasc",
+        "Samira",
+        "Thresh",
+        "Vladimir"
+      ],
+      "stats": [
+        {
+          "count": 4,
+          "avg_placement": 3.97,
+          "top4_rate": 59.1,
+          "win_rate": 19.5,
+          "games": 374010
+        },
+        {
+          "count": 6,
+          "avg_placement": 4.42,
+          "top4_rate": 50.7,
+          "win_rate": 13.7,
+          "games": 85390
+        },
+        {
+          "count": 2,
+          "avg_placement": 4.85,
+          "top4_rate": 43.1,
+          "win_rate": 10.3,
+          "games": 298252
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/classical.svg"
+    },
+    {
+      "key": "Collab",
+      "name_vi": "Kết Hợp",
+      "category": "class",
+      "description": "Tướng Collab được truyền cảm hứng sau khi nhận hoặc gây sát thương 8 lần, nhận Sức Mạnh Công Kích và Sức Mạnh Phép Thuật.\n\nMỗi 7 lần truyền cảm hứng trong giao tranh người chơi, nhận bản sao của tướng Collab. (—/7)",
+      "description_footer": "Mỗi trận sẽ có một nhóm tướng khác nhau nhận tộc/hệ Collab!",
+      "breakpoints": [
+        {
+          "count": 3,
+          "description": "(3) — %i:scaleAD% %i:scaleAP%",
+          "style": 2
+        },
+        {
+          "count": 5,
+          "description": "(5) 22% %i:scaleAD% %i:scaleAP%",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Sona"
+      ],
+      "stats": [
+        {
+          "count": 3,
+          "style": 2,
+          "avg_placement": 4.7,
+          "top4_rate": 45.1,
+          "win_rate": 15.8,
+          "games": 159144
+        },
+        {
+          "count": 5,
+          "style": 5,
+          "avg_placement": 4.65,
+          "top4_rate": 46.1,
+          "win_rate": 14.0,
+          "games": 40967
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/collab.svg"
+    },
+    {
+      "key": "Composer",
+      "name_vi": "Nhạc Sĩ",
+      "category": "unique",
+      "description": "Nhạc Cụ có thể xuất hiện trong Cửa Hàng của bạn! Mỗi bậc độ hiếm có 1 nhạc cụ.\n\nVới mỗi nhạc cụ bạn sở hữu, đội của bạn nhận thêm 3% Sức Mạnh Phép Thuật. Malzahar nhận gấp đôi.\n\nNếu đã gây 60000 sát thương và bạn sở hữu đủ 5 nhạc cụ, Malzahar sẽ sáng tác nên kiệt tác của mình, mở khóa Baron Nashor.",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Malzahar"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 4.19,
+          "top4_rate": 56.1,
+          "win_rate": 14.9,
+          "games": 479467
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/composer.svg"
+    },
+    {
+      "key": "Country",
+      "name_vi": "Đồng Quê",
+      "category": "unique",
+      "description": "Bắt đầu giao tranh: Nếu Alistar mạnh nhất của bạn có trên 450 Máu cộng thêm, hắn nhận 15% Chống Chịu.\n\nHiện Tại: — %i:scaleHealth% Cộng Thêm",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Alistar"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 4.55,
+          "top4_rate": 49.6,
+          "win_rate": 11.4,
+          "games": 92226
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/country.svg"
+    },
+    {
+      "key": "Disco",
+      "name_vi": "Disco",
+      "category": "unique",
+      "description": "Đội của bạn hồi 0.8% Máu tối đa mỗi giây.\n\nTiến vào trạng thái Cơn Sốt Disco sau 6 lần thi triển, cho đội của bạn 125% Tốc Độ Đánh.",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Nunu & Willump"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 3.86,
+          "top4_rate": 61.1,
+          "win_rate": 21.0,
+          "games": 476816
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/disco.svg"
+    },
+    {
+      "key": "EDM",
+      "name_vi": "EDM",
+      "category": "origin",
+      "description": "",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) Các Kỹ Năng EDM trở nên khó hơn, xịn hơn, nhanh hơn và mạnh mẽ hơn.",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Jax",
+        "Vi"
+      ],
+      "stats": [
+        {
+          "count": 2,
+          "style": 5,
+          "avg_placement": 3.99,
+          "top4_rate": 58.2,
+          "win_rate": 20.9,
+          "games": 355956
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/edm.svg"
+    },
+    {
+      "key": "Emo",
+      "name_vi": "Emo",
+      "category": "unique",
+      "description": "Amumu nhận 25/40/55 Giáp và Kháng Phép nếu bắt đầu giao tranh mà không có đồng minh liền kề.",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Amumu"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 4.29,
+          "top4_rate": 54.2,
+          "win_rate": 13.3,
+          "games": 293019
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/emo.svg"
+    },
+    {
+      "key": "Encore",
+      "name_vi": "Diễn Tiếp",
+      "category": "class",
+      "description": "Khi các tướng Encore bắn ra đường đạn bằng Kỹ Năng của mình, họ bắn thêm một đường đạn với hiệu quả giảm đi.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 25% hiệu lực",
+          "style": 2
+        },
+        {
+          "count": 4,
+          "description": "(4) 50% hiệu lực",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Ezreal",
+        "Jhin",
+        "Lucian",
+        "Neeko",
+        "Taliyah",
+        "Varus",
+        "Yuumi"
+      ],
+      "stats": [
+        {
+          "count": 2,
+          "style": 2,
+          "avg_placement": 4.27,
+          "top4_rate": 53.9,
+          "win_rate": 15.4,
+          "games": 1223587
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "avg_placement": 4.01,
+          "top4_rate": 61.6,
+          "win_rate": 9.7,
+          "games": 27311
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/encore.svg"
+    },
+    {
+      "key": "Freestyle",
+      "name_vi": "Ngẫu Hứng",
+      "category": "unique",
+      "description": "Akali nhận một nội tại khác nhau ở mỗi mặt của đĩa nhạc True Damage. Mặt A sinh vàng. Mặt B hồi máu người chơi.",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Akali"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 3.84,
+          "top4_rate": 63.9,
+          "win_rate": 16.8,
+          "games": 80792
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/freestyle.svg"
+    },
+    {
+      "key": "Frontman",
+      "name_vi": "Hát Chính",
+      "category": "class",
+      "description": "Đội của bạn được tăng 100 Máu. Tướng Hát Chính được tăng nhiều hơn và lượng này tăng thêm sau lần thi triển đầu tiên.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 15% %i:scaleHealth%, tăng lên thành 25% %i:scaleHealth%",
+          "style": 2
+        },
+        {
+          "count": 4,
+          "description": "(4) 22% %i:scaleHealth%, tăng lên thành 40% %i:scaleHealth%",
+          "style": 3
+        },
+        {
+          "count": 6,
+          "description": "(6) 35% %i:scaleHealth%, tăng lên thành 60% %i:scaleHealth%",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Elise",
+        "Galio",
+        "Illaoi",
+        "Kobuko",
+        "Nunu & Willump",
+        "Renekton",
+        "Sett",
+        "Shyvana",
+        "Swain",
+        "Thresh"
+      ],
+      "stats": [
+        {
+          "count": 2,
+          "style": 2,
+          "avg_placement": 4.35,
+          "top4_rate": 52.4,
+          "win_rate": 14.8,
+          "games": 3154853
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "avg_placement": 4.15,
+          "top4_rate": 56.7,
+          "win_rate": 14.9,
+          "games": 171346
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "avg_placement": 4.2,
+          "top4_rate": 56.5,
+          "win_rate": 12.4,
+          "games": 32383
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/frontman.svg"
+    },
+    {
+      "key": "Goth",
+      "name_vi": "Goth",
+      "category": "unique",
+      "description": "Trong mỗi giao tranh, lần đầu Zeri mạnh nhất của bạn gây sát thương lên kẻ địch, những con dơi hút máu sẽ đánh cắp 8% Sức Mạnh Công Kích của mục tiêu và mang về cho cô.",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Zeri"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 4.1,
+          "top4_rate": 56.7,
+          "win_rate": 18.8,
+          "games": 439731
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/goth.svg"
+    },
+    {
+      "key": "GuFeng",
+      "name_vi": "Cổ Phong",
+      "category": "origin",
+      "description": "Các tướng Cổ Phong nhận thêm chỉ số, tăng theo cấp độ người chơi của bạn.",
+      "description_footer": "Chỉ Số: — %i:scaleAD%%i:scaleAP%, — %i:scaleArmor%%i:scaleMR%— , — %i:scaleHealth%",
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 2% %i:scaleAD%%i:scaleAP% và 2 %i:scaleArmor%%i:scaleMR% mỗi cấp.",
+          "style": 2
+        },
+        {
+          "count": 3,
+          "description": "(3) và 2% %i:scaleHealth% mỗi cấp.",
+          "style": 3
+        },
+        {
+          "count": 4,
+          "description": "(4) Chọn giữa 2 Cuộn Thư mà các tướng Cổ Phong có thể trang bị. 1 trong 2 Cuộn Thư sẽ mở ra một con đường nguy hiểm đến Cấp 11.",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Janna",
+        "Lee Sin",
+        "Ngộ Không",
+        "Xayah"
+      ],
+      "stats": [
+        {
+          "count": 4,
+          "avg_placement": 3.59,
+          "top4_rate": 65.9,
+          "win_rate": 23.2,
+          "games": 100534
+        },
+        {
+          "count": 2,
+          "avg_placement": 5.49,
+          "top4_rate": 29.4,
+          "win_rate": 4.3,
+          "games": 41470
+        },
+        {
+          "count": 3,
+          "avg_placement": 5.58,
+          "top4_rate": 27.1,
+          "win_rate": 3.6,
+          "games": 39287
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/gu-feng.svg"
+    },
+    {
+      "key": "Heartsteel",
+      "name_vi": "Heartsteel",
+      "category": "origin",
+      "description": "",
+      "description_footer": "Kim Cương: Hãy chuẩn bị tinh thần - HEARTSTEEL ĐÃ TRỞ LẠI!\n— Sett: 75 %i:scaleHealth%\n— Kayn: 7% %i:scaleAD%\n— Ezreal: 10% %i:scaleCrit%\n— K'Sante: 8 %i:scaleArmor% %i:scaleMR%\n— Alune: 7% %i:scaleAP%\n— Yone: 5% %i:scaleSV%\n— Aphelios: 6% %i:scaleAS%\n— Ấn: 3% %i:scaleDR%\n— Sona: Tăng 5% sức mạnh Hồi Máu/Lá Chắn",
+      "breakpoints": [
+        {
+          "count": 1,
+          "description": "(1) Các thành viên Heartsteel trao cho đội của bạn hiệu ứng thưởng.",
+          "style": 2
+        },
+        {
+          "count": 3,
+          "description": "(3) Chọn 1 Bias, cường hóa Kỹ Năng của tướng đó.",
+          "style": 3
+        },
+        {
+          "count": 5,
+          "description": "(5) Chọn Bias thứ 2.",
+          "style": 3
+        },
+        {
+          "count": 7,
+          "description": "(7) Tướng Heartsteel nhận thêm 120% hiệu ứng thưởng Heartsteel đang kích hoạt.",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Alune",
+        "Aphelios",
+        "Ezreal",
+        "K'Sante",
+        "Kayn",
+        "Sett",
+        "Yone"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "style": 2,
+          "avg_placement": 4.49,
+          "top4_rate": 49.8,
+          "win_rate": 14.2,
+          "games": 2166823
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "avg_placement": 4.32,
+          "top4_rate": 53.0,
+          "win_rate": 14.0,
+          "games": 508316
+        },
+        {
+          "count": 5,
+          "style": 3,
+          "avg_placement": 5.57,
+          "top4_rate": 28.7,
+          "win_rate": 2.7,
+          "games": 106443
+        },
+        {
+          "count": 7,
+          "style": 5,
+          "avg_placement": 4.09,
+          "top4_rate": 59.1,
+          "win_rate": 10.6,
+          "games": 150640
+        },
+        {
+          "count": 7,
+          "style": 5,
+          "avg_placement": 1.06,
+          "top4_rate": 100.0,
+          "win_rate": 94.1,
+          "games": 51
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/heartsteel.svg"
+    },
+    {
+      "key": "Hitmaker",
+      "name_vi": "Nhạc Sĩ Tạo Hit",
+      "category": "class",
+      "description": "Tướng Hitmaker nhận 12% Sức Mạnh Công Kích. Những tướng Hitmaker có nhiều trang bị nhất trở thành Tai To Mặt Lớn, nhận thêm nhiều Sức Mạnh Công Kích hơn nữa.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 1 Tai To Mặt Lớn, 20% %i:scaleAD%",
+          "style": 2
+        },
+        {
+          "count": 4,
+          "description": "(4) 2 Tai To Mặt Lớn, 40% %i:scaleAD%",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Jinx",
+        "Lucian",
+        "Miss Fortune",
+        "Senna",
+        "Tristana",
+        "Xayah"
+      ],
+      "stats": [
+        {
+          "count": 2,
+          "style": 2,
+          "avg_placement": 4.0,
+          "top4_rate": 58.8,
+          "win_rate": 18.2,
+          "games": 923497
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "avg_placement": 4.43,
+          "top4_rate": 50.4,
+          "win_rate": 12.3,
+          "games": 38809
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/hitmaker.svg"
+    },
+    {
+      "key": "HypeMan",
+      "name_vi": "Khuấy Động",
+      "category": "unique",
+      "description": "Mỗi khi một tướng Hyperpop gây 2500 sát thương hoặc chịu 2500 sát thương, tích thêm 1 điểm Phấn Khích cho Hyperpop.\n\nĐiểm Phấn Khích Đã Tích Trong Giao Tranh Này: —",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Teemo"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 3.17,
+          "top4_rate": 74.1,
+          "win_rate": 26.5,
+          "games": 261840
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/hype-man.svg"
+    },
+    {
+      "key": "Hyperpop",
+      "name_vi": "Hyperpop",
+      "category": "origin",
+      "description": "Tướng Hyperpop nhận Máu và Tốc Độ Đánh. Sau giao tranh người chơi, họ tạo ra 3/6/12/40 Phấn Khích dựa trên cấp sao của mình + 1 Phấn Khích với mỗi lần tham gia hạ gục.\n\nMỗi khi bạn đạt Cấp Phấn Khích mới, nhận các phần thưởng đặc biệt! Ở các mốc hệ cao hơn, nhận thêm Phấn Khích!",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 100 %i:scaleHealth%, 10% %i:scaleAS%",
+          "style": 2
+        },
+        {
+          "count": 3,
+          "description": "(3) 150 %i:scaleHealth%, 15% %i:scaleAS%, 1.5x Phấn Khích",
+          "style": 3
+        },
+        {
+          "count": 4,
+          "description": "(4) 200 %i:scaleHealth%, 20% %i:scaleAS%, 2.5x Phấn Khích",
+          "style": 5
+        },
+        {
+          "count": 5,
+          "description": "(5) 350 %i:scaleHealth%, 33% %i:scaleAS%, 3x Phấn Khích",
+          "style": 6
+        }
+      ],
+      "champions": [
+        "Kobuko",
+        "Lulu",
+        "Teemo",
+        "Tristana",
+        "Ziggs"
+      ],
+      "stats": [
+        {
+          "count": 5,
+          "avg_placement": 3.16,
+          "top4_rate": 74.3,
+          "win_rate": 26.8,
+          "games": 255050
+        },
+        {
+          "count": 2,
+          "avg_placement": 4.44,
+          "top4_rate": 53.2,
+          "win_rate": 9.3,
+          "games": 46504
+        },
+        {
+          "count": 3,
+          "avg_placement": 5.8,
+          "top4_rate": 27.6,
+          "win_rate": 3.5,
+          "games": 11589
+        },
+        {
+          "count": 4,
+          "avg_placement": 6.48,
+          "top4_rate": 11.8,
+          "win_rate": 1.0,
+          "games": 96239
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/hyperpop.svg"
+    },
+    {
+      "key": "Illbeats",
+      "name_vi": "Illbeats",
+      "category": "origin",
+      "description": "Mở Bàn Phối Nhạc Illbeats để phân bổ Decibel. Tướng Illbeats nhận các chỉ số khác nhau tùy theo bản phối của bạn. Đội của bạn nhận 50% của bản phối.",
+      "description_footer": "Máu: — %i:scaleHealth%\nSức Mạnh Công Kích: — %i:scaleAD%\nSức Mạnh Phép Thuật: — %i:scaleAP%\nTỉ Lệ Rơi Vàng Khi Hạ gục: — %i:goldCoins%—\n(Tổng Vàng: —)",
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 10 Decibel",
+          "style": 2
+        },
+        {
+          "count": 3,
+          "description": "(3) 15 Decibel",
+          "style": 3
+        },
+        {
+          "count": 4,
+          "description": "(4) 18 Decibel. Bản phối sẽ mạnh hơn 65%.",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Braum",
+        "Draven",
+        "Illaoi",
+        "Yuumi"
+      ],
+      "stats": [
+        {
+          "count": 2,
+          "style": 2,
+          "avg_placement": 4.23,
+          "top4_rate": 55.3,
+          "win_rate": 13.6,
+          "games": 713260
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "avg_placement": 4.57,
+          "top4_rate": 48.6,
+          "win_rate": 11.2,
+          "games": 78910
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "avg_placement": 3.77,
+          "top4_rate": 63.5,
+          "win_rate": 19.3,
+          "games": 103397
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/illbeats.svg"
+    },
+    {
+      "key": "Indie",
+      "name_vi": "Indie",
+      "category": "unique",
+      "description": "Sau giao tranh, Seraphine thu hút người theo dõi mới, cho bạn 1 tướng ngẫu nhiên.\n\nKhi bạn nâng 1 tướng lên 3 sao, cô ấy trở thành Tân Binh, nâng cấp Kỹ Năng của mình và cho bạn 1 phần thưởng đặc biệt dành cho người đăng ký.\n\nSau khi nâng 4 tướng lên 3 sao, cô ấy trở thành Siêu Sao!",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Seraphine"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "style": 4,
+          "avg_placement": 6.81,
+          "top4_rate": 11.1,
+          "win_rate": 0.5,
+          "games": 30964
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/indie.svg"
+    },
+    {
+      "key": "IonicSpark",
+      "name_vi": "Ionic Spark",
+      "category": "origin",
+      "description": "Người hâm mộ cổ vũ các thành viên Ionic Spark bằng cách tặng quà mỗi 4 giây. Các thành viên Ionic Spark nhận thêm Máu.",
+      "description_footer": "— Lần Giao Tiếp Theo: — giao tranh người chơi—",
+      "breakpoints": [
+        {
+          "count": 3,
+          "description": "(3) 100 %i:scaleHealth%; Những lá thư giúp hồi 2% Máu và cho thêm 7% %i:scaleAS%",
+          "style": 2
+        },
+        {
+          "count": 5,
+          "description": "(5) 225 %i:scaleHealth%; Những món quà được cá nhân hóa, cho 22% %i:scaleAD% hoặc 22% %i:scaleAP%",
+          "style": 3
+        },
+        {
+          "count": 7,
+          "description": "(7) 400 %i:scaleHealth%; Sau mỗi 2 giao tranh người chơi, nhận vàng và 1 vật phẩm tiêu thụ!",
+          "style": 5
+        },
+        {
+          "count": 10,
+          "description": "(10) Người hâm mộ tràn lên sân khấu!",
+          "style": 6
+        }
+      ],
+      "champions": [
+        "Annie",
+        "Aurora",
+        "Briar",
+        "Elise",
+        "Gwen",
+        "Jinx",
+        "Lux",
+        "Shyvana",
+        "Tibbers",
+        "Yunara"
+      ],
+      "stats": [
+        {
+          "count": 3,
+          "style": 2,
+          "avg_placement": 4.43,
+          "top4_rate": 51.5,
+          "win_rate": 12.0,
+          "games": 412425
+        },
+        {
+          "count": 5,
+          "style": 3,
+          "avg_placement": 5.18,
+          "top4_rate": 36.1,
+          "win_rate": 4.8,
+          "games": 85367
+        },
+        {
+          "count": 7,
+          "style": 5,
+          "avg_placement": 4.28,
+          "top4_rate": 54.4,
+          "win_rate": 10.1,
+          "games": 360934
+        },
+        {
+          "count": 10,
+          "style": 6,
+          "avg_placement": 3.57,
+          "top4_rate": 73.2,
+          "win_rate": 8.9,
+          "games": 15341
+        },
+        {
+          "count": 10,
+          "style": 6,
+          "avg_placement": 1.09,
+          "top4_rate": 99.9,
+          "win_rate": 93.1,
+          "games": 6661
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/ionic-spark.svg"
+    },
+    {
+      "key": "Jazz",
+      "name_vi": "Jazz",
+      "category": "origin",
+      "description": "Với mỗi tộc/hệ đang kích hoạt (trừ những tộc/hệ độc nhất), đội của bạn nhận thêm Máu và Khuếch Đại Sát Thương.",
+      "description_footer": "Máu: —\nKhuếch Đại Sát Thương: —",
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 1% %i:scaleHealth%, 1% %i:scaleDA%",
+          "style": 2
+        },
+        {
+          "count": 3,
+          "description": "(3) 1.5% %i:scaleHealth%, 1.5% %i:scaleDA%",
+          "style": 3
+        },
+        {
+          "count": 4,
+          "description": "(4) 2% %i:scaleHealth%, 1.75% %i:scaleDA%",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Bard",
+        "Galio",
+        "Lucian",
+        "Smeech"
+      ],
+      "stats": [
+        {
+          "count": 2,
+          "style": 2,
+          "avg_placement": 4.91,
+          "top4_rate": 41.7,
+          "win_rate": 10.3,
+          "games": 1030013
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "avg_placement": 3.43,
+          "top4_rate": 70.0,
+          "win_rate": 26.3,
+          "games": 607780
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "avg_placement": 3.41,
+          "top4_rate": 69.5,
+          "win_rate": 27.6,
+          "games": 55570
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/jazz.svg"
+    },
+    {
+      "key": "Juggernaut",
+      "name_vi": "Dũng Sĩ",
+      "category": "class",
+      "description": "Các tướng Dũng Sĩ nhận Chống Chịu, tăng thêm dựa trên Máu đã mất của họ.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 18% %i:scaleDR% - 25% %i:scaleDR%",
+          "style": 2
+        },
+        {
+          "count": 4,
+          "description": "(4) 28% %i:scaleDR% - 35% %i:scaleDR%",
+          "style": 3
+        },
+        {
+          "count": 6,
+          "description": "(6) 35% %i:scaleDR% - 48% %i:scaleDR%",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Annie",
+        "Braum",
+        "Ekko",
+        "Gragas",
+        "Olaf",
+        "Taric",
+        "Vi",
+        "Yorick",
+        "Zac"
+      ],
+      "stats": [
+        {
+          "count": 2,
+          "style": 2,
+          "avg_placement": 4.36,
+          "top4_rate": 52.8,
+          "win_rate": 12.8,
+          "games": 2387355
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "avg_placement": 4.07,
+          "top4_rate": 59.2,
+          "win_rate": 13.3,
+          "games": 543759
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "avg_placement": 3.77,
+          "top4_rate": 64.9,
+          "win_rate": 15.6,
+          "games": 61438
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/juggernaut.svg"
+    },
+    {
+      "key": "KDA",
+      "name_vi": "K/DA",
+      "category": "origin",
+      "description": "Các tướng K/DA phát hành bài hát mới dựa trên tổng cấp sao của họ. Khi bắt đầu giao tranh và sau 8 giây, họ nhận sức mạnh với mỗi bài hát của mình.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 3,
+          "description": "(3★) POP/STARS: Kỹ Năng tiêu hao ít hơn 10% Năng Lượng.",
+          "style": 2
+        },
+        {
+          "count": 5,
+          "description": "(5★) DRUM GO DUM: 12% %i:scaleHealth% Lá chắn trong 8 giây.",
+          "style": 3
+        },
+        {
+          "count": 7,
+          "description": "(7★) VILLAIN: 45% %i:scaleAS% giảm dần theo thời gian trong 8 giây.",
+          "style": 3
+        },
+        {
+          "count": 10,
+          "description": "(10★) I'LL SHOW YOU: Cường hóa tất cả hiệu ứng trước đó thêm —.",
+          "style": 3
+        },
+        {
+          "count": 13,
+          "description": "(13★) WATCH ME: Làm Choáng tất cả kẻ địch trong 0.8 giây.",
+          "style": 5
+        },
+        {
+          "count": 15,
+          "description": "(15★) FIRESTARTER: Kẻ địch chịu 8% sát thương phép theo Máu tối đa trong 8 giây.",
+          "style": 5
+        },
+        {
+          "count": 21,
+          "description": "(21★) GIRLS: Các thành viên K/DA thăng lên 4 sao.",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Ahri",
+        "Akali",
+        "Evelynn",
+        "Gragas",
+        "Kai'Sa",
+        "Leona",
+        "Lillia",
+        "Neeko"
+      ],
+      "stats": [
+        {
+          "count": 3,
+          "style": 2,
+          "avg_placement": 4.06,
+          "top4_rate": 58.3,
+          "win_rate": 17.1,
+          "games": 832387
+        },
+        {
+          "count": 5,
+          "style": 3,
+          "avg_placement": 4.02,
+          "top4_rate": 58.5,
+          "win_rate": 22.1,
+          "games": 157930
+        },
+        {
+          "count": 7,
+          "style": 3,
+          "avg_placement": 5.2,
+          "top4_rate": 36.9,
+          "win_rate": 9.6,
+          "games": 94964
+        },
+        {
+          "count": 10,
+          "style": 3,
+          "avg_placement": 5.88,
+          "top4_rate": 22.4,
+          "win_rate": 2.4,
+          "games": 149788
+        },
+        {
+          "count": 13,
+          "style": 3,
+          "avg_placement": 4.85,
+          "top4_rate": 42.2,
+          "win_rate": 8.0,
+          "games": 149102
+        },
+        {
+          "count": 15,
+          "style": 5,
+          "avg_placement": 3.2,
+          "top4_rate": 74.7,
+          "win_rate": 24.2,
+          "games": 274133
+        },
+        {
+          "count": 21,
+          "style": 6,
+          "avg_placement": 1.68,
+          "top4_rate": 98.9,
+          "win_rate": 52.7,
+          "games": 2765
+        },
+        {
+          "count": 21,
+          "style": 6,
+          "avg_placement": 1.15,
+          "top4_rate": 99.8,
+          "win_rate": 89.0,
+          "games": 1174
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/k-da.svg"
+    },
+    {
+      "key": "Manager",
+      "name_vi": "Quản Lý",
+      "category": "class",
+      "description": "Nhận 1 ô hào quang. Đồng minh đứng trên ô đó nhận hiệu ứng thưởng khi bắt đầu giao tranh và sau mỗi 5 giây.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 6% %i:scaleAD% %i:scaleAP%",
+          "style": 2
+        },
+        {
+          "count": 3,
+          "description": "(3) VÀ 8 Năng Lượng",
+          "style": 3
+        },
+        {
+          "count": 4,
+          "description": "(4) VÀ họ rơi ra 1 Vàng!—  (Tổng cộng: —)",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Alune",
+        "Dr. Mundo",
+        "Leona"
+      ],
+      "stats": [
+        {
+          "count": 2,
+          "style": 2,
+          "avg_placement": 4.17,
+          "top4_rate": 55.4,
+          "win_rate": 17.5,
+          "games": 865311
+        },
+        {
+          "count": 3,
+          "style": 5,
+          "avg_placement": 3.58,
+          "top4_rate": 67.1,
+          "win_rate": 22.1,
+          "games": 289370
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "avg_placement": 3.37,
+          "top4_rate": 69.8,
+          "win_rate": 28.4,
+          "games": 33664
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/manager.svg"
+    },
+    {
+      "key": "Mariachi",
+      "name_vi": "Mariachi",
+      "category": "unique",
+      "description": "Khi Nidalee có trên 75% Máu và thi triển Kỹ Năng, cô sẽ biến thành Dạng Báo và thi triển Tiệc Vồ Mồi. Nếu không, cô sẽ thi triển Vũ Điệu Đời Thường.\n\nBất cứ khi nào tụt xuống dưới 50% Máu, cô sẽ nhảy lùi ra xa và biến trở lại dạng Người.",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Nidalee"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 3.23,
+          "top4_rate": 73.4,
+          "win_rate": 27.4,
+          "games": 301712
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/mariachi.svg"
+    },
+    {
+      "key": "MelodicHeart",
+      "name_vi": "Du Dương",
+      "category": "unique",
+      "description": "Trong 12 giây đầu tiên của giao tranh, Gwen mạnh nhất của bạn sẽ được Màn Sương bao bọc và không thể bị các đòn đánh chọn làm mục tiêu. Đồng đội tăng 10% Chống Chịu khi đứng trong Màn Sương.",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Gwen"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 4.08,
+          "top4_rate": 58.3,
+          "win_rate": 11.8,
+          "games": 325307
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/melodic-heart.svg"
+    },
+    {
+      "key": "MysticalInstrument",
+      "name_vi": "Nhạc Cụ",
+      "category": "class",
+      "description": "Thu thập cả 5 Nhạc Cụ để viết nên tuyệt tác của Malzahar và mở khóa Baron Nashor!\n\nKhông thể triển khai trong giao tranh.",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [],
+      "stats": [],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/titan.svg"
+    },
+    {
+      "key": "OneMonsterBand",
+      "name_vi": "Quái Vật Solo",
+      "category": "unique",
+      "description": "Baron Nashor chiếm 2 vị trí trong đội hình và không thể bị cản phá.\n\nSau lần đầu tiên Baron Nashor tung chiêu, hắn bao phủ bàn cờ trong tiếng hát, đánh cắp — Sức Mạnh Công Kích, Sức Mạnh Phép Thuật, Tốc Độ Đánh và Tỉ Lệ Chí Mạng từ tất cả kẻ địch.",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Baron Nashor"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 2.56,
+          "top4_rate": 87.2,
+          "win_rate": 31.7,
+          "games": 54668
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/one-monster-band.svg"
+    },
+    {
+      "key": "Pentakill",
+      "name_vi": "Pentakill",
+      "category": "origin",
+      "description": "Các thành viên Pentakill nhận Sức Mạnh Công Kích và Sức Mạnh Phép Thuật.\n\nMột số kẻ địch đầu tiên tụt xuống dưới 10% Máu sẽ bị hành quyết và triệu hồi 1 ma sương đồng minh thế chỗ.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 3,
+          "description": "(3) 15% %i:scaleAD%%i:scaleAP%, 2 kẻ địch",
+          "style": 2
+        },
+        {
+          "count": 5,
+          "description": "(5) 30% %i:scaleAD%%i:scaleAP%, 3 kẻ địch",
+          "style": 3
+        },
+        {
+          "count": 7,
+          "description": "(7) 35% %i:scaleAD%%i:scaleAP%, 4 kẻ địch. Kẻ địch đầu tiên bị hạ gục thay vào đó sẽ triệu hồi Nữ Kỵ Sĩ Thép.",
+          "style": 5
+        },
+        {
+          "count": 7,
+          "description": "Kim Cương:\n(7) 35% %i:scaleAD%%i:scaleAP%. MA SƯƠNG XÂU XÉ!!!!!!!",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Gnar",
+        "Karthus",
+        "Kayle",
+        "Mordekaiser",
+        "Olaf",
+        "Viego",
+        "Yorick"
+      ],
+      "stats": [
+        {
+          "count": 3,
+          "style": 2,
+          "avg_placement": 4.22,
+          "top4_rate": 56.0,
+          "win_rate": 12.1,
+          "games": 700903
+        },
+        {
+          "count": 5,
+          "style": 3,
+          "avg_placement": 5.01,
+          "top4_rate": 40.2,
+          "win_rate": 4.9,
+          "games": 85090
+        },
+        {
+          "count": 7,
+          "style": 5,
+          "avg_placement": 3.86,
+          "top4_rate": 63.6,
+          "win_rate": 12.1,
+          "games": 245717
+        },
+        {
+          "count": 7,
+          "style": 5,
+          "avg_placement": 1.3,
+          "top4_rate": 100.0,
+          "win_rate": 74.8,
+          "games": 854
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/pentakill.svg"
+    },
+    {
+      "key": "Prodigy",
+      "name_vi": "Phi Thường",
+      "category": "class",
+      "description": "Đội của bạn nhận 1 Hồi Năng Lượng. Tướng Phi Thường nhận nhiều hơn.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 2 %i:scaleManaRegen%",
+          "style": 2
+        },
+        {
+          "count": 3,
+          "description": "(3) 3 %i:scaleManaRegen%",
+          "style": 3
+        },
+        {
+          "count": 4,
+          "description": "(4) 5 %i:scaleManaRegen%",
+          "style": 5
+        },
+        {
+          "count": 5,
+          "description": "(5) 6 %i:scaleManaRegen%; Đồng minh thấp Máu nhất sẽ hồi máu bằng 10% sát thương gây ra bởi các kỹ năng của tướng Phi Thường.",
+          "style": 6
+        }
+      ],
+      "champions": [
+        "Alune",
+        "Ekko",
+        "Janna",
+        "Lux",
+        "Malzahar",
+        "Neeko"
+      ],
+      "stats": [
+        {
+          "count": 2,
+          "style": 2,
+          "avg_placement": 4.09,
+          "top4_rate": 57.3,
+          "win_rate": 17.7,
+          "games": 745105
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "avg_placement": 4.47,
+          "top4_rate": 50.6,
+          "win_rate": 13.5,
+          "games": 93413
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "avg_placement": 4.59,
+          "top4_rate": 48.6,
+          "win_rate": 10.8,
+          "games": 38073
+        },
+        {
+          "count": 5,
+          "style": 5,
+          "avg_placement": 3.99,
+          "top4_rate": 59.5,
+          "win_rate": 15.2,
+          "games": 151379
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/prodigy.svg"
+    },
+    {
+      "key": "Producer",
+      "name_vi": "Nhà Sản Xuất",
+      "category": "unique",
+      "description": "Khi Sona được triển khai, chọn 1 ban nhạc để biểu diễn cùng, nhận tộc/hệ của ban nhạc đó.\n\nSona chuyển toàn bộ Sức Mạnh Công Kích và Tốc Độ Đánh cộng thêm thành Sức Mạnh Phép Thuật.",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Sona"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 2.63,
+          "top4_rate": 81.3,
+          "win_rate": 43.2,
+          "games": 84057
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/producer.svg"
+    },
+    {
+      "key": "RnB",
+      "name_vi": "R&B",
+      "category": "origin",
+      "description": "",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 1,
+          "description": "(1) Đội của bạn chịu ít hơn 6% sát thương từ các Kỹ Năng.",
+          "style": 2
+        },
+        {
+          "count": 2,
+          "description": "(2) Mel và Rell mạnh nhất của bạn được liên kết linh hồn. 70% sát thương Mel phải nhận sẽ được chuyển sang Rell. Rell hồi máu bằng 25% sát thương do Mel gây ra.",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Mel",
+        "Rell"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "style": 2,
+          "avg_placement": 4.11,
+          "top4_rate": 56.8,
+          "win_rate": 17.2,
+          "games": 1485656
+        },
+        {
+          "count": 2,
+          "style": 5,
+          "avg_placement": 3.78,
+          "top4_rate": 63.5,
+          "win_rate": 19.0,
+          "games": 265380
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/r-b.svg"
+    },
+    {
+      "key": "RecordMogul",
+      "name_vi": "Hãng Đĩa",
+      "category": "unique",
+      "description": "Nhận 1 Hợp Đồng Thu Âm ngay lập tức và sau mỗi 4 vòng. Tướng được ký hợp đồng nhận 5% Khuếch Đại Sát Thương và điểm hạ gục của họ trao cho Dr. Mundo 25 Máu vĩnh viễn.\n\nTổng Máu: —\nHợp Đồng Tiếp Theo: —/4\n\nHợp Đồng Thu Âm được trả lại khi bán hoặc đưa Nghệ Sĩ Thu Âm lên hàng chờ.",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Dr. Mundo"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 3.93,
+          "top4_rate": 60.1,
+          "win_rate": 20.1,
+          "games": 841297
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/record-mogul.svg"
+    },
+    {
+      "key": "Renegade",
+      "name_vi": "Ngoại Đạo",
+      "category": "class",
+      "description": "Tướng Ngoại Đạo được tăng Chuẩn Xác, Tỉ Lệ Chí Mạng và Sát Thương Chí Mạng.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 15% %i:scaleCrit%,  12% %i:scaleCritMult%",
+          "style": 2
+        },
+        {
+          "count": 3,
+          "description": "(3) 20% %i:scaleCrit%,  16% %i:scaleCritMult%",
+          "style": 3
+        },
+        {
+          "count": 4,
+          "description": "(4) 25% %i:scaleCrit%, 20% %i:scaleCritMult%",
+          "style": 5
+        },
+        {
+          "count": 5,
+          "description": "(5) 35% %i:scaleCrit%, 22% %i:scaleCritMult% Ngoài ra, Ngoại Đạo nhận 10% Chống Chịu.",
+          "style": 6
+        }
+      ],
+      "champions": [
+        "Aurora",
+        "Evelynn",
+        "Graves",
+        "Pyke",
+        "Qiyana",
+        "Samira"
+      ],
+      "stats": [
+        {
+          "count": 2,
+          "style": 2,
+          "avg_placement": 4.12,
+          "top4_rate": 57.8,
+          "win_rate": 14.1,
+          "games": 563655
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "avg_placement": 4.14,
+          "top4_rate": 57.7,
+          "win_rate": 13.8,
+          "games": 91365
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "avg_placement": 4.32,
+          "top4_rate": 54.6,
+          "win_rate": 11.8,
+          "games": 37596
+        },
+        {
+          "count": 5,
+          "style": 5,
+          "avg_placement": 3.94,
+          "top4_rate": 60.5,
+          "win_rate": 18.6,
+          "games": 43229
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/renegade.svg"
+    },
+    {
+      "key": "RisingStar",
+      "name_vi": "Tân Binh",
+      "category": "unique",
+      "description": "Sau giao tranh, Seraphine thu hút người theo dõi mới, cho bạn 1 tướng ngẫu nhiên.\n\nKhi bạn nâng 1 tướng lên 3 sao, cô ấy trở thành Tân Binh, nâng cấp Kỹ Năng của mình và cho bạn 1 phần thưởng đặc biệt dành cho người đăng ký.\n\nSau khi nâng 4 tướng lên 3 sao, cô ấy trở thành Siêu Sao!",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Seraphine"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 5.99,
+          "top4_rate": 21.9,
+          "win_rate": 1.9,
+          "games": 124636
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/rising-star.svg"
+    },
+    {
+      "key": "Rock",
+      "name_vi": "Rock",
+      "category": "origin",
+      "description": "",
+      "description_footer": "Thần Tượng Hỏa Ngục mạnh dần dựa trên cấp sao của các tướng Rock của bạn.",
+      "breakpoints": [
+        {
+          "count": 3,
+          "description": "(3) Triệu hồi Thần Tượng Hỏa Ngục.",
+          "style": 2
+        },
+        {
+          "count": 4,
+          "description": "(4) Hắn hồi máu bằng 10% sát thương do tướng Rock gây ra.",
+          "style": 3
+        },
+        {
+          "count": 5,
+          "description": "(5) Khi tung chiêu, hắn tung ra 1 phát bắn khổng lồ xuyên qua nhiều kẻ địch nhất!",
+          "style": 5
+        },
+        {
+          "count": 7,
+          "description": "(7) Sau mỗi 3 giây nó tồn tại, 2 tia đạn bắn vào kẻ địch ở gần, lặp lại 18% sát thương các tướng Rock đã gây ra dưới dạng sát thương phép.",
+          "style": 6
+        }
+      ],
+      "champions": [
+        "Camille",
+        "Locke",
+        "Olaf",
+        "Pyke",
+        "Swain",
+        "Varus",
+        "Vayne"
+      ],
+      "stats": [
+        {
+          "count": 7,
+          "avg_placement": 3.86,
+          "top4_rate": 64.2,
+          "win_rate": 11.0,
+          "games": 148252
+        },
+        {
+          "count": 3,
+          "avg_placement": 4.05,
+          "top4_rate": 59.3,
+          "win_rate": 14.3,
+          "games": 476625
+        },
+        {
+          "count": 4,
+          "avg_placement": 4.64,
+          "top4_rate": 46.9,
+          "win_rate": 9.6,
+          "games": 67754
+        },
+        {
+          "count": 5,
+          "avg_placement": 4.98,
+          "top4_rate": 40.8,
+          "win_rate": 5.1,
+          "games": 69230
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/rock.svg"
+    },
+    {
+      "key": "Slayer",
+      "name_vi": "Đồ Tể",
+      "category": "class",
+      "description": "Tướng Đồ Tể nhận Tốc Độ Đánh và Hút Máu Toàn Phần, tăng thêm tối đa 100% dựa trên lượng Máu đã mất của họ.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 20% %i:scaleAS%, 8% %i:scaleSV%",
+          "style": 2
+        },
+        {
+          "count": 4,
+          "description": "(4) 35% %i:scaleAS%, 10% %i:scaleSV%",
+          "style": 3
+        },
+        {
+          "count": 6,
+          "description": "(6) 55% %i:scaleAS%, 12% %i:scaleSV%",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Briar",
+        "Camille",
+        "Katarina",
+        "Kayn",
+        "Smeech",
+        "Viego",
+        "Yasuo",
+        "Yone"
+      ],
+      "stats": [
+        {
+          "count": 6,
+          "avg_placement": 3.87,
+          "top4_rate": 62.3,
+          "win_rate": 14.8,
+          "games": 137516
+        },
+        {
+          "count": 2,
+          "avg_placement": 4.0,
+          "top4_rate": 59.0,
+          "win_rate": 18.4,
+          "games": 726157
+        },
+        {
+          "count": 4,
+          "avg_placement": 4.77,
+          "top4_rate": 44.8,
+          "win_rate": 6.7,
+          "games": 50055
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/slayer.svg"
+    },
+    {
+      "key": "Superstar",
+      "name_vi": "Siêu Sao",
+      "category": "unique",
+      "description": "Sau giao tranh, Seraphine thu hút người theo dõi mới, cho bạn 1 tướng ngẫu nhiên.\n\nKhi bạn nâng 1 tướng lên 3 sao, cô ấy trở thành Tân Binh, nâng cấp Kỹ Năng của mình và cho bạn 1 phần thưởng đặc biệt dành cho người đăng ký.\n\nSau khi nâng 4 tướng lên 3 sao, cô ấy trở thành Siêu Sao!",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Seraphine"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 3.27,
+          "top4_rate": 71.7,
+          "win_rate": 28.2,
+          "games": 355222
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/superstar.svg"
+    },
+    {
+      "key": "Swiftstriker",
+      "name_vi": "Tốc Kích",
+      "category": "class",
+      "description": "Đội của bạn nhận thêm 10% Tốc Độ Đánh.\n\nTướng Tốc Kích nhận nhiều hơn sau mỗi 2 giây, tối đa 5 lần.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 5% %i:scaleAS% mỗi cộng dồn",
+          "style": 2
+        },
+        {
+          "count": 3,
+          "description": "(3) 8% %i:scaleAS% mỗi cộng dồn",
+          "style": 3
+        },
+        {
+          "count": 4,
+          "description": "(4) 15% %i:scaleAS% mỗi cộng dồn",
+          "style": 5
+        },
+        {
+          "count": 5,
+          "description": "(5) 22% %i:scaleAS% mỗi cộng dồn",
+          "style": 6
+        }
+      ],
+      "champions": [
+        "Ashe",
+        "Bard",
+        "Jax",
+        "Kayle",
+        "Locke",
+        "Yunara",
+        "Zeri",
+        "Ziggs"
+      ],
+      "stats": [
+        {
+          "count": 2,
+          "style": 2,
+          "avg_placement": 4.51,
+          "top4_rate": 49.9,
+          "win_rate": 13.0,
+          "games": 758172
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "avg_placement": 4.35,
+          "top4_rate": 52.3,
+          "win_rate": 16.3,
+          "games": 357124
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "avg_placement": 4.2,
+          "top4_rate": 55.5,
+          "win_rate": 16.6,
+          "games": 59201
+        },
+        {
+          "count": 5,
+          "style": 5,
+          "avg_placement": 4.5,
+          "top4_rate": 50.4,
+          "win_rate": 10.7,
+          "games": 38437
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/swiftstriker.svg"
+    },
+    {
+      "key": "Synthwave",
+      "name_vi": "Synthwave",
+      "category": "unique",
+      "description": "Ở 35% Máu, nhận Lá Chắn trong 6 giây tương đương với 50% lượng Hồi Máu và Lá Chắn nhận được trong giao tranh này.",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Garen"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 3.86,
+          "top4_rate": 61.9,
+          "win_rate": 19.7,
+          "games": 849340
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/synthwave.svg"
+    },
+    {
+      "key": "Tango",
+      "name_vi": "Tango",
+      "category": "unique",
+      "description": "Twisted Fate chọn đồng minh gần nhất làm Bạn Nhảy Tango. Cả hai bùng cháy đam mê, nhận thêm 15% Tốc Độ Đánh. Sát thương của họ gây Thiêu Đốt 1% và áp dụng Vết Thương Sâu 33% lên kẻ địch trong 3 giây.",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Twisted Fate"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 3.58,
+          "top4_rate": 68.0,
+          "win_rate": 19.9,
+          "games": 508934
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/tango.svg"
+    },
+    {
+      "key": "Trickshot",
+      "name_vi": "Xạ Thuật Sư",
+      "category": "class",
+      "description": "Đòn Đánh và Kỹ Năng của tướng Xạ Thuật Sư có thể nảy bật. Mỗi lần nảy sẽ gây một phần sát thương của lần nảy bật trước đó.",
+      "description_footer": null,
+      "breakpoints": [
+        {
+          "count": 2,
+          "description": "(2) 1 lần nảy; 22% sát thương trước đó",
+          "style": 2
+        },
+        {
+          "count": 3,
+          "description": "(3) 1 lần nảy; 30% sát thương của lần trước",
+          "style": 3
+        },
+        {
+          "count": 4,
+          "description": "(4) 2 lần nảy; 30% sát thương của lần trước",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Draven",
+        "Gnar",
+        "Kai'Sa",
+        "Samira",
+        "Twisted Fate",
+        "Vayne"
+      ],
+      "stats": [
+        {
+          "count": 2,
+          "style": 2,
+          "avg_placement": 4.68,
+          "top4_rate": 46.8,
+          "win_rate": 9.2,
+          "games": 457807
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "avg_placement": 4.09,
+          "top4_rate": 58.7,
+          "win_rate": 13.9,
+          "games": 307162
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "avg_placement": 3.43,
+          "top4_rate": 71.4,
+          "win_rate": 20.0,
+          "games": 214968
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/trickshot.svg"
+    },
+    {
+      "key": "TrueDamage",
+      "name_vi": "True Damage",
+      "category": "origin",
+      "description": "Khi ở Mặt A, nhận Hào Nhoáng khi thắng giao tranh người chơi. Khi ở Mặt B, nhận Hào Nhoáng khi thua.\n\nMỗi 4 vòng, hãy chọn chuyển Hào Nhoáng thành phần thưởng hoặc Tiếp Tục Vươn Lên.",
+      "description_footer": "Mặt A: Thắng\nKim Cương: KNOW MY NAME vang lên từ máy phát nhạc!\nCác thành viên True Damage gây 99% sát thương chuẩn cộng thêm và nhận gấp đôi hào nhoáng.\nMặt B: Thua\nKim Cương: GIANTS vang lên từ máy phát nhạc!\nCác thành viên True Damage gây 99% sát thương chuẩn cộng thêm và rớt ra vàng khi hạ gục.",
+      "breakpoints": [
+        {
+          "count": 3,
+          "description": "Mặt A: Thắng\n3) Các thành viên True Damage gây — sát thương chuẩn cộng thêm. Nhận — Hào Nhoáng khi hạ gục + 15 nếu bạn thắng giao tranh.\nMặt B: Thua\n3) Sau khi thua, nhận 20 Hào Nhoáng + 4 cho mỗi trận thua liên tiếp ở Mặt B. Nếu bạn thắng, mất đi 20% Hào Nhoáng.",
+          "style": 2
+        },
+        {
+          "count": 5,
+          "description": "Mặt A: Thắng\n5) 30% sát thương chuẩn. 4 Hào Nhoáng khi hạ gục + 20 nếu bạn thắng giao tranh.\nMặt B: Thua\n5) Mỗi vòng đấu sau giao tranh, hồi 2 Máu người chơi và nhận 2 XP.",
+          "style": 5
+        },
+        {
+          "count": 5,
+          "description": "Kim Cương:\nMặt A: Thắng\n5) 67% sát thương chuẩn. 10 Hào Nhoáng khi hạ gục + 30 nếu bạn thắng giao tranh.\nMặt B: Thua\n5) Mỗi vòng sau giao tranh, hồi 2 Máu người chơi và nhận 2 XP.",
+          "style": 5
+        }
+      ],
+      "champions": [
+        "Akali",
+        "Ekko",
+        "Kennen",
+        "Qiyana",
+        "Senna",
+        "Yasuo"
+      ],
+      "stats": [
+        {
+          "count": 3,
+          "style": 2,
+          "avg_placement": 4.76,
+          "top4_rate": 45.9,
+          "win_rate": 9.5,
+          "games": 119387
+        },
+        {
+          "count": 5,
+          "style": 5,
+          "avg_placement": 4.66,
+          "top4_rate": 46.7,
+          "win_rate": 10.6,
+          "games": 130799
+        },
+        {
+          "count": 5,
+          "style": 5,
+          "avg_placement": 1.1,
+          "top4_rate": 100.0,
+          "win_rate": 91.1,
+          "games": 158
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/true-damage.svg"
+    },
+    {
+      "key": "Windblessed",
+      "name_vi": "Ân Phong",
+      "category": "unique",
+      "description": "Bắt Đầu Giao Tranh: Janna mạnh nhất của bạn phóng ra 1 cơn lốc di chuyển về phía trước, hất tung những kẻ địch trên đường bay trong 1.25/1.75/99 giây.",
+      "description_footer": null,
+      "breakpoints": [],
+      "champions": [
+        "Janna"
+      ],
+      "stats": [
+        {
+          "count": 1,
+          "avg_placement": 4.17,
+          "top4_rate": 54.8,
+          "win_rate": 17.8,
+          "games": 141738
+        }
+      ],
+      "image_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/windblessed.svg"
+    }
+  ]
+}

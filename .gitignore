@@ -1,0 +1,23 @@
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credentials*
+
+# Platform & build artifacts
+.vercel/
+.DS_Store
+*.log
+
+# Optional local fallback images (CDN URLs are used by default)
+data/assets/

@@ -1,0 +1,1618 @@
+{
+  "metadata": {
+    "game": "Teamfight Tactics",
+    "set": 19,
+    "set_name": "Prismatic Tour",
+    "patch": "19.1b",
+    "schema_version": "1.0",
+    "description": "Structured Set 19 item holders, slam tiers, flexible high-cost splash units, economy/shop odds rules, and 4x7 hex positioning templates for flex_advisor.py."
+  },
+  "item_slam_tiers": {
+    "S_universal_slam": [
+      "Thú Tượng Thạch Giáp",
+      "Giáp Máu Warmog",
+      "Giáp Tâm Linh",
+      "Vương Miện Hoàng Gia",
+      "Áo Choàng Lửa",
+      "Quỷ Thư Morello",
+      "Bùa Đỏ",
+      "Chùy Đoản Côn",
+      "Mũ Thích Nghi",
+      "Găng Đạo Tặc"
+    ],
+    "A_direction_slam": [
+      "Cuồng Đao Guinsoo",
+      "Vô Cực Kiếm",
+      "Cung Xanh",
+      "Ngọn Giáo Shojin",
+      "Găng Bảo Thạch",
+      "Trượng Hư Vô",
+      "Huyết Kiếm",
+      "Móng Vuốt Sterak",
+      "Bàn Tay Công Lý",
+      "Quyền Năng Khổng Lồ",
+      "Giáp Vai Nguyệt Thần",
+      "Nỏ Sét",
+      "Lời Thề Hộ Vệ",
+      "Trái Tim Kiên Định",
+      "Kiếm Súng Hextech"
+    ],
+    "B_narrow_or_greed": [
+      "Bùa Xanh",
+      "Thịnh Nộ Thủy Quái",
+      "Kiếm Tử Thần",
+      "Mũ Phù Thủy Rabadon",
+      "Quyền Trượng Thiên Thần",
+      "Nanh Nashor",
+      "Diệt Khổng Lồ",
+      "Áo Choàng Bóng Tối",
+      "Áo Choàng Thủy Ngân",
+      "Áo Choàng Gai",
+      "Vuốt Rồng"
+    ],
+    "utility_priority": {
+      "anti_heal": [
+        "Quỷ Thư Morello",
+        "Bùa Đỏ",
+        "Áo Choàng Lửa"
+      ],
+      "armor_shred": [
+        "Cung Xanh",
+        "Giáp Vai Nguyệt Thần"
+      ],
+      "mr_shred": [
+        "Trượng Hư Vô",
+        "Nỏ Sét"
+      ]
+    }
+  },
+  "item_archetypes": {
+    "AD_AS": {
+      "name_vi": "Sát thương vật lý — Tốc độ đánh (AD Attack Speed)",
+      "description_vi": "Lối đồ xoay quanh tốc độ đánh tích lũy theo thời gian, phù hợp với Xạ Thuật Sư và Tốc Kích đánh tay dài.",
+      "key_components": [
+        "Cung Gỗ",
+        "Gậy Quá Khổ",
+        "Kiếm B.F.",
+        "Áo Choàng Bạc"
+      ],
+      "slammable_items": [
+        "Cuồng Đao Guinsoo",
+        "Bùa Đỏ",
+        "Vô Cực Kiếm",
+        "Cung Xanh",
+        "Diệt Khổng Lồ"
+      ],
+      "bis_or_situational_items": [
+        "Thịnh Nộ Thủy Quái",
+        "Kiếm Tử Thần",
+        "Chùy Đoản Côn",
+        "Áo Choàng Thủy Ngân"
+      ],
+      "utility_items": [
+        "Cung Xanh",
+        "Bùa Đỏ",
+        "Giáp Vai Nguyệt Thần"
+      ],
+      "early_holders": [
+        {
+          "name": "Gnar",
+          "cost": 1,
+          "traits": ["Pentakill", "Xạ Thuật Sư"],
+          "notes_vi": "Nội tại tăng tốc độ đánh mỗi 3 đòn đánh, kích thẳng 2 Xạ Thuật Sư / 3 Pentakill và giữ đồ siêu mượt cho Vayne hoặc Kayle."
+        },
+        {
+          "name": "Yunara",
+          "cost": 1,
+          "traits": ["Ionic Spark", "Tốc Kích"],
+          "notes_vi": "Đòn đánh bắn thêm cầu, tận dụng tốt Cuồng Đao Guinsoo + Thịnh Nộ Thủy Quái ở Stage 2."
+        },
+        {
+          "name": "Ashe",
+          "cost": 2,
+          "traits": ["Pop Bãi Biển", "Tốc Kích"],
+          "notes_vi": "Holder 2 vàng hàng đầu cho đồ tốc đánh; vừa có thể giữ máu lên Fast 8 vừa có thể reroll làm carry phụ trong Tốc Kích."
+        },
+        {
+          "name": "Tristana",
+          "cost": 2,
+          "traits": ["Hyperpop", "Nhạc Sĩ Tạo Hit"],
+          "notes_vi": "Giữ tốt Vô Cực + Cuồng Đao nhờ tộc Hyperpop tăng tốc độ đánh."
+        }
+      ],
+      "mid_holders": [
+        {
+          "name": "Kai'Sa",
+          "cost": 3,
+          "traits": ["K/DA", "Xạ Thuật Sư"],
+          "notes_vi": "Mỗi 3 đòn đánh bắn 3 tên lửa, cầm Cuồng Đao + Thịnh Nộ Thủy Quái cực khỏe ở Stage 3 rồi chuyển sang Vayne/Aphelios."
+        },
+        {
+          "name": "Draven",
+          "cost": 3,
+          "traits": ["Illbeats", "Xạ Thuật Sư"],
+          "notes_vi": "Có sẵn hệ Xạ Thuật Sư như Vayne, cầm đồ AD/AS ở Stage 3 giữ chuỗi thắng tốt."
+        }
+      ],
+      "late_carries": [
+        {
+          "name": "Vayne",
+          "cost": 4,
+          "traits": ["Rock", "Xạ Thuật Sư"],
+          "unlockable": true,
+          "notes_vi": "Carry AD/AS mạnh nhất meta 19.1b (Cuồng Đao + Thịnh Nộ Thủy Quái + Vô Cực). Mở khóa ở Lv7 với 5 cấp sao Rock/Xạ Thuật Sư."
+        },
+        {
+          "name": "Jinx",
+          "cost": 4,
+          "traits": ["Ionic Spark", "Nhạc Sĩ Tạo Hit"],
+          "unlockable": true,
+          "notes_vi": "Tên lửa tăng theo tốc độ đánh, mở khóa ở Lv7 bằng cách lắp 3 trang bị cho 1 tướng Ionic Spark hoặc Nhạc Sĩ Tạo Hit."
+        },
+        {
+          "name": "Aphelios",
+          "cost": 5,
+          "traits": ["Heartsteel"],
+          "unlockable": true,
+          "notes_vi": "Tích 15 Thăng Hoa Luân nhận tầm đánh vô hạn + 30% AD, BiS Cuồng Đao + Vô Cực + Thịnh Nộ Thủy Quái."
+        },
+        {
+          "name": "Zeri",
+          "cost": 5,
+          "traits": ["Goth", "Tốc Kích"],
+          "unlockable": false,
+          "notes_vi": "Bắn 6 tia laser bỏ qua 40% Giáp và đánh cắp AD mục tiêu, dễ kẹp linh hoạt ở Lv8–9."
+        }
+      ]
+    },
+    "AD_CRIT": {
+      "name_vi": "Sát thương vật lý — Chí mạng & Tung chiêu (AD Crit / Caster)",
+      "description_vi": "Ưu tiên sát thương kỹ năng chí mạng và xuyên giáp, tối ưu cho các xạ thủ dồn sát thương kỹ năng.",
+      "key_components": [
+        "Kiếm B.F.",
+        "Găng Đấu Tập",
+        "Cung Gỗ",
+        "Nước Mắt Nữ Thần"
+      ],
+      "slammable_items": [
+        "Vô Cực Kiếm",
+        "Cung Xanh",
+        "Ngọn Giáo Shojin",
+        "Chùy Đoản Côn",
+        "Diệt Khổng Lồ"
+      ],
+      "bis_or_situational_items": [
+        "Kiếm Tử Thần",
+        "Bùa Xanh",
+        "Áo Choàng Bóng Tối"
+      ],
+      "utility_items": [
+        "Cung Xanh",
+        "Bùa Đỏ",
+        "Giáp Vai Nguyệt Thần"
+      ],
+      "early_holders": [
+        {
+          "name": "Varus",
+          "cost": 1,
+          "traits": ["Rock", "Diễn Tiếp"],
+          "notes_vi": "Mưa tên gây sát thương vật lý diện rộng, kích Diễn Tiếp để chuyển đồ mượt sang Jhin."
+        },
+        {
+          "name": "Ezreal",
+          "cost": 2,
+          "traits": ["Heartsteel", "Diễn Tiếp"],
+          "notes_vi": "Cầm Vô Cực + Shojin + Cung Xanh cực hợp bộ kỹ năng bắn tên lửa kích nổ, cũng có hệ Diễn Tiếp giống Jhin."
+        },
+        {
+          "name": "Lucian",
+          "cost": 2,
+          "traits": ["Jazz", "Nhạc Sĩ Tạo Hit", "Diễn Tiếp"],
+          "notes_vi": "Có tới 3 tộc/hệ hữu dụng (Jazz, Nhạc Sĩ Tạo Hit, Diễn Tiếp), giữ đồ Jhin / Miss Fortune rất hiệu quả."
+        },
+        {
+          "name": "Samira",
+          "cost": 2,
+          "traits": ["Cổ Điển", "Ngoại Đạo", "Xạ Thuật Sư"],
+          "notes_vi": "Holder số 1 cho đội hình Cổ Điển Jhin: kích sẵn Cổ Điển + tích thời gian Mê Hoặc giúp mở khóa Thresh sớm!"
+        }
+      ],
+      "mid_holders": [
+        {
+          "name": "Draven",
+          "cost": 3,
+          "traits": ["Illbeats", "Xạ Thuật Sư"],
+          "notes_vi": "Ném đĩa nhạc gây sát thương vật lý lớn theo vùng, giữ Vô Cực + Cung Xanh + Shojin/Bùa Xanh rất mạnh."
+        },
+        {
+          "name": "Senna",
+          "cost": 3,
+          "traits": ["True Damage", "Nhạc Sĩ Tạo Hit"],
+          "notes_vi": "Cầm Vô Cực + Shojin tốt trong khung True Damage / Nhạc Sĩ Tạo Hit trước khi lên Miss Fortune hoặc Xayah."
+        }
+      ],
+      "late_carries": [
+        {
+          "name": "Jhin",
+          "cost": 4,
+          "traits": ["Cổ Điển", "Diễn Tiếp"],
+          "unlockable": false,
+          "notes_vi": "Carry AD Crit số 1 bản 19.1b (Vô Cực + Cung Xanh + Kiếm Tử Thần), chuyển tốc đánh thành AD và bắn xuyên tuyến."
+        },
+        {
+          "name": "Xayah",
+          "cost": 4,
+          "traits": ["Cổ Phong", "Nhạc Sĩ Tạo Hit"],
+          "unlockable": false,
+          "notes_vi": "Trục mở khóa bộ Cổ Phong (Ngộ Không, Janna, Lee Sin), cầm Vô Cực + Shojin + Cung Xanh."
+        },
+        {
+          "name": "Miss Fortune",
+          "cost": 5,
+          "traits": ["8-Bit", "Nhạc Sĩ Tạo Hit"],
+          "unlockable": false,
+          "notes_vi": "Ghi điểm 8-Bit gấp ba để nhận thưởng tài nguyên/trang bị cực lớn khi lắp Vô Cực + Shojin."
+        },
+        {
+          "name": "Zeri",
+          "cost": 5,
+          "traits": ["Goth", "Tốc Kích"],
+          "unlockable": false,
+          "notes_vi": "Cầm tốt Vô Cực + Shojin + Cung Xanh khi cần chuyển sang carry 5 vàng tự nhiên ở Lv8–9."
+        }
+      ]
+    },
+    "AP_MANA": {
+      "name_vi": "Sát thương phép — Năng lượng & Tung chiêu (AP Mana / Caster)",
+      "description_vi": "Tối ưu hồi năng lượng và chí mạng kỹ năng cho Pháp Sư, Biên Đạo, Phi Thường và các carry phép tuyến sau.",
+      "key_components": [
+        "Gậy Quá Khổ",
+        "Nước Mắt Nữ Thần",
+        "Găng Đấu Tập",
+        "Kiếm B.F."
+      ],
+      "slammable_items": [
+        "Ngọn Giáo Shojin",
+        "Găng Bảo Thạch",
+        "Quỷ Thư Morello",
+        "Trượng Hư Vô",
+        "Mũ Thích Nghi",
+        "Chùy Đoản Côn"
+      ],
+      "bis_or_situational_items": [
+        "Mũ Phù Thủy Rabadon",
+        "Bùa Xanh",
+        "Quyền Trượng Thiên Thần",
+        "Nanh Nashor",
+        "Kiếm Súng Hextech"
+      ],
+      "utility_items": [
+        "Quỷ Thư Morello",
+        "Trượng Hư Vô",
+        "Nỏ Sét"
+      ],
+      "early_holders": [
+        {
+          "name": "Neeko",
+          "cost": 1,
+          "traits": ["K/DA", "Diễn Tiếp", "Phi Thường"],
+          "notes_vi": "Holder 1 vàng cực tốt cho Ahri/Alune nhờ có sẵn K/DA và Phi Thường hồi năng lượng."
+        },
+        {
+          "name": "Zoe",
+          "cost": 1,
+          "traits": ["Pop Bãi Biển", "Pháp Sư"],
+          "notes_vi": "Bắn bóng nhắm kẻ địch xa nhất, giữ Găng Bảo Thạch + Shojin/Bùa Xanh dễ hạ carry địch ở Stage 2."
+        },
+        {
+          "name": "Lux",
+          "cost": 2,
+          "traits": ["Ionic Spark", "Phi Thường"],
+          "notes_vi": "Tia sáng phân tách gây sát thương diện rộng, cầm Găng Bảo Thạch + Trượng Hư Vô + Bùa Xanh/Shojin rất ổn định."
+        },
+        {
+          "name": "Karthus",
+          "cost": 2,
+          "traits": ["Pentakill", "Pháp Sư"],
+          "notes_vi": "Dồn sát thương đơn mục tiêu mạnh, dễ chốt mạng sớm để giữ chuỗi thắng."
+        },
+        {
+          "name": "Seraphine",
+          "cost": 2,
+          "traits": ["Indie"],
+          "notes_vi": "Giữ tốt Shojin + Trượng Hư Vô + Quỷ Thư đồng thời sinh thêm tướng sau giao tranh."
+        }
+      ],
+      "mid_holders": [
+        {
+          "name": "Syndra",
+          "cost": 3,
+          "traits": ["Pop Bãi Biển", "Biên Đạo"],
+          "notes_vi": "Có sẵn hệ Biên Đạo như Ahri, nảy bóng dứt điểm mục tiêu ít máu — holder Stage 3 lý tưởng nhất cho Biên Đạo Ahri."
+        },
+        {
+          "name": "Malzahar",
+          "cost": 3,
+          "traits": ["Nhạc Sĩ", "Phi Thường"],
+          "notes_vi": "Vừa giữ đồ AP rất mạnh vừa tự giảm 30% Kháng Phép và tích 60.000 sát thương mở khóa Baron Nashor!"
+        }
+      ],
+      "late_carries": [
+        {
+          "name": "Ahri",
+          "cost": 4,
+          "traits": ["K/DA", "Biên Đạo"],
+          "unlockable": false,
+          "notes_vi": "AP Carry chủ lực ở Lv8 (Găng Bảo Thạch + Shojin + Mũ Phù Thủy), thăng hoa nổ trái tim AoE 2 ô."
+        },
+        {
+          "name": "Alune",
+          "cost": 4,
+          "traits": ["Heartsteel", "Quản Lý", "Phi Thường"],
+          "unlockable": true,
+          "notes_vi": "Phụ công/Carry AP 3 tộc hệ, cầm Shojin + Trượng Hư Vô + Quỷ Thư cực khỏe."
+        },
+        {
+          "name": "Mel",
+          "cost": 4,
+          "traits": ["R&B", "Pháp Sư"],
+          "unlockable": false,
+          "notes_vi": "Bắn 30 tia lên 3 kẻ địch gần nhất, rải hiệu ứng Quỷ Thư + Trượng Hư Vô cực nhanh."
+        },
+        {
+          "name": "Aurora",
+          "cost": 4,
+          "traits": ["Ionic Spark", "Ngoại Đạo"],
+          "unlockable": false,
+          "notes_vi": "Đốt tuyến đường tốt nhất và nhắm 2 mục tiêu nhiều máu nhất, hợp Shojin + Găng Bảo Thạch."
+        },
+        {
+          "name": "Yuumi",
+          "cost": 4,
+          "traits": ["Illbeats", "Diễn Tiếp"],
+          "unlockable": false,
+          "notes_vi": "Chồng đĩa giảm Kháng Phép theo giây và phát nổ lan sang 4 kẻ địch lân cận."
+        },
+        {
+          "name": "Teemo",
+          "cost": 5,
+          "traits": ["Hyperpop", "Khuấy Động"],
+          "unlockable": true,
+          "notes_vi": "Avg 3.17 (Top 4 74.3%) — mạnh nhất nhóm AP 5 vàng khi mở khóa bằng 900 Phấn Khích Hyperpop."
+        },
+        {
+          "name": "Taliyah",
+          "cost": 5,
+          "traits": ["Pop Bãi Biển", "Diễn Tiếp"],
+          "unlockable": true,
+          "notes_vi": "AP Carry dồn sát thương đơn & đa mục tiêu cực mạnh cho đội hình Pop Bãi Biển / Diễn Tiếp."
+        },
+        {
+          "name": "Vladimir",
+          "cost": 5,
+          "traits": ["Cổ Điển", "Pháp Sư"],
+          "unlockable": true,
+          "notes_vi": "Cào Xé + Thu Hút + thả đèn chùm toàn sân mỗi 5 lần dùng chiêu; mở khóa ở Lv8 với đúng 1 tướng đứng ở 2 hàng trước."
+        },
+        {
+          "name": "Sona",
+          "cost": 7,
+          "traits": ["Nhà Sản Xuất", "Kết Hợp"],
+          "unlockable": true,
+          "notes_vi": "Tướng 7 vàng tối thượng cho đồ Mana/AP (Mũ Thích Nghi + Bùa Xanh + Găng Bảo Thạch), làm choáng toàn sân 2 giây và tạo lá chắn cho cả đội."
+        }
+      ]
+    },
+    "AP_AS": {
+      "name_vi": "Sát thương phép — Tốc độ đánh (AP Attack Speed / On-hit)",
+      "description_vi": "Kết hợp Cuồng Đao Guinsoo với chí mạng phép hoặc hồi năng lượng cho các tướng đánh tay gây sát thương phép.",
+      "key_components": [
+        "Cung Gỗ",
+        "Gậy Quá Khổ",
+        "Găng Đấu Tập",
+        "Nước Mắt Nữ Thần"
+      ],
+      "slammable_items": [
+        "Cuồng Đao Guinsoo",
+        "Găng Bảo Thạch",
+        "Chùy Đoản Côn",
+        "Trượng Hư Vô",
+        "Bùa Đỏ"
+      ],
+      "bis_or_situational_items": [
+        "Kiếm Súng Hextech",
+        "Nanh Nashor",
+        "Diệt Khổng Lồ",
+        "Ngọn Giáo Shojin"
+      ],
+      "utility_items": [
+        "Trượng Hư Vô",
+        "Bùa Đỏ",
+        "Quỷ Thư Morello"
+      ],
+      "early_holders": [
+        {
+          "name": "Ziggs",
+          "cost": 1,
+          "traits": ["Hyperpop", "Pháp Sư", "Tốc Kích"],
+          "notes_vi": "Đòn đánh gây sát thương phép cộng thêm, là holder 1 vàng chuẩn nhất cho Kayle/Twisted Fate hoặc giữ lại reroll 3 sao."
+        },
+        {
+          "name": "Lulu",
+          "cost": 2,
+          "traits": ["Hyperpop", "Biên Đạo"],
+          "notes_vi": "Buff tốc độ đánh cho đồng minh và tận dụng tốt tốc đánh + hồi năng lượng ở Stage 2."
+        }
+      ],
+      "mid_holders": [
+        {
+          "name": "Bard",
+          "cost": 3,
+          "traits": ["Jazz", "Tốc Kích"],
+          "notes_vi": "Trang bị Sừng Du Hành tạo XP và thêm năng lượng từ đòn đánh — holder cực giá trị cho Cuồng Đao + đồ AP để đẩy lên Lv8/9."
+        }
+      ],
+      "late_carries": [
+        {
+          "name": "Kayle",
+          "cost": 4,
+          "traits": ["Pentakill", "Tốc Kích"],
+          "unlockable": true,
+          "notes_vi": "Carry AP/AS tiêu biểu của Jazz Kayle & Pentakill (Cuồng Đao + Găng Bảo Thạch + Chùy Đoản Côn / Trượng Hư Vô)."
+        },
+        {
+          "name": "Locke",
+          "cost": 4,
+          "traits": ["Rock", "Tốc Kích"],
+          "unlockable": false,
+          "notes_vi": "Đánh tay gây sát thương phép cộng thêm, rất hợp Găng Bảo Thạch + Bàn Tay Công Lý + Cuồng Đao."
+        },
+        {
+          "name": "Twisted Fate",
+          "cost": 5,
+          "traits": ["Tango", "Xạ Thuật Sư"],
+          "unlockable": false,
+          "notes_vi": "Cap Lv9 số 1 cho đồ Cuồng Đao + Kiếm Súng Hextech + Găng Bảo Thạch, vừa gây sát thương phép vừa tạo vàng/hộp bí ẩn khi roll shop."
+        },
+        {
+          "name": "Gwen",
+          "cost": 5,
+          "traits": ["Ionic Spark", "Du Dương"],
+          "unlockable": true,
+          "notes_vi": "Đòn đánh gây sát thương phép hình nón và miễn bị chọn mục tiêu bởi kẻ ngoài Màn Sương trong 12 giây đầu."
+        }
+      ]
+    },
+    "FIGHTER": {
+      "name_vi": "Đấu sĩ / Sát thủ cận chiến (Bruiser / Skirmisher / Melee Carry)",
+      "description_vi": "Kết hợp hút máu toàn phần, lá chắn chống sốc và sát thương duy trì cho các carry cận chiến hàng 1.",
+      "key_components": [
+        "Kiếm B.F.",
+        "Đai Khổng Lồ",
+        "Áo Choàng Bạc",
+        "Găng Đấu Tập",
+        "Giáp Lưới"
+      ],
+      "slammable_items": [
+        "Huyết Kiếm",
+        "Móng Vuốt Sterak",
+        "Bàn Tay Công Lý",
+        "Quyền Năng Khổng Lồ",
+        "Áo Choàng Bóng Tối"
+      ],
+      "bis_or_situational_items": [
+        "Vô Cực Kiếm",
+        "Găng Bảo Thạch",
+        "Áo Choàng Thủy Ngân",
+        "Găng Đạo Tặc"
+      ],
+      "utility_items": [
+        "Giáp Vai Nguyệt Thần",
+        "Áo Choàng Lửa"
+      ],
+      "early_holders": [
+        {
+          "name": "Kayn",
+          "cost": 1,
+          "traits": ["Heartsteel", "Đồ Tể"],
+          "notes_vi": "Kích sẵn Đồ Tể + Heartsteel, giữ cực tốt Huyết Kiếm + Quyền Năng Khổng Lồ ở Stage 2."
+        },
+        {
+          "name": "Katarina",
+          "cost": 1,
+          "traits": ["Cổ Điển", "Đồ Tể"],
+          "notes_vi": "Giữ đồ đấu sĩ AP/Crit (Bàn Tay Công Lý + Găng Bảo Thạch + Áo Choàng Bóng Tối) cho Evelynn, Akali hoặc Nidalee."
+        },
+        {
+          "name": "Camille",
+          "cost": 2,
+          "traits": ["Rock", "Đồ Tể"],
+          "notes_vi": "Holder đấu sĩ AD 2 vàng rất khỏe nhờ nội tại bắn móc sang mục tiêu mới sau khi hạ gục."
+        },
+        {
+          "name": "Renekton",
+          "cost": 2,
+          "traits": ["Pop Bãi Biển", "Hát Chính"],
+          "notes_vi": "Cầm Vô Cực + Móng Vuốt Sterak + Bàn Tay Công Lý vừa giữ máu tốt vừa có thể chốt reroll Lv6."
+        },
+        {
+          "name": "Jax",
+          "cost": 2,
+          "traits": ["EDM", "Vệ Sĩ", "Tốc Kích"],
+          "notes_vi": "Hồi máu 20% theo sát thương gây ra, cầm Quyền Năng + Huyết Kiếm rất bền."
+        },
+        {
+          "name": "Qiyana",
+          "cost": 2,
+          "traits": ["True Damage", "Ngoại Đạo"],
+          "notes_vi": "Giữ đồ Ngoại Đạo (Bàn Tay Công Lý + Áo Choàng Bóng Tối) cho Graves hoặc Pyke."
+        }
+      ],
+      "mid_holders": [
+        {
+          "name": "Viego",
+          "cost": 3,
+          "traits": ["Pentakill", "Biên Đạo", "Đồ Tể"],
+          "notes_vi": "Tướng 3 tộc/hệ cực kỳ linh hoạt, giữ bộ Bàn Tay Công Lý + Vô Cực + Áo Choàng Bóng Tối mạnh ở Stage 3–4."
+        },
+        {
+          "name": "Briar",
+          "cost": 3,
+          "traits": ["Ionic Spark", "Đồ Tể"],
+          "notes_vi": "Lao thẳng vào kẻ địch xa nhất trong 3 ô, tận dụng tối đa Huyết Kiếm + Quyền Năng + Sterak."
+        },
+        {
+          "name": "Evelynn",
+          "cost": 3,
+          "traits": ["K/DA", "Ngoại Đạo"],
+          "notes_vi": "Dịch chuyển ra sau mục tiêu + ẩn mình 15 giây, holder AP sát thủ hoàn hảo cho Akali / Nidalee / Rakan."
+        }
+      ],
+      "late_carries": [
+        {
+          "name": "Graves",
+          "cost": 4,
+          "traits": ["Pop Bãi Biển", "Ngoại Đạo"],
+          "unlockable": false,
+          "notes_vi": "Lướt bắn hình nón và reset cường hóa khi hạ gục, cầm Bàn Tay Công Lý + Sterak + Huyết Kiếm."
+        },
+        {
+          "name": "Yone",
+          "cost": 4,
+          "traits": ["Heartsteel", "Đồ Tể"],
+          "unlockable": false,
+          "notes_vi": "Kỹ năng tự chọn chỉ số AD hoặc AP cao hơn, linh hoạt lắp cả Huyết Kiếm, Quyền Năng, Bàn Tay Công Lý."
+        },
+        {
+          "name": "Yasuo",
+          "cost": 4,
+          "traits": ["True Damage", "Đồ Tể"],
+          "unlockable": true,
+          "notes_vi": "Hất tung AoE mỗi lần tung chiêu thứ 3, cần Huyết Kiếm + Quyền Năng + Sterak."
+        },
+        {
+          "name": "Vi",
+          "cost": 5,
+          "traits": ["EDM", "Dũng Sĩ"],
+          "unlockable": false,
+          "notes_vi": "Tạo lá chắn cho bản thân và 2 đồng minh gần nhất + nện AoE 2 ô, dễ kẹp EDM cùng Jax."
+        },
+        {
+          "name": "Pyke",
+          "cost": 5,
+          "traits": ["Rock", "Ngoại Đạo"],
+          "unlockable": true,
+          "notes_vi": "Tự động hành quyết kẻ địch dưới ngưỡng máu, mở khóa ở Lv7 bằng cách giữ 85+ vàng cuối giao tranh."
+        },
+        {
+          "name": "Akali",
+          "cost": 5,
+          "traits": ["True Damage", "Ngẫu Hứng"],
+          "unlockable": true,
+          "notes_vi": "Có 2 phiên bản (K/DA và True Damage), đều cầm cực tốt Găng Bảo Thạch + Bàn Tay Công Lý + Áo Choàng Bóng Tối."
+        },
+        {
+          "name": "Mordekaiser",
+          "cost": 5,
+          "traits": ["Pentakill"],
+          "unlockable": true,
+          "notes_vi": "Đấu sĩ 5 vàng cực cứng với 40% chống chịu, hợp Huyết Kiếm + Áo Choàng Bóng Tối + Cuồng Đao."
+        },
+        {
+          "name": "Lee Sin",
+          "cost": 5,
+          "traits": ["Cổ Phong"],
+          "unlockable": true,
+          "notes_vi": "Avg 3.58 — đấu sĩ Cổ Phong siêu mạnh với Huyết Kiếm + Móng Vuốt Sterak."
+        },
+        {
+          "name": "Nidalee",
+          "cost": 5,
+          "traits": ["Mariachi", "Biên Đạo"],
+          "unlockable": false,
+          "notes_vi": "Avg 3.22 — hóa báo vồ 4 lần tăng dần sát thương, cầm Găng Bảo Thạch + Bàn Tay Công Lý hoặc Găng Đạo Tặc."
+        },
+        {
+          "name": "Smeech",
+          "cost": 7,
+          "traits": ["Jazz", "Đồ Tể"],
+          "unlockable": true,
+          "notes_vi": "Avg 2.70 — carry đấu sĩ 7 vàng tự sinh Ấn tộc/hệ sau 15 Nhịp, BiS Huyết Kiếm + Sterak + Quyền Năng."
+        },
+        {
+          "name": "Baron Nashor",
+          "cost": 7,
+          "traits": ["Quái Vật Solo"],
+          "unlockable": true,
+          "notes_vi": "Avg 2.55 — chiếm 2 ô đội hình, hất tung toàn sân, hợp Huyết Kiếm + Móng Vuốt Sterak + Vô Cực Kiếm."
+        },
+        {
+          "name": "Rakan",
+          "cost": 7,
+          "traits": ["Nhóm Nhạc Nam", "Biên Đạo"],
+          "unlockable": true,
+          "notes_vi": "Avg 2.03 (Top 4 96.1%) — phân thân sao chép toàn bộ trang bị hoàn chỉnh! Găng Đạo Tặc / Găng Bảo Thạch / Bàn Tay Công Lý cho giá trị nhân đôi."
+        }
+      ]
+    },
+    "TANK": {
+      "name_vi": "Đỡ đòn chủ lực (Main Tank / Frontline)",
+      "description_vi": "Chống chịu đa dụng dùng được cho mọi bài từ đầu đến cuối trận; slam sớm để bảo toàn máu ở Stage 2–3.",
+      "key_components": [
+        "Giáp Lưới",
+        "Áo Choàng Bạc",
+        "Đai Khổng Lồ",
+        "Nước Mắt Nữ Thần"
+      ],
+      "slammable_items": [
+        "Thú Tượng Thạch Giáp",
+        "Giáp Máu Warmog",
+        "Giáp Tâm Linh",
+        "Vương Miện Hoàng Gia",
+        "Áo Choàng Lửa",
+        "Trái Tim Kiên Định"
+      ],
+      "bis_or_situational_items": [
+        "Lời Thề Hộ Vệ",
+        "Mũ Thích Nghi",
+        "Áo Choàng Gai",
+        "Vuốt Rồng"
+      ],
+      "utility_items": [
+        "Giáp Vai Nguyệt Thần",
+        "Nỏ Sét",
+        "Áo Choàng Lửa"
+      ],
+      "early_holders": [
+        {
+          "name": "Olaf",
+          "cost": 1,
+          "traits": ["Pentakill", "Rock", "Dũng Sĩ"],
+          "notes_vi": "Tướng 1 vàng 3 tộc/hệ cực kỳ đa dụng, có hồi sinh một lần khi gục — holder đồ tank tốt nhất Stage 2."
+        },
+        {
+          "name": "Kobuko",
+          "cost": 1,
+          "traits": ["Hyperpop", "Hát Chính"],
+          "notes_vi": "Tăng máu theo điểm Phấn Khích Hyperpop, cầm Thú Tượng + Giáp Tâm Linh cực trâu."
+        },
+        {
+          "name": "Taric",
+          "cost": 1,
+          "traits": ["Pop Bãi Biển", "Dũng Sĩ"],
+          "notes_vi": "Tạo lá chắn cho bản thân và 1 đồng minh, dễ kích 2 Dũng Sĩ với Olaf/Annie/Gragas."
+        },
+        {
+          "name": "Lillia",
+          "cost": 1,
+          "traits": ["K/DA", "Vệ Sĩ"],
+          "notes_vi": "Hồi máu liên tục và kích 2 Vệ Sĩ sớm cùng Kennen/Nasus/Jax."
+        },
+        {
+          "name": "Sett",
+          "cost": 1,
+          "traits": ["Heartsteel", "Hát Chính"],
+          "notes_vi": "Tăng 30% máu tối đa từ mọi nguồn, nhân cực mạnh giá trị Giáp Máu Warmog."
+        },
+        {
+          "name": "Annie",
+          "cost": 2,
+          "traits": ["Ionic Spark", "Pháp Sư", "Dũng Sĩ"],
+          "notes_vi": "Tạo lá chắn + tự thiêu đốt & vết thương sâu diện rộng hình nón (không cần slam Áo Choàng Lửa sớm)."
+        },
+        {
+          "name": "Nasus",
+          "cost": 2,
+          "traits": ["Cổ Điển", "Vệ Sĩ"],
+          "notes_vi": "Tạo vùng hồi máu 2 ô trong 5 giây, holder hàng đầu cho Thresh/Leona."
+        },
+        {
+          "name": "Illaoi",
+          "cost": 2,
+          "traits": ["Illbeats", "Hát Chính"],
+          "notes_vi": "Tích Danh Vọng lên Đĩa Bạch Kim nhận 15% chống chịu và tự in vàng mỗi lần dùng chiêu."
+        },
+        {
+          "name": "Gragas",
+          "cost": 2,
+          "traits": ["K/DA", "Dũng Sĩ"],
+          "notes_vi": "Hồi máu theo giây trong 5 giây, giữ đồ tank tốt trong khung K/DA hoặc Dũng Sĩ."
+        }
+      ],
+      "mid_holders": [
+        {
+          "name": "Braum",
+          "cost": 3,
+          "traits": ["Illbeats", "Dũng Sĩ"],
+          "notes_vi": "Lá chắn lớn + làm choáng diện rộng 1.5 giây, giữ đồ hoàn hảo cho Zac/Yorick."
+        },
+        {
+          "name": "Amumu",
+          "cost": 3,
+          "traits": ["Emo"],
+          "notes_vi": "Đứng một mình ở hàng 0 nhận 25/40/55 Giáp & Kháng Phép + làm choáng 4 kẻ địch gần nhất."
+        },
+        {
+          "name": "Galio",
+          "cost": 3,
+          "traits": ["Jazz", "Hát Chính"],
+          "notes_vi": "Lá chắn lớn + làm choáng kẻ địch gây nhiều sát thương nhất, dễ kẹp Jazz + Hát Chính."
+        },
+        {
+          "name": "K'Sante",
+          "cost": 3,
+          "traits": ["Heartsteel", "Vệ Sĩ"],
+          "notes_vi": "Lá chắn + đẩy lùi làm choáng + tặng 8 Giáp/Kháng Phép toàn đội nhờ 1 Heartsteel."
+        },
+        {
+          "name": "Ekko",
+          "cost": 3,
+          "traits": ["True Damage", "Dũng Sĩ", "Phi Thường"],
+          "notes_vi": "Tua ngược 30% sát thương gánh chịu và kích 3 tộc/hệ giá trị."
+        },
+        {
+          "name": "Swain",
+          "cost": 3,
+          "traits": ["Rock", "Pháp Sư", "Hát Chính"],
+          "notes_vi": "Tăng máu tối đa + sát thương quanh người, kích đồng thời Rock + Pháp Sư + Hát Chính."
+        },
+        {
+          "name": "Tibbers",
+          "cost": 3,
+          "traits": ["Ionic Spark", "Vệ Sĩ"],
+          "notes_vi": "Nổi điên ở 30% máu hoặc khi Annie ngã xuống, nhận máu lớn."
+        }
+      ],
+      "late_carries": [
+        {
+          "name": "Garen",
+          "cost": 4,
+          "traits": ["Synthwave", "Biên Đạo"],
+          "unlockable": false,
+          "notes_vi": "Tank 4 vàng mạnh nhất (Avg 3.86) — hồi máu lớn, làm suy yếu sát thương địch 10% và tạo lá chắn Synthwave khổng lồ ở 35% máu."
+        },
+        {
+          "name": "Zac",
+          "cost": 4,
+          "traits": ["Pop Bãi Biển", "Dũng Sĩ"],
+          "unlockable": true,
+          "notes_vi": "Hồi máu + chống chịu + hất tung AoE, tank chính của Xạ Thuật Sư Vayne & Tốc Kích."
+        },
+        {
+          "name": "Thresh",
+          "cost": 4,
+          "traits": ["Cổ Điển", "Hát Chính"],
+          "unlockable": true,
+          "notes_vi": "Mê Hoặc kẻ địch xa nhất + hút máu tối đa của 3 kẻ địch gần nhất."
+        },
+        {
+          "name": "Yorick",
+          "cost": 4,
+          "traits": ["Pentakill", "Dũng Sĩ"],
+          "unlockable": false,
+          "notes_vi": "Hồi máu + tạo vùng 2 ô làm chậm 20% tốc đánh kẻ địch, tank rất khỏe ở Lv8."
+        },
+        {
+          "name": "Leona",
+          "cost": 4,
+          "traits": ["K/DA", "Vệ Sĩ", "Quản Lý"],
+          "unlockable": false,
+          "notes_vi": "Lá chắn + giảm Kháng Phép xung quanh + tạo ô hào quang Quản Lý."
+        },
+        {
+          "name": "Shyvana",
+          "cost": 4,
+          "traits": ["Ionic Spark", "Hát Chính"],
+          "unlockable": false,
+          "notes_vi": "Hóa rồng ở 70% máu nhận thêm lượng máu lớn, chống chịu tốt cho Ionic Spark / Hát Chính."
+        },
+        {
+          "name": "Alistar",
+          "cost": 4,
+          "traits": ["Đồng Quê"],
+          "unlockable": true,
+          "notes_vi": "Hồi máu theo máu đã mất + hất tung diện rộng 3 ô; chỉ cần 450 máu cộng thêm để nhận 15% chống chịu."
+        },
+        {
+          "name": "Ngộ Không",
+          "cost": 4,
+          "traits": ["Cổ Phong"],
+          "unlockable": true,
+          "notes_vi": "Hồi máu + phóng 6 phân thân 2 ô, tank lõi của đội hình Cổ Phong."
+        },
+        {
+          "name": "Rell",
+          "cost": 5,
+          "traits": ["R&B", "Phối Nhịp"],
+          "unlockable": false,
+          "notes_vi": "Avg 3.86 — ở 50% máu lên ngựa hồi ĐẦY MÁU, gây sát thương tỉ lệ theo tổng Giáp & Kháng Phép."
+        },
+        {
+          "name": "Dr. Mundo",
+          "cost": 5,
+          "traits": ["Hãng Đĩa", "Quản Lý"],
+          "unlockable": false,
+          "notes_vi": "Avg 3.92 — vừa siêu trâu vừa tặng Hợp Đồng Thu Âm (+5% Khuếch Đại Sát Thương) ngay khi lên sân và mỗi 4 vòng."
+        },
+        {
+          "name": "Nunu & Willump",
+          "cost": 5,
+          "traits": ["Disco", "Hát Chính"],
+          "unlockable": false,
+          "notes_vi": "Avg 3.86 — tộc Disco hồi 0.8% máu tối đa mỗi giây cho toàn đội và bật 125% tốc độ đánh sau 6 lần dùng chiêu."
+        }
+      ]
+    }
+  },
+  "flex_splash_units": [
+    {
+      "name": "Amumu",
+      "key": "DA_Amumu19",
+      "cost": 3,
+      "traits": ["Emo"],
+      "role": "tank",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 8.0,
+      "min_stage_splash": "2-1",
+      "splash_synergies": ["Emo"],
+      "recommended_items": ["Thú Tượng Thạch Giáp", "Giáp Máu Warmog", "Giáp Tâm Linh"],
+      "splash_conditions_vi": "Nếu ra sớm ở Stage 2 hoặc đầu Stage 3, đặt đứng MỘT MÌNH hàng 0 (không có đồng minh liền kề) để nhận +25 Giáp/Kháng Phép + làm choáng 4 kẻ địch — cứu chuỗi thắng cực mạnh dù không kích thêm tộc nào.",
+      "pivot_targets": ["Đồ Tể Viego", "Phi Thường Malzahar", "Fast 8 Flex"]
+    },
+    {
+      "name": "Galio",
+      "key": "DA_Galio19",
+      "cost": 3,
+      "traits": ["Jazz", "Hát Chính"],
+      "role": "tank",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 8.2,
+      "min_stage_splash": "2-1",
+      "splash_synergies": ["Jazz", "Hát Chính"],
+      "recommended_items": ["Thú Tượng Thạch Giáp", "Giáp Máu Warmog", "Áo Choàng Lửa"],
+      "splash_conditions_vi": "Vừa tạo lá chắn vừa làm choáng chính xác kẻ địch gây sát thương cao nhất; chỉ cần thêm 1 Hát Chính hoặc 1 Jazz là tăng sức mạnh toàn đội.",
+      "pivot_targets": ["Cổ Điển Jhin", "Jazz Kayle", "Tốc Kích Renekton"]
+    },
+    {
+      "name": "K'Sante",
+      "key": "DA_KSante19",
+      "cost": 3,
+      "traits": ["Heartsteel", "Vệ Sĩ"],
+      "role": "tank",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 8.1,
+      "min_stage_splash": "2-1",
+      "splash_synergies": ["Heartsteel", "Vệ Sĩ"],
+      "recommended_items": ["Thú Tượng Thạch Giáp", "Giáp Máu Warmog", "Giáp Tâm Linh"],
+      "splash_conditions_vi": "Chỉ cần đứng 1 mình đã kích 1 Heartsteel (+8 Giáp & Kháng Phép cho cả đội) và dễ kẹp thêm 1 Vệ Sĩ (Lillia/Nasus/Leona) để thêm +15 Giáp/MR toàn đội.",
+      "pivot_targets": ["Cổ Điển Jhin", "Biên Đạo Ahri", "Tốc Kích Renekton"]
+    },
+    {
+      "name": "Braum",
+      "key": "DA_Braum19",
+      "cost": 3,
+      "traits": ["Illbeats", "Dũng Sĩ"],
+      "role": "tank",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 8.1,
+      "min_stage_splash": "2-1",
+      "splash_synergies": ["Dũng Sĩ", "Illbeats"],
+      "recommended_items": ["Thú Tượng Thạch Giáp", "Giáp Máu Warmog", "Giáp Tâm Linh"],
+      "splash_conditions_vi": "Tướng 3 vàng làm choáng AoE 1.5s cực tốt ở Stage 2–3, kẹp cùng Olaf/Taric/Annie/Zac kích mốc 2–4 Dũng Sĩ rất dễ.",
+      "pivot_targets": ["Xạ Thuật Sư Vayne", "Illbeats Draven", "Dũng Sĩ Flex"]
+    },
+    {
+      "name": "Ekko",
+      "key": "DA_Ekko19",
+      "cost": 3,
+      "traits": ["True Damage", "Dũng Sĩ", "Phi Thường"],
+      "role": "tank",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 8.0,
+      "min_stage_splash": "2-3",
+      "splash_synergies": ["Dũng Sĩ", "Phi Thường"],
+      "recommended_items": ["Thú Tượng Thạch Giáp", "Giáp Tâm Linh", "Vương Miện Hoàng Gia"],
+      "splash_conditions_vi": "Tướng 3 tộc/hệ kích cùng lúc Dũng Sĩ + Phi Thường (hồi mana cho cả đội) và tăng số lượng tộc/hệ cho Jazz.",
+      "pivot_targets": ["Phi Thường Malzahar", "Fast 8 AP Flex"]
+    },
+    {
+      "name": "Swain",
+      "key": "DA_Swain19",
+      "cost": 3,
+      "traits": ["Rock", "Pháp Sư", "Hát Chính"],
+      "role": "tank",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 7.9,
+      "min_stage_splash": "2-3",
+      "splash_synergies": ["Pháp Sư", "Hát Chính", "Rock"],
+      "recommended_items": ["Thú Tượng Thạch Giáp", "Giáp Máu Warmog", "Giáp Tâm Linh"],
+      "splash_conditions_vi": "Cầu nối 3 tộc/hệ kích đồng thời 2 Pháp Sư (+AP toàn đội), 2 Hát Chính (+100 Máu toàn đội) và hỗ trợ mốc Rock.",
+      "pivot_targets": ["Jazz Kayle", "Hyperpop Ziggs", "Cổ Điển Jhin"]
+    },
+    {
+      "name": "Malzahar",
+      "key": "DA_Malzahar19",
+      "cost": 3,
+      "traits": ["Nhạc Sĩ", "Phi Thường"],
+      "role": "ap_carry",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 8.4,
+      "min_stage_splash": "2-1",
+      "splash_synergies": ["Nhạc Sĩ", "Phi Thường"],
+      "recommended_items": ["Găng Bảo Thạch", "Kiếm Súng Hextech", "Chùy Đoản Côn"],
+      "splash_conditions_vi": "Ra sớm ở Stage 2 là PHẢI thả vào sân ngay: tự tạo Nhạc Cụ trong shop tăng AP toàn đội, tự Cào Xé 30% Kháng Phép, và bắt đầu tích 60.000 sát thương mở khóa Baron Nashor!",
+      "pivot_targets": ["Phi Thường Malzahar", "Biên Đạo Ahri", "Baron Nashor Fast 9"]
+    },
+    {
+      "name": "Bard",
+      "key": "DA_Bard19",
+      "cost": 3,
+      "traits": ["Jazz", "Tốc Kích"],
+      "role": "econ_cap",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 7.6,
+      "min_stage_splash": "2-1",
+      "splash_synergies": ["Jazz", "Tốc Kích"],
+      "recommended_items": ["Cuồng Đao Guinsoo", "Ngọn Giáo Shojin", "Găng Bảo Thạch"],
+      "splash_conditions_vi": "Nếu ra Bard ở Stage 2, kẹp ngay cùng Sừng Du Hành để in thêm XP lên cấp sớm (Fast 8/9) đồng thời kích 2 Tốc Kích / 2 Jazz.",
+      "pivot_targets": ["Jazz Kayle", "Tốc Kích Renekton", "Fast 9 Flex"]
+    },
+    {
+      "name": "Garen",
+      "key": "DA_Garen19",
+      "cost": 4,
+      "traits": ["Synthwave", "Biên Đạo"],
+      "role": "tank",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 9.3,
+      "min_stage_splash": "3-1",
+      "splash_synergies": ["Synthwave", "Biên Đạo"],
+      "recommended_items": ["Thú Tượng Thạch Giáp", "Móng Vuốt Sterak", "Giáp Máu Warmog"],
+      "splash_conditions_vi": "Tank 4 vàng độc lập mạnh nhất (Avg 3.86): ra sớm ở Stage 3 dù đang đánh bài gì cũng thả ngay hàng 0 để hưởng lá chắn Synthwave + làm suy yếu 10% sát thương địch; kẹp thêm 1 Biên Đạo (Ahri/Lulu/Syndra/Nidalee/Rakan) cho cả đội Lá Chắn + Khuếch Đại Sát Thương.",
+      "pivot_targets": ["Biên Đạo Ahri", "Hyperpop Ziggs", "Fast 8/9 Flex"]
+    },
+    {
+      "name": "Yorick",
+      "key": "DA_Yorick19",
+      "cost": 4,
+      "traits": ["Pentakill", "Dũng Sĩ"],
+      "role": "tank",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 8.7,
+      "min_stage_splash": "3-2",
+      "splash_synergies": ["Dũng Sĩ", "Pentakill"],
+      "recommended_items": ["Thú Tượng Thạch Giáp", "Giáp Máu Warmog", "Giáp Tâm Linh"],
+      "splash_conditions_vi": "Tự hồi máu cực mạnh + làm chậm 20% tốc đánh diện rộng 2 ô. Chỉ cần kẹp 2 Dũng Sĩ (Olaf/Braum/Zac) là đủ tank suốt Stage 3–4.",
+      "pivot_targets": ["Xạ Thuật Sư Vayne", "Jazz Kayle", "Pentakill Kayle"]
+    },
+    {
+      "name": "Leona",
+      "key": "DA_Leona19",
+      "cost": 4,
+      "traits": ["K/DA", "Vệ Sĩ", "Quản Lý"],
+      "role": "tank",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 8.6,
+      "min_stage_splash": "3-2",
+      "splash_synergies": ["Vệ Sĩ", "Quản Lý", "K/DA"],
+      "recommended_items": ["Thú Tượng Thạch Giáp", "Giáp Máu Warmog", "Giáp Tâm Linh"],
+      "splash_conditions_vi": "Tank 3 tộc/hệ giảm Kháng Phép kẻ địch xung quanh, cực kỳ mạnh khi splash vào đội hình AP (Ahri, Mel, Alune) hoặc kích 2 Vệ Sĩ + 2 Quản Lý cùng Alune/Dr. Mundo.",
+      "pivot_targets": ["Biên Đạo Ahri", "Heartsteel Sett", "Fast 8 AP Flex"]
+    },
+    {
+      "name": "Mel",
+      "key": "DA_Mel19",
+      "cost": 4,
+      "traits": ["R&B", "Pháp Sư"],
+      "role": "ap_carry",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 8.9,
+      "min_stage_splash": "3-2",
+      "splash_synergies": ["R&B", "Pháp Sư"],
+      "recommended_items": ["Trượng Hư Vô", "Quỷ Thư Morello", "Ngọn Giáo Shojin"],
+      "splash_conditions_vi": "1 R&B tự kích + bắn 30 tia năng lượng chia cho 3 kẻ địch gần nhất -> rải Quỷ Thư + Trượng Hư Vô tốt nhất game. Kẹp cùng 1 Pháp Sư (Swain/Vladimir/Ziggs) cho AP toàn đội.",
+      "pivot_targets": ["Cổ Điển Jhin", "Jazz Kayle", "Fast 9 AP Flex"]
+    },
+    {
+      "name": "Alune",
+      "key": "DA_Alune19",
+      "cost": 4,
+      "traits": ["Heartsteel", "Quản Lý", "Phi Thường"],
+      "role": "ap_carry",
+      "unlockable": true,
+      "unlock_condition_vi": "Đạt Cấp 7 và ra sân 4 tướng Heartsteel hoặc Phi Thường khác nhau.",
+      "standalone_power": 8.6,
+      "min_stage_splash": "4-1",
+      "splash_synergies": ["Heartsteel", "Quản Lý", "Phi Thường"],
+      "recommended_items": ["Ngọn Giáo Shojin", "Trượng Hư Vô", "Quỷ Thư Morello"],
+      "splash_conditions_vi": "1 Heartsteel cho 7% AP toàn đội, 2 Phi Thường hồi mana toàn đội, 2 Quản Lý (cùng Leona/Dr. Mundo) mở ô hào quang buff carry.",
+      "pivot_targets": ["Biên Đạo Ahri", "Fast 8/9 AP Flex"]
+    },
+    {
+      "name": "Zac",
+      "key": "DA_Zac19",
+      "cost": 4,
+      "traits": ["Pop Bãi Biển", "Dũng Sĩ"],
+      "role": "tank",
+      "unlockable": true,
+      "unlock_condition_vi": "Đạt Cấp 7 và ra sân 5 tướng Pop Bãi Biển hoặc Dũng Sĩ khác nhau.",
+      "standalone_power": 9.0,
+      "min_stage_splash": "4-1",
+      "splash_synergies": ["Dũng Sĩ", "Pop Bãi Biển"],
+      "recommended_items": ["Thú Tượng Thạch Giáp", "Giáp Tâm Linh", "Giáp Máu Warmog"],
+      "splash_conditions_vi": "Tank Dũng Sĩ mạnh bậc nhất ở Lv8 với hồi máu + hất tung diện rộng; bất cứ bài nào chơi 2–4 Dũng Sĩ đều có thể mở khóa và dùng Zac làm tank chính.",
+      "pivot_targets": ["Xạ Thuật Sư Vayne", "Tốc Kích Renekton", "Pop Bãi Biển Graves/Taliyah"]
+    },
+    {
+      "name": "Alistar",
+      "key": "DA_Alistar19",
+      "cost": 4,
+      "traits": ["Đồng Quê"],
+      "role": "frontline_utility",
+      "unlockable": true,
+      "unlock_condition_vi": "Đạt Cấp 7 và trang bị Giáp Lưới cho một tướng Pháp Sư hoặc Xạ Thủ.",
+      "standalone_power": 8.2,
+      "min_stage_splash": "4-1",
+      "splash_synergies": ["Đồng Quê"],
+      "recommended_items": ["Lời Thề Hộ Vệ", "Thú Tượng Thạch Giáp", "Giáp Máu Warmog"],
+      "splash_conditions_vi": "Hất tung cực rộng 3 ô quanh mục tiêu — splash hoàn hảo khi thiếu CC tuyến đầu mà không cần kích tộc phụ (chỉ cần có trên 450 Máu cộng thêm).",
+      "pivot_targets": ["Fast 8 Flex", "Cổ Điển Jhin", "Biên Đạo Ahri"]
+    },
+    {
+      "name": "Yone",
+      "key": "DA_Yone19",
+      "cost": 4,
+      "traits": ["Heartsteel", "Đồ Tể"],
+      "role": "fighter",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 8.5,
+      "min_stage_splash": "3-2",
+      "splash_synergies": ["Heartsteel", "Đồ Tể"],
+      "recommended_items": ["Huyết Kiếm", "Quyền Năng Khổng Lồ", "Bàn Tay Công Lý"],
+      "splash_conditions_vi": "Chỉ cần đứng trên sân đã cho 5% Hút Máu Toàn Phần cho cả đội (1 Heartsteel)! Ra sớm Stage 3 có thể cầm ngay đồ đấu sĩ hoặc chuyển sang mở khóa Aphelios.",
+      "pivot_targets": ["Biên Đạo Ahri", "Đồ Tể Viego", "Heartsteel Fast 9"]
+    },
+    {
+      "name": "Twisted Fate",
+      "key": "DA_TwistedFate19",
+      "cost": 5,
+      "traits": ["Tango", "Xạ Thuật Sư"],
+      "role": "econ_cap",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 9.6,
+      "min_stage_splash": "4-1",
+      "splash_synergies": ["Tango", "Xạ Thuật Sư"],
+      "recommended_items": ["Cuồng Đao Guinsoo", "Găng Bảo Thạch", "Kiếm Súng Hextech"],
+      "splash_conditions_vi": "Vua splash 5 vàng của Mùa 19 (Avg 3.57, Top 4 68.3%)! Ra ở Lv7–8 là thả vào sân NGAY: đặt cạnh Carry chính để kích Tango (+15% tốc đánh cho cả 2) và tự in thêm vàng/tướng/hộp bí ẩn mỗi vòng roll shop.",
+      "pivot_targets": ["Xạ Thuật Sư Vayne", "Fast 9 Flex", "Jazz Kayle"]
+    },
+    {
+      "name": "Dr. Mundo",
+      "key": "DA_DrMundo19",
+      "cost": 5,
+      "traits": ["Hãng Đĩa", "Quản Lý"],
+      "role": "tank",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 9.2,
+      "min_stage_splash": "4-1",
+      "splash_synergies": ["Hãng Đĩa", "Quản Lý"],
+      "recommended_items": ["Thú Tượng Thạch Giáp", "Giáp Máu Warmog", "Giáp Tâm Linh"],
+      "splash_conditions_vi": "Thả vào sân là nhận ngay 1 Hợp Đồng Thu Âm (+5% Khuếch Đại Sát Thương cho carry chính) và thêm 1 hợp đồng mỗi 4 vòng. Kết hợp cực mạnh với Leona hoặc Alune kích 2 Quản Lý.",
+      "pivot_targets": ["Fast 8/9 Flex", "Biên Đạo Ahri", "Heartsteel Flex"]
+    },
+    {
+      "name": "Nunu & Willump",
+      "key": "DA_Nunu19",
+      "cost": 5,
+      "traits": ["Disco", "Hát Chính"],
+      "role": "frontline_utility",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 9.3,
+      "min_stage_splash": "4-1",
+      "splash_synergies": ["Disco", "Hát Chính"],
+      "recommended_items": ["Quỷ Thư Morello", "Găng Đạo Tặc", "Mũ Thích Nghi"],
+      "splash_conditions_vi": "Splash 1 ô cho toàn đội hồi 0.8% máu tối đa mỗi giây và kích Cơn Sốt Disco (+125% tốc đánh toàn đội sau 6 lần dùng chiêu) — phù hợp với MỌI đội hình đánh giao tranh kéo dài hoặc có 2 Hát Chính.",
+      "pivot_targets": ["Cổ Điển Jhin", "Jazz Kayle", "Fast 9 Flex"]
+    },
+    {
+      "name": "Rell",
+      "key": "DA_Rell19",
+      "cost": 5,
+      "traits": ["R&B", "Phối Nhịp"],
+      "role": "tank",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 9.4,
+      "min_stage_splash": "4-1",
+      "splash_synergies": ["Phối Nhịp", "R&B"],
+      "recommended_items": ["Thú Tượng Thạch Giáp", "Giáp Máu Warmog", "Giáp Tâm Linh"],
+      "splash_conditions_vi": "Tank 5 vàng độc lập mạnh nhất (Avg 3.86): xuống 50% máu tự lên ngựa hồi ĐẦY MÁU, kẹp cùng Mel kích 2 R&B cực kỳ giá trị.",
+      "pivot_targets": ["Pháp Sư Vayne", "Cổ Điển Jhin", "Fast 9 Flex"]
+    },
+    {
+      "name": "Nidalee",
+      "key": "DA_Nidalee19",
+      "cost": 5,
+      "traits": ["Mariachi", "Biên Đạo"],
+      "role": "fighter",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 9.7,
+      "min_stage_splash": "4-1",
+      "splash_synergies": ["Mariachi", "Biên Đạo"],
+      "recommended_items": ["Găng Bảo Thạch", "Găng Đạo Tặc", "Bàn Tay Công Lý"],
+      "splash_conditions_vi": "Avg 3.22 (Top 4 73.5%) — chỉ cần cầm Găng Đạo Tặc hoặc đồ AP thừa đã gánh cực mạnh ở Lv8–9, dễ kích mốc 2–4 Biên Đạo cùng Garen/Ahri/Rakan.",
+      "pivot_targets": ["Biên Đạo Ahri", "Fast 9 Flex"]
+    },
+    {
+      "name": "Miss Fortune",
+      "key": "DA_MissFortune19",
+      "cost": 5,
+      "traits": ["8-Bit", "Nhạc Sĩ Tạo Hit"],
+      "role": "ad_carry",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 9.1,
+      "min_stage_splash": "4-1",
+      "splash_synergies": ["8-Bit", "Nhạc Sĩ Tạo Hit"],
+      "recommended_items": ["Vô Cực Kiếm", "Ngọn Giáo Shojin", "Cuồng Đao Guinsoo"],
+      "splash_conditions_vi": "Nếu ra sớm ở Lv7 (1%) hoặc Lv8 (3%), thả vào sân kích 8-Bit tích điểm nhận phần thưởng tài nguyên và kẹp 2 Nhạc Sĩ Tạo Hit cùng Lucian/Jinx/Xayah.",
+      "pivot_targets": ["Cổ Điển Jhin", "Jazz Jinx", "Fast 9 AD Flex"]
+    },
+    {
+      "name": "Vladimir",
+      "key": "DA_Vladimir19",
+      "cost": 5,
+      "traits": ["Cổ Điển", "Pháp Sư"],
+      "role": "utility_cap",
+      "unlockable": true,
+      "unlock_condition_vi": "Đạt Cấp 8 và chỉ xếp ĐÚNG 1 tướng ở 2 hàng trước của bàn cờ trong 1 giao tranh.",
+      "standalone_power": 9.2,
+      "min_stage_splash": "4-2",
+      "splash_synergies": ["Cổ Điển", "Pháp Sư"],
+      "recommended_items": ["Quỷ Thư Morello", "Bùa Xanh", "Mũ Thích Nghi"],
+      "splash_conditions_vi": "Mở khóa cực dễ ở Lv8 (xếp 1 tank duy nhất ở hàng 0–1 trong 1 round PvE hoặc round mềm), vừa Cào Xé Kháng Phép vừa thả đèn chùm AoE toàn sân và kích 2 Pháp Sư / 4 Cổ Điển.",
+      "pivot_targets": ["Cổ Điển Jhin", "Fast 9 AP Flex"]
+    },
+    {
+      "name": "Vi",
+      "key": "DA_Vi19",
+      "cost": 5,
+      "traits": ["EDM", "Dũng Sĩ"],
+      "role": "fighter",
+      "unlockable": false,
+      "unlock_condition_vi": null,
+      "standalone_power": 9.0,
+      "min_stage_splash": "4-2",
+      "splash_synergies": ["Dũng Sĩ", "EDM"],
+      "recommended_items": ["Huyết Kiếm", "Móng Vuốt Sterak", "Quyền Năng Khổng Lồ"],
+      "splash_conditions_vi": "Dễ kẹp 2–4 Dũng Sĩ hoặc 2 EDM với Jax để tăng chống chịu hàng trước và nhận lá chắn cho 2 đồng minh gần nhất.",
+      "pivot_targets": ["Tốc Kích Renekton", "Xạ Thuật Sư Vayne", "Dũng Sĩ Flex"]
+    },
+    {
+      "name": "Janna",
+      "key": "DA_Janna19",
+      "cost": 5,
+      "traits": ["Ân Phong", "Cổ Phong", "Phi Thường"],
+      "role": "utility_cap",
+      "unlockable": true,
+      "unlock_condition_vi": "Nhận tổng cộng 25 vàng lợi tức khi đang có Xayah trên sân.",
+      "standalone_power": 8.9,
+      "min_stage_splash": "4-5",
+      "splash_synergies": ["Ân Phong", "Phi Thường", "Cổ Phong"],
+      "recommended_items": ["Ngọn Giáo Shojin", "Găng Bảo Thạch", "Quỷ Thư Morello"],
+      "splash_conditions_vi": "Phóng lốc hất tung đầu giao tranh (Ân Phong) và kích 2 Phi Thường hồi năng lượng toàn đội.",
+      "pivot_targets": ["Cổ Phong Fast 9/11", "Fast 9 AP Flex"]
+    },
+    {
+      "name": "Rakan",
+      "key": "DA_Rakan19",
+      "cost": 7,
+      "traits": ["Nhóm Nhạc Nam", "Biên Đạo"],
+      "role": "utility_cap",
+      "unlockable": true,
+      "unlock_condition_vi": "Đạt Cấp 8+ và thắng liên tiếp 4 giao tranh HOẶC thua liên tiếp 3 giao tranh.",
+      "standalone_power": 10.0,
+      "min_stage_splash": "4-5",
+      "splash_synergies": ["Nhóm Nhạc Nam", "Biên Đạo"],
+      "recommended_items": ["Găng Đạo Tặc", "Găng Bảo Thạch", "Bàn Tay Công Lý"],
+      "splash_conditions_vi": "Tướng mạnh nhất Mùa 19 (Avg 2.03, Top 4 96.1%): mở khóa được là PHẢI mua và đưa vào sân trong MỌI đội hình, phân thân sao chép toàn bộ đồ hoàn chỉnh/Ấn/Ánh Sáng!",
+      "pivot_targets": ["Biên Đạo Ahri", "Fast 9 Cap Mọi Bài"]
+    },
+    {
+      "name": "Smeech",
+      "key": "DA_Smeech19",
+      "cost": 7,
+      "traits": ["Jazz", "Đồ Tể"],
+      "role": "fighter",
+      "unlockable": true,
+      "unlock_condition_vi": "Đạt Cấp 9 và kích hoạt đồng thời từ 9 tộc/hệ không độc nhất trở lên.",
+      "standalone_power": 9.8,
+      "min_stage_splash": "5-1",
+      "splash_synergies": ["Jazz", "Đồ Tể"],
+      "recommended_items": ["Huyết Kiếm", "Móng Vuốt Sterak", "Quyền Năng Khổng Lồ"],
+      "splash_conditions_vi": "Đỉnh cao đội hình Flex nhiều tộc/hệ (Cổ Điển Jhin, Jazz Kayle, Fast 9): vừa gây sát thương bùng nổ vừa tạo thêm Ấn tộc/hệ mới sau mỗi 15 Nhịp.",
+      "pivot_targets": ["Cổ Điển Jhin", "Jazz Kayle", "Fast 9 Jazz Cap"]
+    },
+    {
+      "name": "Sona",
+      "key": "DA_Sona19",
+      "cost": 7,
+      "traits": ["Nhà Sản Xuất", "Kết Hợp"],
+      "role": "utility_cap",
+      "unlockable": true,
+      "unlock_condition_vi": "Đạt Cấp 10 và kích hoạt truyền cảm hứng Kết Hợp 20 lần.",
+      "standalone_power": 9.8,
+      "min_stage_splash": "5-5",
+      "splash_synergies": ["Nhà Sản Xuất", "Kết Hợp"],
+      "recommended_items": ["Mũ Thích Nghi", "Bùa Xanh", "Găng Bảo Thạch"],
+      "splash_conditions_vi": "Tự chọn gia nhập 1 ban nhạc đang chơi trên sân để chốt mốc kim cương/vàng, miễn khống chế và làm choáng toàn sân 2 giây.",
+      "pivot_targets": ["Fast 10 Cap Mọi Bài"]
+    },
+    {
+      "name": "Baron Nashor",
+      "key": "DA_BaronNashor19",
+      "cost": 7,
+      "traits": ["Quái Vật Solo"],
+      "role": "fighter",
+      "unlockable": true,
+      "unlock_condition_vi": "Thu thập đủ 5 Nhạc Cụ qua Malzahar (Nhạc Sĩ) và gây tổng cộng 60.000 sát thương bằng Malzahar mạnh nhất.",
+      "standalone_power": 9.9,
+      "min_stage_splash": "5-1",
+      "splash_synergies": ["Quái Vật Solo"],
+      "recommended_items": ["Huyết Kiếm", "Móng Vuốt Sterak", "Vô Cực Kiếm"],
+      "splash_conditions_vi": "Chiếm 2 ô nhưng hất tung toàn sân và triệu hồi 8 thành viên dàn nhạc — chỉ cần tháo 2 tướng phụ không quan trọng khi đã hoàn tất chuỗi nhiệm vụ Malzahar.",
+      "pivot_targets": ["Phi Thường Malzahar", "Fast 9 Baron Cap"]
+    }
+  ],
+  "econ_rules": {
+    "interest": {
+      "threshold_step": 10,
+      "max_interest_standard": 5,
+      "max_gold_for_interest": 50,
+      "base_gold_per_round_from_2_2": 5
+    },
+    "streaks": {
+      "win_or_loss_bonus": {
+        "2-3": 1,
+        "4": 2,
+        "5+": 3
+      },
+      "win_combat_gold": 1
+    },
+    "xp_to_level": {
+      "1->2": 2,
+      "2->3": 6,
+      "3->4": 10,
+      "4->5": 20,
+      "5->6": 36,
+      "6->7": 60,
+      "7->8": 68,
+      "8->9": 68,
+      "9->10": 68
+    },
+    "shop_odds_by_level": {
+      "1": {"1": 100, "2": 0, "3": 0, "4": 0, "5": 0},
+      "2": {"1": 100, "2": 0, "3": 0, "4": 0, "5": 0},
+      "3": {"1": 75, "2": 25, "3": 0, "4": 0, "5": 0},
+      "4": {"1": 55, "2": 30, "3": 15, "4": 0, "5": 0},
+      "5": {"1": 45, "2": 33, "3": 20, "4": 2, "5": 0},
+      "6": {"1": 30, "2": 40, "3": 25, "4": 5, "5": 0},
+      "7": {"1": 16, "2": 30, "3": 43, "4": 10, "5": 1},
+      "8": {"1": 15, "2": 20, "3": 32, "4": 30, "5": 3},
+      "9": {"1": 10, "2": 17, "3": 25, "4": 33, "5": 15},
+      "10": {"1": 5, "2": 10, "3": 20, "4": 40, "5": 25},
+      "11": {"1": 1, "2": 2, "3": 12, "4": 50, "5": 35}
+    },
+    "bag_sizes": {
+      "1": 30,
+      "2": 25,
+      "3": 18,
+      "4": 10,
+      "5": 9,
+      "7": 9
+    },
+    "unique_champions_by_cost": {
+      "1": 15,
+      "2": 18,
+      "3": 16,
+      "4": 22,
+      "5": 19,
+      "7": 4
+    },
+    "leveling_intervals": {
+      "fast8": [
+        {"stage": "2-1", "target_level": 4, "condition_vi": "Lên Lv4 nếu giữ chuỗi thắng hoặc có tướng kẹp đẹp"},
+        {"stage": "2-5", "target_level": 5, "condition_vi": "Lên Lv5 giữ nhịp máu và tỉ lệ ra tướng 3 vàng (20%)"},
+        {"stage": "3-2", "target_level": 6, "condition_vi": "Mốc chuẩn sau Lõi 2; chỉ roll nhẹ nếu cặp đầy hàng chờ và mất nhiều máu"},
+        {"stage": "3-5", "target_level": 7, "condition_vi": "Lên sớm ở 3-5 nếu giàu/chuỗi thắng, hoặc 4-1 nếu kinh tế trung bình"},
+        {"stage": "4-2", "target_level": 8, "condition_vi": "Sau Lõi 3 lên Lv8 và roll-down (còn ~30-45 vàng roll) kiếm carry + tank 4 vàng 2 sao"},
+        {"stage": "5-1", "target_level": 9, "condition_vi": "Sau khi ổn định ở Lv8 và tích lại 50 vàng, đẩy Lv9 ở 5-1/5-2 kẹp 5 vàng & 7 vàng"}
+      ],
+      "fast9": [
+        {"stage": "2-1", "target_level": 4, "condition_vi": "Ưu tiên Lõi kinh tế hoặc chuỗi thắng sâu"},
+        {"stage": "2-5", "target_level": 5, "condition_vi": "Duy trì bàn mạnh nhất để tiết kiệm máu"},
+        {"stage": "3-2", "target_level": 6, "condition_vi": "Không roll, giữ 50+ vàng"},
+        {"stage": "3-5", "target_level": 7, "condition_vi": "Đẩy cấp giữ máu; có thể kẹp Bard tạo thêm XP"},
+        {"stage": "4-1", "target_level": 8, "condition_vi": "Lên Lv8 sớm ở 4-1/4-2, chỉ roll tối thiểu để không mất máu quá nặng"},
+        {"stage": "4-5", "target_level": 9, "condition_vi": "Lên Lv9 ở 4-5 hoặc 5-1 với 35+ vàng roll dàn 5 vàng & mở khóa Smeech/Rakan"}
+      ],
+      "reroll1": [
+        {"stage": "3-1", "target_level": 4, "condition_vi": "Tuyệt đối không mua XP ở Stage 2; có thể hyper-roll xuống 30 vàng ở 3-1 nếu đã có 5+ bản sao"},
+        {"stage": "3-2", "target_level": 5, "condition_vi": "Tự lên Lv5 và slow-roll trên 50 vàng tìm 1 vàng 3 sao (Ziggs, Kobuko, Sett, Olaf)"},
+        {"stage": "4-1", "target_level": 5, "condition_vi": "All-in xuống 20 vàng nếu còn thiếu 1–2 bản sao để chốt 3 sao trước Stage 4"},
+        {"stage": "4-5", "target_level": 7, "condition_vi": "Sau khi hoàn thành 3 sao, dồn tiền đẩy cấp lên Lv7–8 kẹp tướng bổ trợ"}
+      ],
+      "reroll2": [
+        {"stage": "2-1", "target_level": 4, "condition_vi": "Đánh kinh tế hoặc giữ máu nhẹ"},
+        {"stage": "3-2", "target_level": 6, "condition_vi": "Lên Lv6 ở 3-2 (40% tỉ lệ 2 vàng) và slow-roll trên 50 vàng (Renekton, Ashe, Jax, Annie, Qiyana)"},
+        {"stage": "4-2", "target_level": 6, "condition_vi": "Chốt 3 sao ở 4-1/4-2 (all-in nếu còn thiếu 1–2 bản sao), sau đó đẩy cấp Lv7–8"}
+      ],
+      "reroll3": [
+        {"stage": "2-5", "target_level": 5, "condition_vi": "Giữ máu và tích lợi tức 50 vàng"},
+        {"stage": "3-2", "target_level": 6, "condition_vi": "Lên Lv6 ổn định bàn đấu, chưa roll sâu"},
+        {"stage": "3-5", "target_level": 7, "condition_vi": "Lên Lv7 (43% tỉ lệ 3 vàng) ở 3-5 hoặc 4-1, slow-roll trên 50 vàng (Draven, Viego, Malzahar)"},
+        {"stage": "4-5", "target_level": 7, "condition_vi": "Chốt 3 sao trước Stage 5 rồi đẩy Lv8 kẹp 4–5 vàng"}
+      ]
+    },
+    "rolling_archetypes": {
+      "reroll1": {
+        "target_level": 5,
+        "slow_roll_floor": 50,
+        "all_in_stage": "4-1",
+        "survival_hp_threshold": 35,
+        "contested_copies_warning": 10
+      },
+      "reroll2": {
+        "target_level": 6,
+        "slow_roll_floor": 50,
+        "all_in_stage": "4-2",
+        "survival_hp_threshold": 35,
+        "contested_copies_warning": 8
+      },
+      "reroll3": {
+        "target_level": 7,
+        "slow_roll_floor": 50,
+        "all_in_stage": "4-5",
+        "survival_hp_threshold": 35,
+        "contested_copies_warning": 6
+      },
+      "fast8": {
+        "target_level": 8,
+        "slow_roll_floor": 50,
+        "rolldown_stage": "4-2",
+        "rolldown_floor": 10,
+        "survival_hp_threshold": 30,
+        "contested_copies_warning": 4
+      },
+      "fast9": {
+        "target_level": 9,
+        "slow_roll_floor": 50,
+        "rolldown_stage": "5-1",
+        "rolldown_floor": 10,
+        "survival_hp_threshold": 40,
+        "contested_copies_warning": 3
+      },
+      "flex": {
+        "target_level": 8,
+        "slow_roll_floor": 50,
+        "rolldown_stage": "4-2",
+        "rolldown_floor": 20,
+        "survival_hp_threshold": 35,
+        "contested_copies_warning": 4
+      }
+    },
+    "mode_overrides": {
+      "standard": {
+        "name_vi": "Đấu Thường & Xếp Hạng (Standard PvP)",
+        "active_in_set19": true,
+        "has_interest": true,
+        "max_interest": 5,
+        "can_buy_xp": true,
+        "has_timer": true,
+        "contested_pool": true,
+        "starting_hp": 100,
+        "key_differences_vi": "8 người chơi dùng chung bể tướng; cần cân bằng giữ máu, chuỗi thắng/thua, lợi tức 50 vàng và scout tranh bài."
+      },
+      "tocker": {
+        "name_vi": "Thử Thách Của Tocker (Tocker's Trials — PvE)",
+        "active_in_set19": true,
+        "has_interest": true,
+        "max_interest": 5,
+        "can_buy_xp": true,
+        "has_timer": false,
+        "contested_pool": false,
+        "starting_lives": 3,
+        "total_stages": 30,
+        "key_differences_vi": "Chế độ PvE đơn 30 ải với 3 mạng, KHÔNG có đồng hồ đếm ngược chuẩn bị và KHÔNG có ai tranh bể tướng. Tài nguyên/gói trang bị rất dồi dào, nên đẩy kinh tế nhanh lên Lv8–10 và tối ưu xếp bài khắc chế từng ải boss cố định."
+      },
+      "double_up": {
+        "name_vi": "Cặp Đôi Hoàn Hảo (Double Up — 2v2v2v2)",
+        "active_in_set19": true,
+        "has_interest": true,
+        "max_interest": 5,
+        "can_buy_xp": true,
+        "has_timer": true,
+        "contested_pool": true,
+        "shared_hp": true,
+        "one_hp_shield": true,
+        "teamwork_cannon": true,
+        "free_gift_armory": true,
+        "key_differences_vi": "Chung thanh máu + 1 lần khiên sống sót 1 HP. Đại Bác Đồng Đội (Teamwork Cannon) thay thế Cổ Ngữ Trung Thành giúp gửi tướng bất kỳ (hồi chiêu theo giá tướng) và đổi mảnh/đồ ngang bậc miễn phí; Kho Quà Tặng miễn phí; quân sống sót chi viện sang bàn đồng đội nên 1 người giữ nhịp mạnh đầu trận + 1 người đánh Fast 9/3 sao 4-5 vàng rất hiệu quả."
+      },
+      "hyper_roll": {
+        "name_vi": "Xúc Xắc Siêu Tốc (Hyper Roll — Đã ngừng hoạt động từ Mùa 15)",
+        "active_in_set19": false,
+        "has_interest": false,
+        "max_interest": 0,
+        "can_buy_xp": false,
+        "has_timer": true,
+        "contested_pool": true,
+        "starting_hp": 20,
+        "key_differences_vi": "Chế độ cũ đã bị Riot ngừng vĩnh viễn từ Mùa 15 (7/2025). Trong quy tắc legacy: không có lợi tức, không mua XP (tự lên cấp theo vòng), 20 HP, roll hết tiền ở mỗi mốc quan trọng để tối đa bàn mạnh nhất mọi vòng."
+      },
+      "choncc_treasure": {
+        "name_vi": "Kho Báu Của Choncc (Choncc's Treasure — Chế độ xoay vòng)",
+        "active_in_set19": true,
+        "has_interest": true,
+        "max_interest": 5,
+        "can_buy_xp": true,
+        "has_timer": true,
+        "contested_pool": true,
+        "starting_hp": 100,
+        "key_differences_vi": "Chế độ xoay vòng siêu giàu tài nguyên (khởi đầu tướng 4–5 vàng sớm, mưa hộp báu vật sau đi chợ, thưởng lật kèo khi thấp máu). Ưu tiên lên Fast 9/10 sớm và đua 3 sao tướng 4–5–7 vàng."
+      }
+    }
+  },
+  "positioning_templates": {
+    "board_dimensions": {
+      "rows": 4,
+      "cols": 7,
+      "frontline_row": 0,
+      "backline_row": 3,
+      "coordinate_note": "row 0 = sat dich nhat (frontline), row 3 = xa dich nhat (backline); col 0 = trai, col 6 = phai"
+    },
+    "archetypes": {
+      "standard_ranged_carry": {
+        "name_vi": "Đội hình Xạ thủ / Pháp sư tay dài chuẩn",
+        "best_for": ["Vayne", "Jhin", "Jinx", "Kayle", "Ahri", "Ziggs", "Aphelios", "Miss Fortune"],
+        "slots": {
+          "main_tank": {"row": 0, "col": 3, "note_vi": "Giữa hàng 0 (hoặc lệch 0,2 / 0,4 cùng phía carry) để hút toàn bộ sát thương đầu tiên cho Thú Tượng."},
+          "off_tank_1": {"row": 0, "col": 2, "note_vi": "Che sườn trái tank chính, gánh CC."},
+          "off_tank_2": {"row": 0, "col": 4, "note_vi": "Che sườn phải tank chính."},
+          "secondary_frontline": {"row": 1, "col": 1, "note_vi": "Tướng cận chiến phụ hoặc đấu sĩ lao vào nhịp 2."},
+          "main_carry": {"row": 3, "col": 0, "note_vi": "Góc an toàn xa nhất (3,0 hoặc đảo sang 3,6 khi scout thấy CC/đột kích địch cùng bên)."},
+          "corner_bait": {"row": 3, "col": 6, "note_vi": "Đặt tướng ít quan trọng ở góc đối diện để hút chiêu nhắm kẻ địch xa nhất (Zoe, Thresh, Briar)."},
+          "secondary_carry": {"row": 3, "col": 2, "note_vi": "Cách carry chính 1–2 ô để tránh ăn chung AoE nhưng vẫn cùng tiêu diệt 1 mục tiêu tuyến đầu."},
+          "support_buffer": {"row": 3, "col": 1, "note_vi": "Đứng cạnh carry chính để chắn góc hoặc kích hiệu ứng liền kề (Tango, Nhạc Cụ Pop Bãi Biển)."}
+        }
+      },
+      "solo_frontline_tank": {
+        "name_vi": "Độc trụ tuyến đầu (Solo Frontline — Thú Tượng / Emo Amumu / Mở khóa Vladimir)",
+        "best_for": ["Amumu", "Zac", "Garen", "Thresh", "Rell", "Vladimir"],
+        "slots": {
+          "solo_tank": {"row": 0, "col": 3, "note_vi": "Đặt ĐÚNG 1 tướng duy nhất ở hàng 0–1 để tối đa cộng dồn Thú Tượng Thạch Giáp, kích nội tại Emo của Amumu (+Giáp/MR khi không có đồng minh liền kề), hoặc mở khóa Vladimir 5 vàng ở Lv8!"},
+          "delayed_melee": {"row": 2, "col": 2, "note_vi": "Nếu có tướng cận chiến phụ mà muốn kích Solo Frontline/Vladimir, lùi xuống hàng 2 để chúng đi bộ lên sau 1 giây."},
+          "main_carry": {"row": 3, "col": 0, "note_vi": "Góc an toàn xả sát thương khi toàn bộ quân địch đã dồn vào tank giữa."},
+          "secondary_carry": {"row": 3, "col": 5, "note_vi": "Tách sang bên còn lại tránh kỹ năng diện rộng."}
+        }
+      },
+      "melee_carry_pocket": {
+        "name_vi": "Đấu sĩ / Sát thủ cận chiến (Melee Carry Pocket)",
+        "best_for": ["Renekton", "Viego", "Yone", "Yasuo", "Graves", "Briar", "Smeech", "Vi", "Lee Sin"],
+        "slots": {
+          "main_tank": {"row": 0, "col": 3, "note_vi": "Hút sát thương và CC mở giao tranh."},
+          "flank_tank": {"row": 0, "col": 1, "note_vi": "Ép góc tuyến đầu địch mở khe hở."},
+          "melee_carry_1": {"row": 1, "col": 2, "note_vi": "Đứng hàng 1 lệch 1 ô sau tank chính (hoặc rìa hàng 0 col 0/6 nếu muốn vòng thẳng ra tuyến sau) để không bị dồn chết giây đầu."},
+          "melee_carry_2": {"row": 1, "col": 4, "note_vi": "Đấu sĩ phụ đánh kẹp sườn đối diện."},
+          "backline_support": {"row": 3, "col": 0, "note_vi": "Xạ thủ/Hỗ trợ phụ (Ashe, Bard, Lucian) đứng góc bảo vệ."}
+        }
+      },
+      "choreographer_split": {
+        "name_vi": "Đội hình Biên Đạo (2 hàng trước Lá Chắn — 2 hàng sau Khuếch Đại Sát Thương)",
+        "best_for": ["Ahri", "Garen", "Nidalee", "Rakan", "Syndra", "Viego", "Lulu"],
+        "slots": {
+          "front_shield_1": {"row": 0, "col": 3, "note_vi": "Garen / Tank chính đứng hàng 0 nhận Lá Chắn Biên Đạo (gấp đôi cho tướng Biên Đạo)."},
+          "front_shield_2": {"row": 0, "col": 2, "note_vi": "Leona / K'Sante đứng hàng 0 nhận Lá Chắn."},
+          "front_shield_3": {"row": 1, "col": 4, "note_vi": "Viego / Nidalee / Yone đứng hàng 1 nhận Lá Chắn đầu trận trước khi lao vào."},
+          "back_amp_carry": {"row": 3, "col": 6, "note_vi": "Ahri đứng hàng 3 nhận gấp đôi Khuếch Đại Sát Thương Biên Đạo."},
+          "back_amp_sub": {"row": 3, "col": 4, "note_vi": "Alune / Syndra / Malzahar đứng hàng 2–3 nhận Khuếch Đại Sát Thương."}
+        }
+      },
+      "tango_pair": {
+        "name_vi": "Cặp đôi Tango (Twisted Fate + Carry Chính)",
+        "best_for": ["Twisted Fate", "Vayne", "Jhin", "Kayle", "Jinx"],
+        "slots": {
+          "main_carry": {"row": 3, "col": 0, "note_vi": "Carry chính đứng góc."},
+          "twisted_fate": {"row": 3, "col": 1, "note_vi": "Twisted Fate đứng NGAY CẠNH Carry chính (và không để tướng khác gần TF hơn) để chắc chắn chọn Carry làm Bạn Nhảy Tango (+15% tốc đánh)."},
+          "buffer_away": {"row": 3, "col": 4, "note_vi": "Các tướng tay dài khác đứng cách xa TF tối thiểu 2 ô để không cướp kết nối Tango."}
+        }
+      },
+      "anti_aoe_spread": {
+        "name_vi": "Dàn đội hình chống AoE & Đột kích (Late Game Stage 5+)",
+        "best_for": ["Vladimir", "Aurora", "Alune", "Baron Nashor", "Janna", "Sona", "Evelynn", "Pyke"],
+        "slots": {
+          "left_tank": {"row": 0, "col": 1, "note_vi": "Tách tuyến đầu sang hai cánh tránh ăn chung hất tung của Alistar/Baron/Vladimir."},
+          "right_tank": {"row": 0, "col": 5, "note_vi": "Hút nửa còn lại của đội hình địch."},
+          "center_bait": {"row": 0, "col": 3, "note_vi": "Tướng phụ hoặc phân thân Rakan hút đèn chùm Vladimir ở trung tâm."},
+          "main_carry": {"row": 3, "col": 0, "note_vi": "Đặt góc cách xa carry phụ ít nhất 3 cột; chừa khoảng trống hàng 2 để né đường nổ xuyên tuyến của Aurora."},
+          "secondary_carry": {"row": 3, "col": 6, "note_vi": "Góc đối diện chia đôi hỏa lực địch."}
+        }
+      }
+    },
+    "set19_special_hex_rules": [
+      {
+        "trait": "Biên Đạo",
+        "rule_vi": "Hàng 0–1 nhận Lá Chắn; Hàng 2–3 nhận Khuếch Đại Sát Thương (tướng Biên Đạo nhận gấp đôi). Luôn đặt Tank/Đấu sĩ ở hàng 0–1 và Carry tay dài ở hàng 2–3."
+      },
+      {
+        "trait": "Emo",
+        "rule_vi": "Amumu chỉ nhận +25/40/55 Giáp và Kháng Phép nếu bắt đầu giao tranh KHÔNG có đồng minh nào đứng ở các ô liền kề."
+      },
+      {
+        "trait": "Tango",
+        "rule_vi": "Twisted Fate chọn đồng minh gần nhất làm Bạn Nhảy Tango (+15% Tốc Độ Đánh cho cả hai). Đặt TF sát Carry chính và tách các tướng phụ ra xa."
+      },
+      {
+        "trait": "Quản Lý",
+        "rule_vi": "Tạo 1 ô hào quang trên sân; luôn đặt Carry chính (nếu ô ở hàng sau) hoặc Tank chính (nếu ô ở hàng trước) lên ô phát sáng."
+      },
+      {
+        "trait": "Pop Bãi Biển",
+        "rule_vi": "Đặt Nhạc Cụ lên bàn đấu cạnh Carry và Tank chính để đồng minh liền kề hồi máu, còn tướng Pop Bãi Biển nhận thêm Tốc Đánh + Năng Lượng."
+      },
+      {
+        "trait": "Ân Phong",
+        "rule_vi": "Janna phóng lốc thẳng về phía trước ngay đầu giao tranh — luôn căn Janna cùng cột với Carry hoặc Tank chính của đối thủ."
+      },
+      {
+        "trait": "Du Dương",
+        "rule_vi": "Gwen trong 12 giây đầu miễn bị nhắm bởi kẻ địch ngoài Màn Sương — đặt Gwen ở hàng 1 sườn tấn công thẳng vào góc yếu."
+      },
+      {
+        "trait": "Nhóm Nhạc Nam",
+        "rule_vi": "Rakan tạo phân thân có thể đặt tự do trên bàn cờ và sao chép trang bị hoàn chỉnh — dùng phân thân chắn góc hoặc chia sát thương AoE."
+      },
+      {
+        "trait": "Quái Vật Solo",
+        "rule_vi": "Baron Nashor chiếm 2 ô đội hình và không thể bị cản phá — đặt ở hàng 0 giữa (0,3) để tung chiêu sớm nhất."
+      }
+    ]
+  }
+}
