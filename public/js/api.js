@@ -98,15 +98,43 @@ export function costClass(cost) {
 
 export function costHexColor(cost) {
   const map = {
-    1: "#525866",
-    2: "#16a34a",
-    3: "#2563eb",
-    4: "#9333ea",
-    5: "#ca8a04",
-    6: "#e11d48",
-    7: "#e11d48",
+    1: "#94a3b8",
+    2: "#22c55e",
+    3: "#3b82f6",
+    4: "#c026d3",
+    5: "#f59e0b",
+    6: "#fb7185",
+    7: "#fb7185",
   };
-  return map[parseInt(cost, 10)] || "#3b4252";
+  return map[parseInt(cost, 10)] || "#94a3b8";
+}
+
+export function costTextClass(cost) {
+  const c = Math.min(7, Math.max(1, parseInt(cost, 10) || 1));
+  return `cost-text-${c}`;
+}
+
+export function costLabel(cost) {
+  const c = Math.min(7, Math.max(1, parseInt(cost, 10) || 1));
+  return `${c}G`;
+}
+
+export function unlockTriggerAttrs(unit) {
+  if (!unit || !unit.is_unlockable) return "";
+  const conds = Array.isArray(unit.unlock_conditions) ? unit.unlock_conditions : [];
+  const lvl =
+    unit.unlock_level !== null && unit.unlock_level !== undefined && unit.unlock_level !== ""
+      ? String(unit.unlock_level)
+      : "";
+  const cost = Math.min(7, Math.max(1, parseInt(unit.cost, 10) || 1));
+  return [
+    `data-unlock-trigger="1"`,
+    `data-unlock-name="${escapeHtml(unit.name || "")}"`,
+    `data-unlock-cost="${escapeHtml(String(cost))}"`,
+    `data-unlock-img="${escapeHtml(unit.image_url || "")}"`,
+    `data-unlock-level="${escapeHtml(lvl)}"`,
+    `data-unlock-conditions="${escapeHtml(JSON.stringify(conds))}"`,
+  ].join(" ");
 }
 
 export function traitStyleClass(style) {

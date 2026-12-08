@@ -27,6 +27,7 @@ class RecommendRequest(BaseModel):
     emblems: list[str] = Field(default_factory=list)
     playstyle: str = ""
     tier: str = ""
+    avoid_unlockables: bool = False
     limit: int = Field(default=20, ge=1, le=60)
 
 
@@ -112,6 +113,7 @@ def recommend(req: RecommendRequest) -> dict[str, Any]:
         emblems=req.emblems,
         playstyle=req.playstyle,
         tier=req.tier,
+        avoid_unlockables=req.avoid_unlockables,
         limit=req.limit,
     )
 

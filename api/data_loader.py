@@ -94,6 +94,38 @@ def _compact_norm(s: str | None) -> str:
     return re.sub(r"[^a-z0-9]", "", norm_text(s))
 
 
+def clean_unlock_conditions(raw_conditions: list[str] | str | None) -> list[str]:
+    """Split embedded newlines, trim whitespace, drop blanks, preserve order & deduplicate."""
+    if not raw_conditions:
+        return []
+    raw_items = [raw_conditions] if isinstance(raw_conditions, str) else list(raw_conditions)
+    cleaned: list[str] = []
+    seen: set[str] = set()
+    for item in raw_items:
+        if item is None:
+            continue
+        for line in str(item).replace("\r\n", "\n").replace("\r", "\n").split("\n"):
+            text = line.strip()
+            if text and text not in seen:
+                seen.add(text)
+                cleaned.append(text)
+    return cleaned
+
+
+def extract_unlock_level(conditions: list[str] | None) -> int | None:
+    """Extract numeric player unlock level from Vietnamese unlock lines (e.g. 'Cấp mở khóa: 7', 'ở Cấp 8')."""
+    if not conditions:
+        return None
+    for line in conditions:
+        m = re.search(r"cấp\s*mở\s*khóa\s*:\s*(\d+)", line, re.IGNORECASE)
+        if m:
+            return int(m.group(1))
+        m2 = re.search(r"(?:ở|từ)?\s*cấp\s+(?:độ\s+)?(\d+)", line, re.IGNORECASE)
+        if m2:
+            return int(m2.group(1))
+    return None
+
+
 def resolve_data_dir() -> Path:
     """Check ../data (repo root data) first and fall back to web/data."""
     env_dir = os.environ.get("TFT_DATA_DIR", "").strip()
@@ -294,11 +326,66 @@ class TFTDataStore:
             if nv:
                 self.augment_by_norm[norm_text(nv)] = aug
 
-        # Index synergy_combos helpers
+        # Index synergy_combos helpers (all 32 Set 19 unlockable units + meta_comps_extended unlock_requirements)
+        self.unlockable_by_key: dict[str, dict[str, Any]] = {}
         self.unlockable_by_norm: dict[str, dict[str, Any]] = {}
         for entry in self.synergy_combos.get("unlockable_units") or []:
-            if isinstance(entry, dict) and entry.get("name"):
-                self.unlockable_by_norm[norm_text(entry["name"])] = entry
+            if not isinstance(entry, dict) or not entry.get("name"):
+                continue
+            conds = clean_unlock_conditions(entry.get("unlock_conditions"))
+            lv = extract_unlock_level(conds)
+            norm_entry = {
+                **entry,
+                "unlock_conditions": conds,
+                "unlock_level": lv,
+                "is_unlockable": True,
+            }
+            ukey = str(entry.get("key") or "").strip()
+            uname = str(entry.get("name") or "").strip()
+            if ukey:
+                self.unlockable_by_key[ukey] = norm_entry
+                self.unlockable_by_key[norm_text(ukey)] = norm_entry
+            if uname:
+                self.unlockable_by_norm[norm_text(uname)] = norm_entry
+
+        # Also merge/index any unlock_requirements from meta_comps_extended
+        for comp in self.meta_comps_raw:
+            units_by_norm = {
+                norm_text(u.get("name")): u
+                for u in (comp.get("units") or [])
+                if u.get("name")
+            }
+            for ur in comp.get("unlock_requirements") or []:
+                if not isinstance(ur, dict) or not ur.get("name"):
+                    continue
+                uname = str(ur["name"]).strip()
+                un = norm_text(uname)
+                unit_match = units_by_norm.get(un)
+                ukey = str(unit_match.get("key") or "").strip() if unit_match else ""
+                if not ukey:
+                    ch = self.find_champion(uname)
+                    ukey = str(ch.get("key") or "").strip() if ch else ""
+                conds = clean_unlock_conditions(ur.get("unlock_conditions"))
+                lv = extract_unlock_level(conds)
+                existing = (self.unlockable_by_key.get(ukey) if ukey else None) or self.unlockable_by_norm.get(un)
+                if existing:
+                    merged = clean_unlock_conditions(list(existing.get("unlock_conditions") or []) + conds)
+                    existing["unlock_conditions"] = merged
+                    if existing.get("unlock_level") is None:
+                        existing["unlock_level"] = extract_unlock_level(merged)
+                else:
+                    norm_entry = {
+                        "name": uname,
+                        "key": ukey,
+                        "cost": int(ur.get("cost") or 4),
+                        "unlock_conditions": conds,
+                        "unlock_level": lv,
+                        "is_unlockable": True,
+                    }
+                    if ukey:
+                        self.unlockable_by_key[ukey] = norm_entry
+                        self.unlockable_by_key[norm_text(ukey)] = norm_entry
+                    self.unlockable_by_norm[un] = norm_entry
 
         self.cap_out_by_norm: dict[str, dict[str, Any]] = {}
         for entry in self.synergy_combos.get("high_cost_cap_outs") or []:
@@ -447,6 +534,56 @@ class TFTDataStore:
         if cn in MELEE_NAMED_UNITS:
             return True
         return self.champ_role_map.get(cn, "flex") in ("tank", "fighter")
+
+    def get_unlock_info(
+        self,
+        name_or_key: str | None = None,
+        *,
+        key: str | None = None,
+        name: str | None = None,
+    ) -> dict[str, Any]:
+        """Return unlock metadata {'is_unlockable', 'unlock_level', 'unlock_conditions'} for a champion."""
+        entry: dict[str, Any] | None = None
+        for probe_k in (key, name_or_key):
+            if probe_k:
+                entry = (
+                    self.unlockable_by_key.get(str(probe_k))
+                    or self.unlockable_by_key.get(norm_text(probe_k))
+                )
+                if entry:
+                    break
+        if not entry:
+            for probe_n in (name, name_or_key):
+                if probe_n:
+                    entry = self.unlockable_by_norm.get(norm_text(probe_n))
+                    if entry:
+                        break
+        if not entry:
+            ch = self.find_champion(name or name_or_key or key)
+            if ch:
+                ck = str(ch.get("key") or "")
+                cn = norm_text(ch.get("name"))
+                entry = (self.unlockable_by_key.get(ck) if ck else None) or self.unlockable_by_norm.get(cn)
+        if not entry:
+            return {
+                "is_unlockable": False,
+                "unlock_level": None,
+                "unlock_conditions": [],
+            }
+        return {
+            "is_unlockable": True,
+            "unlock_level": entry.get("unlock_level"),
+            "unlock_conditions": list(entry.get("unlock_conditions") or []),
+        }
+
+    def is_unlockable(
+        self,
+        name_or_key: str | None = None,
+        *,
+        key: str | None = None,
+        name: str | None = None,
+    ) -> bool:
+        return bool(self.get_unlock_info(name_or_key, key=key, name=name)["is_unlockable"])
 
     def resolve_emblem_trait(self, item_name: str) -> str | None:
         it = self.find_item(item_name)

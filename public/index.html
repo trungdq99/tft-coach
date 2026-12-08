@@ -9,15 +9,41 @@
 </head>
 <body>
   <div class="app-shell">
-    <!-- Sticky Top Search & Multi-Filter Studio -->
+    <!-- Sticky Top Omni-Search & Quick Filter Studio -->
     <header id="search-studio" class="search-studio">
       <div class="studio-top-row">
-        <div class="brand-cluster">
+        <div class="brand-cluster" id="brand-home-trigger" role="button" tabindex="0" title="Về danh sách đội hình">
           <div class="brand-logo" aria-hidden="true">TFT</div>
           <div class="brand-titles">
             <h1 class="brand-title">TFT Coach <span class="brand-accent">Set 19</span></h1>
             <span id="patch-badge" class="patch-badge">Đang tải patch...</span>
           </div>
+        </div>
+
+        <!-- Unified Omni-Search -->
+        <div class="omni-search-wrap">
+          <div id="omni-search-box" class="omni-search-box">
+            <span class="omni-search-icon" aria-hidden="true">⌕</span>
+            <input
+              id="omni-search-input"
+              class="omni-search-input"
+              type="text"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="Tìm tướng, tộc/hệ, trang bị, ấn hoặc lõi... (Nhấn /)"
+              aria-label="Tìm kiếm tướng, tộc/hệ, trang bị, ấn hoặc lõi"
+              aria-expanded="false"
+              aria-controls="omni-search-dropdown"
+            />
+            <button
+              id="omni-clear-input"
+              class="omni-clear-btn hidden"
+              type="button"
+              aria-label="Xóa từ khóa tìm kiếm"
+            >×</button>
+            <kbd class="omni-hotkey-hint" aria-hidden="true">/</kbd>
+          </div>
+          <div id="omni-search-dropdown" class="omni-search-dropdown hidden" role="listbox" aria-label="Kết quả tìm kiếm"></div>
         </div>
 
         <div class="studio-actions">
@@ -26,92 +52,158 @@
             <span>Đã lưu</span>
             <span id="bookmark-count" class="pill-count">0</span>
           </button>
-          <button id="btn-clear-all" class="btn-ghost btn-danger-hover" type="button">
+          <button id="btn-clear-all" class="btn-ghost btn-danger-hover" type="button" title="Xóa toàn bộ bộ lọc">
             Xóa tất cả
           </button>
         </div>
       </div>
 
-      <div class="filters-grid">
-        <div id="picker-champions" class="picker-slot"></div>
-        <div id="picker-traits" class="picker-slot"></div>
-        <div id="picker-items" class="picker-slot"></div>
-        <div id="picker-augments" class="picker-slot"></div>
+      <div id="selected-chips-bar" class="selected-chips-bar hidden"></div>
 
-        <div class="filter-control-group">
-          <label class="filter-label" for="filter-playstyle">Lối chơi</label>
-          <select id="filter-playstyle" class="filter-select">
-            <option value="">Tất cả lối chơi</option>
-            <option value="Reroll">Reroll</option>
-            <option value="Lên cấp nhanh 8">Lên cấp nhanh 8</option>
-            <option value="Lên cấp nhanh 9">Lên cấp nhanh 9</option>
-          </select>
+      <!-- Quick Filter Bar -->
+      <div id="quick-filter-bar" class="quick-filter-bar">
+        <div class="sidebar-mode-tabs" id="sidebar-type-filter" role="group" aria-label="Chế độ đội hình">
+          <button type="button" class="mode-tab active" data-mode="all">Tất cả</button>
+          <button type="button" class="mode-tab" data-mode="meta">Meta</button>
+          <button type="button" class="mode-tab" data-mode="flex">Flex Tự Ghép</button>
         </div>
 
-        <div class="filter-control-group filter-tier-group">
-          <span class="filter-label">Bậc</span>
-          <div id="filter-tier" class="tier-pills" role="group" aria-label="Lọc theo bậc">
-            <button type="button" class="tier-pill active" data-tier="">Tất cả</button>
-            <button type="button" class="tier-pill" data-tier="S">S</button>
-            <button type="button" class="tier-pill" data-tier="A">A</button>
-            <button type="button" class="tier-pill" data-tier="B">B</button>
-            <button type="button" class="tier-pill tier-pill-flex" data-tier="FLEX">Flex Tự Ghép</button>
+        <div id="filter-controls-host" class="filter-controls-host">
+          <div id="filter-controls-group" class="filter-controls-group">
+            <div class="filter-group-inline">
+              <span class="filter-label-inline">Bậc</span>
+              <div id="filter-tier" class="tier-pills" role="group" aria-label="Lọc theo bậc">
+                <button type="button" class="tier-pill active" data-tier="">Tất cả</button>
+                <button type="button" class="tier-pill" data-tier="S">S</button>
+                <button type="button" class="tier-pill" data-tier="A">A</button>
+                <button type="button" class="tier-pill" data-tier="B">B</button>
+                <button type="button" class="tier-pill tier-pill-flex" data-tier="FLEX">Flex Tự Ghép</button>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              id="btn-avoid-unlockables"
+              class="btn-filter-toggle"
+              aria-pressed="false"
+              title="Ẩn các đội hình cần làm nhiệm vụ mở khóa tướng"
+            >
+              <span class="toggle-lock-icon" aria-hidden="true">🔒</span>
+              <span>Tránh tướng mở khóa</span>
+            </button>
+
+            <div class="filter-group-inline">
+              <label class="filter-label-inline" for="filter-playstyle">Lối chơi</label>
+              <select id="filter-playstyle" class="filter-select" aria-label="Lọc theo lối chơi">
+                <option value="">Tất cả lối chơi</option>
+                <option value="Reroll">Reroll</option>
+                <option value="Lên cấp nhanh 8">Lên cấp nhanh 8</option>
+                <option value="Lên cấp nhanh 9">Lên cấp nhanh 9</option>
+              </select>
+            </div>
+
+            <div class="filter-group-inline">
+              <label class="filter-label-inline" for="sidebar-sort">Sắp xếp</label>
+              <select id="sidebar-sort" class="sort-select" aria-label="Sắp xếp đội hình">
+                <option value="match">Độ khớp</option>
+                <option value="avg">Vị trí TB</option>
+                <option value="top4">Top 4%</option>
+                <option value="win">Tỉ lệ thắng</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="quick-filter-right">
+          <button type="button" id="btn-mobile-filters" class="btn-mobile-filters" aria-expanded="false" aria-controls="mobile-filter-drawer">
+            <span>⚙ Bộ lọc</span>
+            <span id="mobile-filter-badge" class="pill-count hidden">0</span>
+          </button>
+          <div class="comp-total-wrap" title="Số đội hình phù hợp">
+            <span class="comp-total-label">Đội hình</span>
+            <span id="comp-total-badge" class="pill-count">0</span>
           </div>
         </div>
       </div>
-
-      <div id="selected-chips-bar" class="selected-chips-bar hidden"></div>
     </header>
 
-    <!-- Main Content: Left Recommended List + Right Comp Detail Stage -->
+    <!-- Main Master-Detail Stage -->
     <main id="app-main" class="app-main">
-      <aside id="comp-sidebar" class="comp-sidebar" aria-label="Danh sách đội hình đề xuất">
-        <div class="sidebar-header">
-          <div class="sidebar-title-row">
-            <h2 class="sidebar-title">Đề xuất đội hình</h2>
-            <span id="comp-total-badge" class="pill-count">0</span>
-          </div>
-          <div class="sidebar-subcontrols">
-            <div class="sidebar-mode-tabs" id="sidebar-type-filter">
-              <button type="button" class="mode-tab active" data-mode="all">Tất cả</button>
-              <button type="button" class="mode-tab" data-mode="meta">Meta</button>
-              <button type="button" class="mode-tab" data-mode="flex">Flex Tự Ghép</button>
-            </div>
-            <select id="sidebar-sort" class="sort-select" aria-label="Sắp xếp đội hình">
-              <option value="match">Độ khớp</option>
-              <option value="avg">Vị trí TB</option>
-              <option value="top4">Top 4%</option>
-              <option value="win">Tỉ lệ thắng</option>
-            </select>
-          </div>
+      <!-- Master View: Full-Width Comp List -->
+      <section id="view-list" class="view-list" aria-label="Danh sách đội hình đề xuất">
+        <div class="cost-legend-bar" aria-label="Chú thích màu giá tướng 1–7 vàng">
+          <span class="cost-legend-title">Giá tướng:</span>
+          <span class="cost-legend-item"><span class="cost-dot cost-1"></span>1G Xám</span>
+          <span class="cost-legend-item"><span class="cost-dot cost-2"></span>2G Lục</span>
+          <span class="cost-legend-item"><span class="cost-dot cost-3"></span>3G Lam</span>
+          <span class="cost-legend-item"><span class="cost-dot cost-4"></span>4G Tím</span>
+          <span class="cost-legend-item"><span class="cost-dot cost-5"></span>5G Vàng</span>
+          <span class="cost-legend-item"><span class="cost-dot cost-7"></span>7G Lăng Kính</span>
+          <span class="cost-legend-sep" aria-hidden="true">·</span>
+          <span class="cost-legend-unlock"><span>🔒</span> Tướng mở khóa (bấm để xem nhiệm vụ)</span>
         </div>
 
         <div id="comp-list" class="comp-list">
           <div class="empty-state">Đang tải dữ liệu đội hình...</div>
         </div>
-      </aside>
+      </section>
 
-      <section id="comp-stage" class="comp-stage" aria-label="Chi tiết đội hình">
+      <!-- Detail View: Selected Comp Deep Dive -->
+      <section id="view-detail" class="view-detail hidden" aria-label="Chi tiết đội hình">
+        <div class="detail-topbar">
+          <button type="button" id="btn-back-to-list" class="btn-back">
+            <span>←</span>
+            <span>Quay lại danh sách</span>
+          </button>
+          <div id="detail-breadcrumb" class="detail-breadcrumb">Danh sách / Chi tiết</div>
+          <div class="detail-nav-actions">
+            <button type="button" id="btn-prev-comp" class="btn-ghost btn-nav-comp" title="Đội hình trước">‹ Trước</button>
+            <button type="button" id="btn-next-comp" class="btn-ghost btn-nav-comp" title="Đội hình sau">Sau ›</button>
+          </div>
+        </div>
+
         <div id="comp-header-card" class="comp-header-card">
-          <div class="empty-state">Chọn một đội hình hoặc tìm kiếm Tướng / Tộc Hệ để xem phân tích chi tiết.</div>
+          <div class="empty-state">Đang tải chi tiết đội hình...</div>
         </div>
 
         <nav id="comp-tabs-nav" class="comp-tabs-nav hidden" aria-label="Tab chi tiết đội hình">
-          <button type="button" class="comp-tab active" data-tab="overview">Tổng quát</button>
-          <button type="button" class="comp-tab" data-tab="build_path">Lộ trình xây dựng</button>
-          <button type="button" class="comp-tab" data-tab="item_priority">Độ ưu tiên trang bị</button>
-          <button type="button" class="comp-tab" data-tab="recent_winning_comps">Đội hình Thắng Gần đây</button>
-          <button type="button" class="comp-tab" data-tab="power_curve">Biểu đồ sức mạnh</button>
-          <button type="button" class="comp-tab" data-tab="champion_item_stats">
-            Tướng và trang bị
-            <span class="beta-badge">Beta</span>
-          </button>
+          <button type="button" class="comp-tab active" data-tab="overview">Tổng quan &amp; Xếp bài</button>
+          <button type="button" class="comp-tab" data-tab="roadmap">Lộ trình &amp; Trang bị</button>
+          <button type="button" class="comp-tab" data-tab="analytics">Thống kê nâng cao</button>
         </nav>
 
         <div id="comp-tab-content" class="comp-tab-content"></div>
       </section>
     </main>
   </div>
+
+  <!-- Mobile Filter Bottom-Sheet Drawer (<= 768px) -->
+  <div id="mobile-filter-backdrop" class="mobile-filter-backdrop hidden" aria-hidden="true"></div>
+  <aside
+    id="mobile-filter-drawer"
+    class="mobile-filter-drawer hidden"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Bộ lọc và sắp xếp"
+  >
+    <div class="mobile-drawer-header">
+      <h3>Bộ lọc &amp; Sắp xếp</h3>
+      <button type="button" id="btn-close-drawer" class="btn-ghost btn-close-drawer" aria-label="Đóng bộ lọc">✕</button>
+    </div>
+    <div id="mobile-filter-drawer-body" class="mobile-drawer-body"></div>
+    <div class="mobile-drawer-footer">
+      <button type="button" id="btn-drawer-apply" class="btn-drawer-apply">Xem kết quả</button>
+    </div>
+  </aside>
+
+  <!-- Global Floating Unlock Mission Popover -->
+  <div
+    id="unlock-popover"
+    class="unlock-popover hidden"
+    role="dialog"
+    aria-modal="false"
+    aria-label="Nhiệm vụ mở khóa tướng"
+  ></div>
 
   <div id="toast-container" class="toast-container" aria-live="polite"></div>
 

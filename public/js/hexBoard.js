@@ -1,6 +1,13 @@
-// hexBoard.js — Interactive 4x7 Staggered Hex Board (H1-C1..H4-C7) with Drag & Drop + Click-Swap
+// hexBoard.js — Interactive 4x7 Staggered Hex Board (H1-C1..H4-C7) with Cost Colors, Unlock Pips, Carry-Side Mirror, Drag & Drop + Click-Swap
 
-import { costClass, costHexColor, escapeHtml, evaluatePosition, imgTag } from "./api.js";
+import {
+  costClass,
+  costHexColor,
+  escapeHtml,
+  evaluatePosition,
+  imgTag,
+  unlockTriggerAttrs,
+} from "./api.js";
 
 const ROW_META = [
   { label: "H1", sub: "Tuyến đầu" },
@@ -9,15 +16,31 @@ const ROW_META = [
   { label: "H4", sub: "Tuyến sau" },
 ];
 
-function clonePlacements(list = []) {
-  return list.map((u) => ({
-    ...u,
-    row: Number.isFinite(Number(u.row)) ? Number(u.row) : 0,
-    col: Number.isFinite(Number(u.col)) ? Number(u.col) : 0,
-    coord: `H${(Number(u.row) || 0) + 1}-C${(Number(u.col) || 0) + 1}`,
-    items: Array.isArray(u.items) ? [...u.items] : [],
-    item_icons: Array.isArray(u.item_icons) ? [...u.item_icons] : [],
-  }));
+function clonePlacements(list = [], unlockLookup = null) {
+  return list.map((u) => {
+    const row = Number.isFinite(Number(u.row)) ? Number(u.row) : 0;
+    const col = Number.isFinite(Number(u.col)) ? Number(u.col) : 0;
+    const ul = unlockLookup?.get(String(u.name || "").trim().toLowerCase()) || null;
+    const isUnlockable = Boolean(u.is_unlockable || ul?.is_unlockable);
+    const unlockConditions = isUnlockable
+      ? Array.isArray(u.unlock_conditions) && u.unlock_conditions.length
+        ? u.unlock_conditions
+        : ul?.unlock_conditions || []
+      : [];
+    const unlockLevel = isUnlockable ? u.unlock_level ?? ul?.unlock_level ?? null : null;
+
+    return {
+      ...u,
+      row,
+      col,
+      coord: `H${row + 1}-C${col + 1}`,
+      items: Array.isArray(u.items) ? [...u.items] : [],
+      item_icons: Array.isArray(u.item_icons) ? [...u.item_icons] : [],
+      is_unlockable: isUnlockable,
+      unlock_level: unlockLevel,
+      unlock_conditions: unlockConditions,
+    };
+  });
 }
 
 function buildCoordMap(placements) {
@@ -29,7 +52,6 @@ function buildCoordMap(placements) {
     if (!map.has(key)) {
       map.set(key, unit);
     } else {
-      // Find nearest free slot if duplicate coords exist
       let placed = false;
       for (let rr = 0; rr < 4 && !placed; rr++) {
         for (let cc = 0; cc < 7 && !placed; cc++) {
@@ -47,7 +69,10 @@ function buildCoordMap(placements) {
   return map;
 }
 
-function renderHexGridHtml(placements, { mini = false, interactive = true, selectedCoord = null } = {}) {
+function renderHexGridHtml(
+  placements,
+  { mini = false, interactive = true, selectedCoord = null } = {}
+) {
   const map = buildCoordMap(placements);
   const colHeaders = Array.from({ length: 7 }, (_, c) => `<div class="hex-col-header">C${c + 1}</div>`).join("");
 
@@ -73,17 +98,25 @@ function renderHexGridHtml(placements, { mini = false, interactive = true, selec
         `;
       }
 
-      const cClass = costClass(unit.cost);
-      const isSelected = selectedCoord === coord ? "style=\"filter: drop-shadow(0 0 6px #38bdf8);\"" : "";
+      const costVal = Math.min(7, Math.max(1, parseInt(unit.cost, 10) || 1));
+      const cClass = costClass(costVal);
+      const isSelected = selectedCoord === coord;
+
       const roleBadge = unit.is_primary_carry
-        ? `<span class="role-badge role-badge-1st" title="Chủ lực Tấn Công (1st)">1st</span>`
+        ? `<span class="role-badge role-badge-1st" title="Chủ lực Tấn Công (1st Công)">1st</span>`
         : unit.is_primary_tank
-        ? `<span class="role-badge role-badge-2nd" title="Chủ lực Phòng Thủ (2nd)">2nd</span>`
+        ? `<span class="role-badge role-badge-2nd" title="Chủ lực Phòng Thủ (2nd Thủ)">2nd</span>`
         : "";
       const starBadge =
         unit.target_3star || Number(unit.star) >= 3
           ? `<span class="star3-badge" title="Ưu tiên lên 3★">3★</span>`
           : "";
+
+      const costPip = `<span class="hex-cost-pip ${cClass}" title="Giá ${costVal} vàng">${costVal}</span>`;
+      const lockAttrs = unit.is_unlockable ? unlockTriggerAttrs(unit) : "";
+      const lockPip = unit.is_unlockable
+        ? `<button type="button" class="hex-lock-pip" ${lockAttrs} title="Tướng mở khóa — Nhấn để xem điều kiện">🔒</button>`
+        : "";
 
       const itemIcons = (unit.item_icons || []).slice(0, 3);
       const itemNames = (unit.items || []).slice(0, 3);
@@ -104,31 +137,32 @@ function renderHexGridHtml(placements, { mini = false, interactive = true, selec
             </div>`
           : "";
 
-      const tooltip = `${unit.name} (${coord})${unit.reason ? " — " + unit.reason : ""}`;
+      const tooltip = `${unit.name} (${costVal}G · ${coord})${unit.is_unlockable ? " [Tướng mở khóa]" : ""}${unit.reason ? " — " + unit.reason : ""}`;
 
       return `
         <div
-          class="hex-cell occupied ${cClass}"
+          class="hex-cell occupied ${cClass} ${isSelected ? "is-selected" : ""}"
           draggable="${interactive ? "true" : "false"}"
           data-row="${r}"
           data-col="${c}"
           data-coord="${coord}"
           data-unit="${escapeHtml(unit.name)}"
           title="${escapeHtml(tooltip)}"
-          ${isSelected}
         >
-          <div class="hex-border-poly"></div>
+          <div class="hex-border-poly ${cClass}"></div>
           <div class="hex-inner-poly">
             ${imgTag({
               src: unit.image_url,
               alt: unit.name,
               className: "hex-portrait",
               fallbackLabel: unit.name,
-              fallbackColor: costHexColor(unit.cost),
+              fallbackColor: costHexColor(costVal),
             })}
             <span class="hex-coord-label">${coord}</span>
             <span class="hex-unit-name">${escapeHtml(unit.name)}</span>
           </div>
+          ${costPip}
+          ${lockPip}
           <div class="hex-badges-overlay">
             ${roleBadge}
             ${starBadge}
@@ -139,12 +173,12 @@ function renderHexGridHtml(placements, { mini = false, interactive = true, selec
     }).join("");
 
     return `
-      <div class="hex-row-container">
+      <div class="hex-row ${staggered}">
         <div class="hex-row-label">
-          ${rm.label}
+          <strong>${rm.label}</strong>
           ${mini ? "" : `<span>${rm.sub}</span>`}
         </div>
-        <div class="hex-row-cells ${staggered}">
+        <div class="hex-row-cells">
           ${cellsHtml}
         </div>
       </div>
@@ -152,39 +186,86 @@ function renderHexGridHtml(placements, { mini = false, interactive = true, selec
   }).join("");
 
   return `
-    <div class="hex-board-scroll ${mini ? "mini-hex-board" : ""}">
-      <div class="hex-col-headers">${colHeaders}</div>
-      <div class="hex-rows">${rowsHtml}</div>
+    <div class="hex-grid-scroll ${mini ? "mini-hex-board" : ""}">
+      <div class="hex-board-grid">
+        <div class="hex-col-headers">${colHeaders}</div>
+        ${rowsHtml}
+      </div>
     </div>
   `;
 }
 
 /**
- * Renders a static mini 4x7 hex board (used in Tab 2 Early/Mid/Final boards).
+ * Renders a static mini 4x7 hex board (used in Tab 2 Early/Mid/Final boards and Tab 3 Winning Comps).
  */
-export function renderMiniHexBoardHtml(units = []) {
-  const normalized = clonePlacements(units);
+export function renderMiniHexBoardHtml(units = [], unlockLookup = null) {
+  const normalized = clonePlacements(units, unlockLookup);
   return renderHexGridHtml(normalized, { mini: true, interactive: false });
 }
 
 /**
- * Mounts an interactive 4x7 hex board with Drag-and-Drop + Click-to-Swap + /api/position live validation.
+ * Mounts an interactive 4x7 hex board with Carry-Side Mirror, Drag-and-Drop + Click-to-Swap + /api/position live validation.
  */
 export function mountInteractiveHexBoard({
   containerEl,
   initialPlacements = [],
   initialTips = [],
+  unlockLookup = null,
   onBoardChanged,
 }) {
   if (!containerEl) return;
 
-  const original = clonePlacements(initialPlacements);
-  let current = clonePlacements(initialPlacements);
+  let original = clonePlacements(initialPlacements, unlockLookup);
+  let current = clonePlacements(initialPlacements, unlockLookup);
   let selectedCoord = null;
   let dragSource = null;
   let warnings = [];
   let tips = Array.isArray(initialTips) ? [...initialTips] : [];
   let isChecking = false;
+  let isMirrored = false;
+
+  async function syncServerEvaluation() {
+    isChecking = true;
+    render();
+    try {
+      const res = await evaluatePosition({
+        units: current.map((u) => ({
+          name: u.name,
+          row: u.row,
+          col: u.col,
+          items: u.items || [],
+        })),
+        auto_fill_missing: false,
+      });
+      if (Array.isArray(res.placements) && res.placements.length) {
+        const byName = new Map(res.placements.map((p) => [p.name, p]));
+        for (const u of current) {
+          const p = byName.get(u.name);
+          if (p) {
+            u.row = p.row;
+            u.col = p.col;
+            u.coord = p.coord || `H${p.row + 1}-C${p.col + 1}`;
+            u.reason = p.reason || u.reason;
+          }
+        }
+      }
+      warnings = Array.isArray(res.warnings) ? res.warnings : [];
+      tips = Array.isArray(res.tips) && res.tips.length ? res.tips : initialTips;
+      onBoardChanged?.(current, res);
+    } catch (err) {
+      warnings = [
+        {
+          code: "NET_ERR",
+          severity: "warning",
+          trait: "Kết nối",
+          message_vi: `Không thể kiểm tra vị trí từ máy chủ (${err.message}).`,
+        },
+      ];
+    } finally {
+      isChecking = false;
+      render();
+    }
+  }
 
   function render() {
     const isModified =
@@ -207,33 +288,42 @@ export function mountInteractiveHexBoard({
     ];
 
     containerEl.innerHTML = `
-      <div class="hex-board-wrapper">
+      <div class="hex-board-shell">
         <div class="hex-board-toolbar">
-          <div class="section-title">
-            Xếp vị trí (4×7)
-            <span class="help-dot" title="Kéo thả hoặc nhấn 2 ô để đổi vị trí tướng. Hệ thống kiểm tra quy tắc Set 19 tự động.">?</span>
+          <div>
+            <h3 class="section-title">
+              Bàn cờ chiến thuật 4×7
+              <span class="help-dot" title="Kéo thả hoặc nhấn 2 ô để đổi vị trí tướng. Hệ thống kiểm tra quy tắc Set 19 tự động.">?</span>
+            </h3>
+            <div class="hex-toolbar-hint">
+              Kéo thả hoặc nhấn chọn 2 ô (H1-C1 → H4-C7) để đổi chỗ · Nhấn 🔒 trên tướng mở khóa để xem nhiệm vụ
+            </div>
           </div>
-          <div style="display:flex; align-items:center; gap:8px;">
-            ${isChecking ? `<span style="font-size:11px; color:#38bdf8;">Đang kiểm tra Set 19...</span>` : ""}
+          <div class="hex-toolbar-actions">
+            ${isChecking ? `<span class="hex-checking-status">Đang kiểm tra Set 19...</span>` : ""}
+            <button
+              type="button"
+              class="btn-ghost hex-side-toggle ${isMirrored ? "active" : ""}"
+              data-action="mirror-board"
+              title="Lật đối xứng đội hình sang cánh đối diện (Trái ↔ Phải)"
+            >
+              ⇄ Đổi cánh ${isMirrored ? "(Phải)" : "(Trái)"}
+            </button>
             <button
               type="button"
               class="btn-ghost"
               data-action="reset-board"
-              ${isModified ? "" : "style=\"opacity:0.75;\""}
+              ${isModified ? "" : 'style="opacity:0.78;"'}
             >
-              ↺ Khôi phục vị trí chuẩn
+              ↺ Khôi phục chuẩn
             </button>
           </div>
-        </div>
-
-        <div style="font-size:11px; color:var(--text-muted);">
-          Kéo thả tướng giữa các ô H1-C1 → H4-C7 (hoặc nhấn chọn tướng rồi nhấn ô đích để di chuyển/đổi chỗ).
         </div>
 
         ${renderHexGridHtml(current, { mini: false, interactive: true, selectedCoord })}
 
         <div class="pos-rules-panel" data-testid="positioning-rules-panel">
-          <div style="font-size:11.5px; font-weight:700; color:var(--text-secondary);">
+          <div class="pos-rules-heading">
             Kiểm tra quy tắc xếp bài Set 19 (${current.length} tướng trên sân)
           </div>
           ${
@@ -272,72 +362,30 @@ export function mountInteractiveHexBoard({
     moving.col = toCol;
     moving.coord = `H${toRow + 1}-C${toCol + 1}`;
     selectedCoord = null;
-    isChecking = true;
-    render();
-
-    try {
-      const res = await evaluatePosition({
-        units: current.map((u) => ({
-          name: u.name,
-          row: u.row,
-          col: u.col,
-          items: u.items || [],
-        })),
-        auto_fill_missing: false,
-      });
-      if (Array.isArray(res.placements) && res.placements.length) {
-        // Preserve image/badges/items while syncing coord/reason
-        const byName = new Map(res.placements.map((p) => [p.name, p]));
-        for (const u of current) {
-          const p = byName.get(u.name);
-          if (p) {
-            u.row = p.row;
-            u.col = p.col;
-            u.coord = p.coord || `H${p.row + 1}-C${p.col + 1}`;
-            u.reason = p.reason || u.reason;
-          }
-        }
-      }
-      warnings = Array.isArray(res.warnings) ? res.warnings : [];
-      tips = Array.isArray(res.tips) && res.tips.length ? res.tips : initialTips;
-      onBoardChanged?.(current, res);
-    } catch (err) {
-      warnings = [
-        {
-          code: "NET_ERR",
-          severity: "warning",
-          trait: "Kết nối",
-          message_vi: `Không thể kiểm tra vị trí từ máy chủ (${err.message}).`,
-        },
-      ];
-    } finally {
-      isChecking = false;
-      render();
-    }
+    await syncServerEvaluation();
   }
 
   function bindEvents() {
+    const mirrorBtn = containerEl.querySelector('[data-action="mirror-board"]');
+    mirrorBtn?.addEventListener("click", async () => {
+      isMirrored = !isMirrored;
+      for (const u of current) {
+        const nextCol = 6 - Math.min(6, Math.max(0, Number(u.col) || 0));
+        u.col = nextCol;
+        u.coord = `H${u.row + 1}-C${nextCol + 1}`;
+      }
+      selectedCoord = null;
+      await syncServerEvaluation();
+    });
+
     const resetBtn = containerEl.querySelector('[data-action="reset-board"]');
     resetBtn?.addEventListener("click", async () => {
-      current = clonePlacements(original);
+      current = clonePlacements(original, unlockLookup);
       selectedCoord = null;
+      isMirrored = false;
       warnings = [];
       tips = Array.isArray(initialTips) ? [...initialTips] : [];
-      isChecking = true;
-      render();
-      try {
-        const res = await evaluatePosition({
-          units: current.map((u) => ({ name: u.name, row: u.row, col: u.col, items: u.items || [] })),
-          auto_fill_missing: false,
-        });
-        warnings = Array.isArray(res.warnings) ? res.warnings : [];
-        tips = Array.isArray(res.tips) && res.tips.length ? res.tips : initialTips;
-      } catch {
-        // Keep initial tips on fallback
-      } finally {
-        isChecking = false;
-        render();
-      }
+      await syncServerEvaluation();
     });
 
     containerEl.querySelectorAll(".hex-cell").forEach((cell) => {
@@ -382,8 +430,10 @@ export function mountInteractiveHexBoard({
         }
       });
 
-      // Click-to-select & click-to-move/swap (accessibility & easy testing)
-      cell.addEventListener("click", () => {
+      cell.addEventListener("click", (e) => {
+        // Keep lock-pip unlock popover clicks independent of click-swap
+        if (e.target.closest("[data-unlock-trigger]")) return;
+
         if (!selectedCoord) {
           if (isOccupied) {
             selectedCoord = coord;
@@ -410,8 +460,10 @@ export function mountInteractiveHexBoard({
 
   return {
     updateFromVariant(newPlacements, newTips) {
-      current = clonePlacements(newPlacements);
+      original = clonePlacements(newPlacements, unlockLookup);
+      current = clonePlacements(newPlacements, unlockLookup);
       selectedCoord = null;
+      isMirrored = false;
       warnings = [];
       tips = Array.isArray(newTips) ? [...newTips] : [];
       render();

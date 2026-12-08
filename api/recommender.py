@@ -6,9 +6,21 @@ import hashlib
 from typing import Any
 
 try:
-    from .data_loader import DEFAULT_SHOP_ODDS, TFTDataStore, norm_text
+    from .data_loader import (
+        DEFAULT_SHOP_ODDS,
+        TFTDataStore,
+        clean_unlock_conditions,
+        extract_unlock_level,
+        norm_text,
+    )
 except ImportError:
-    from api.data_loader import DEFAULT_SHOP_ODDS, TFTDataStore, norm_text  # type: ignore
+    from api.data_loader import (  # type: ignore
+        DEFAULT_SHOP_ODDS,
+        TFTDataStore,
+        clean_unlock_conditions,
+        extract_unlock_level,
+        norm_text,
+    )
 
 TIER_SCORE_WEIGHT: dict[str, float] = {
     "OP": 13.0,
@@ -317,6 +329,14 @@ class TFTRecommender:
             "_challenger_raw": raw,
         }
 
+    def _unlock_fields(self, key: str | None = None, name: str | None = None) -> dict[str, Any]:
+        ul = self.store.get_unlock_info(key=key, name=name)
+        return {
+            "is_unlockable": ul["is_unlockable"],
+            "unlock_level": ul["unlock_level"],
+            "unlock_conditions": ul["unlock_conditions"],
+        }
+
     # ------------------------------------------------------------------
     # Catalog
     # ------------------------------------------------------------------
@@ -327,6 +347,7 @@ class TFTRecommender:
             traits = list(ch.get("traits") or [])
             stats = dict(ch.get("stats") or {})
             rec_items = list(stats.get("recommended_items_vi") or [])
+            ul = self.store.get_unlock_info(key=ch.get("key"), name=name)
             champions.append({
                 "key": ch.get("key", ""),
                 "name": name,
@@ -334,6 +355,9 @@ class TFTRecommender:
                 "traits": traits,
                 "role": self.store.get_role(name),
                 "tier": str(ch.get("tier") or "B"),
+                "is_unlockable": ul["is_unlockable"],
+                "unlock_level": ul["unlock_level"],
+                "unlock_conditions": ul["unlock_conditions"],
                 "stats": {
                     "avg_placement": stats.get("avg_placement"),
                     "top4_rate": stats.get("top4_rate"),
@@ -784,6 +808,7 @@ class TFTRecommender:
                 "item_icons": self._build_item_icons(u["items"]),
                 "image_url": self.store.resolve_image_url("champions", u["key"], u["name"]),
                 "reason": u["reason"] or f"Vị trí tùy chỉnh tại {to_coord(r, c)}.",
+                **self._unlock_fields(key=u["key"], name=u["name"]),
             })
 
         if auto_fill_missing and pending_units:
@@ -821,6 +846,7 @@ class TFTRecommender:
                     "item_icons": self._build_item_icons(u["items"]),
                     "image_url": self.store.resolve_image_url("champions", u["key"], u["name"]),
                     "reason": reason,
+                    **self._unlock_fields(key=u["key"], name=u["name"]),
                 })
 
             # Partition pending units
@@ -1049,6 +1075,7 @@ class TFTRecommender:
                 "priority": priority_label,
                 "reason": reason,
                 "image_url": u.get("image_url", ""),
+                **self._unlock_fields(key=u.get("key"), name=u["name"]),
             })
 
         for u in enriched_units:
@@ -1100,14 +1127,29 @@ class TFTRecommender:
         pc_name: str,
         pt_name: str,
         t3_norms: set[str],
+        *,
+        avoid_unlockables: bool = False,
+        allowed_unlockables: set[str] | None = None,
     ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
         """Build 4 variants (Đội hình cơ bản + Biến thể 1..3) and situational_units."""
         board_norms = {norm_text(u["name"]) for u in base_units}
         comp_trait_norms = {norm_text(t.get("name_vi")) for t in comp.get("traits") or []}
+        allowed_ul = allowed_unlockables or set()
 
         # Find situational & cap-out units
         situational: list[dict[str, Any]] = []
         seen_sit: set[str] = set()
+
+        def _sit_unlock_meta(ch_obj: dict[str, Any], cap_obj: dict[str, Any]) -> dict[str, Any]:
+            ul = self.store.get_unlock_info(key=ch_obj.get("key"), name=ch_obj.get("name"))
+            if not ul["is_unlockable"] and cap_obj.get("unlock_conditions"):
+                conds = clean_unlock_conditions(cap_obj.get("unlock_conditions"))
+                return {
+                    "is_unlockable": bool(conds),
+                    "unlock_level": extract_unlock_level(conds),
+                    "unlock_conditions": conds,
+                }
+            return ul
 
         for cap in comp.get("cap_out_units") or []:
             nm = str(cap.get("name") or "")
@@ -1116,14 +1158,20 @@ class TFTRecommender:
             ch = self.store.find_champion(nm)
             if not ch:
                 continue
+            ul = _sit_unlock_meta(ch, cap)
+            if avoid_unlockables and ul["is_unlockable"] and norm_text(ch["name"]) not in allowed_ul:
+                continue
             seen_sit.add(norm_text(nm))
             situational.append({
                 "name": ch["name"],
+                "key": ch["key"],
                 "cost": ch["cost"],
                 "traits": ch.get("traits") or [],
                 "role": self.store.get_role(ch["name"]),
                 "when": f"Kẹp thêm ở Lv9 hoặc thay tướng phụ để kích {cap.get('shared_trait') or 'sức mạnh 5 vàng'}.",
-                "unlock_conditions": list(cap.get("unlock_conditions") or []),
+                "is_unlockable": ul["is_unlockable"],
+                "unlock_level": ul["unlock_level"],
+                "unlock_conditions": ul["unlock_conditions"],
                 "image_url": self.store.resolve_image_url("champions", ch["key"], ch["name"], ch),
             })
 
@@ -1134,16 +1182,22 @@ class TFTRecommender:
             ch = self.store.find_champion(nm)
             if not ch:
                 continue
+            ul = _sit_unlock_meta(ch, cap)
+            if avoid_unlockables and ul["is_unlockable"] and norm_text(ch["name"]) not in allowed_ul:
+                continue
             shared = [t for t in ch.get("traits") or [] if norm_text(t) in comp_trait_norms]
             if shared or cap.get("cost", 5) >= 5:
                 seen_sit.add(norm_text(nm))
                 situational.append({
                     "name": ch["name"],
+                    "key": ch["key"],
                     "cost": ch["cost"],
                     "traits": ch.get("traits") or [],
                     "role": self.store.get_role(ch["name"]),
                     "when": cap.get("splash_reason") or f"Tướng bậc {ch['cost']} đẩy trần đội hình cuối trận.",
-                    "unlock_conditions": list(cap.get("unlock_conditions") or []),
+                    "is_unlockable": ul["is_unlockable"],
+                    "unlock_level": ul["unlock_level"],
+                    "unlock_conditions": ul["unlock_conditions"],
                     "image_url": self.store.resolve_image_url("champions", ch["key"], ch["name"], ch),
                 })
                 if len(situational) >= 5:
@@ -1178,6 +1232,9 @@ class TFTRecommender:
                 "items": v1_items,
                 "item_icons": self._build_item_icons(v1_items),
                 "image_url": v1_add["image_url"],
+                "is_unlockable": v1_add["is_unlockable"],
+                "unlock_level": v1_add["unlock_level"],
+                "unlock_conditions": v1_add["unlock_conditions"],
             }]
             v1_pos = self.position_board(
                 v1_units, carry_side="right", primary_carry_name=pc_name, primary_tank_name=pt_name, three_star_names=t3_norms
@@ -1211,6 +1268,9 @@ class TFTRecommender:
                 "items": v2_items,
                 "item_icons": self._build_item_icons(v2_items),
                 "image_url": swap_unit["image_url"],
+                "is_unlockable": swap_unit["is_unlockable"],
+                "unlock_level": swap_unit["unlock_level"],
+                "unlock_conditions": swap_unit["unlock_conditions"],
             }]
             v2_pos = self.position_board(
                 v2_units, carry_side="right", primary_carry_name=pc_name, primary_tank_name=pt_name, three_star_names=t3_norms
@@ -1335,6 +1395,8 @@ class TFTRecommender:
         matched_traits: list[str] | None = None,
         matched_items: list[str] | None = None,
         selected_items: list[str] | None = None,
+        avoid_unlockables: bool = False,
+        allowed_unlockables: set[str] | None = None,
     ) -> dict[str, Any]:
         """Convert normalized comp dict into the full 6-tab CompPayload."""
         raw_units = list(comp.get("units") or [])
@@ -1395,6 +1457,7 @@ class TFTRecommender:
                 "items": items,
                 "item_icons": self._build_item_icons(items),
                 "image_url": self.store.resolve_image_url("champions", key, disp, ch),
+                **self._unlock_fields(key=key, name=disp),
             })
 
         # Primary carry & tank objects
@@ -1402,11 +1465,13 @@ class TFTRecommender:
             nm = str(u_obj.get("name") or "")
             ch = self.store.find_champion(nm)
             disp = str(ch["name"]) if ch else nm
+            ukey = str(u_obj.get("key") or (ch["key"] if ch else ""))
             items = list(u_obj.get("items") or [])
             if not items and ch:
                 items = list(((ch.get("stats") or {}).get("recommended_items_vi") or [])[:3])
             return {
                 "name": disp,
+                "key": ukey,
                 "cost": int(u_obj.get("cost") or (ch["cost"] if ch else 4)),
                 "role": str(u_obj.get("role") or self.store.get_role(disp)),
                 "star": int(u_obj.get("star") or (3 if norm_text(disp) in t3_norms else 2)),
@@ -1415,7 +1480,8 @@ class TFTRecommender:
                 "item_icons": self._build_item_icons(items),
                 "alternative_items": list(((ch.get("stats") or {}).get("recommended_items_vi") or [])[:5]) if ch else items,
                 "reason": default_reason,
-                "image_url": self.store.resolve_image_url("champions", ch["key"] if ch else "", disp, ch),
+                "image_url": self.store.resolve_image_url("champions", ukey, disp, ch),
+                **self._unlock_fields(key=ukey, name=disp),
             }
 
         primary_attack_carry = _make_key_unit(
@@ -1476,7 +1542,14 @@ class TFTRecommender:
 
         # Variants & situational
         variants, situational_units = self._build_variants(
-            comp, enriched_units, positioning, pc_name, pt_name, t3_norms
+            comp,
+            enriched_units,
+            positioning,
+            pc_name,
+            pt_name,
+            t3_norms,
+            avoid_unlockables=avoid_unlockables,
+            allowed_unlockables=allowed_unlockables,
         )
 
         # Traits enriched with icons
@@ -1575,6 +1648,7 @@ class TFTRecommender:
                         "items": itms,
                         "item_icons": self._build_item_icons(itms),
                         "image_url": self.store.resolve_image_url("champions", ch["key"] if ch else "", u.get("name", ""), ch),
+                        **self._unlock_fields(key=ch["key"] if ch else u.get("key", ""), name=ch["name"] if ch else u.get("name", "")),
                     })
                 return {
                     "level": int(raw_board.get("level") or fallback_level),
@@ -1586,9 +1660,14 @@ class TFTRecommender:
             # Synthesize early (Lv5) or mid (Lv7) board from comp units + holders
             holders_raw = (comp.get("item_holders") or {}).get("recommended_holders") or []
             picked_names: list[str] = []
+            allowed_ul = allowed_unlockables or set()
             for h in holders_raw:
-                if h.get("name") and h["name"] not in picked_names:
-                    picked_names.append(h["name"])
+                h_name = h.get("name")
+                if not h_name or h_name in picked_names:
+                    continue
+                if avoid_unlockables and self.store.is_unlockable(name=h_name) and norm_text(h_name) not in allowed_ul:
+                    continue
+                picked_names.append(h_name)
             for u in sorted(enriched_units, key=lambda x: x["cost"]):
                 if len(picked_names) >= fallback_level:
                     break
@@ -1690,31 +1769,46 @@ class TFTRecommender:
             "recommended_holders": rec_holders,
         }
 
-        # Unlock requirements
-        unlock_reqs = []
+        # Unlock requirements (clean & enriched for both Meta comps and Custom Flex comps)
+        unlock_reqs: list[dict[str, Any]] = []
         seen_un: set[str] = set()
+        enriched_by_norm = {norm_text(u["name"]): u for u in enriched_units}
+
         for ur in comp.get("unlock_requirements") or []:
             nm = str(ur.get("name") or "")
-            if nm and norm_text(nm) not in seen_un:
-                seen_un.add(norm_text(nm))
+            un = norm_text(nm)
+            if nm and un not in seen_un:
+                seen_un.add(un)
+                u_match = enriched_by_norm.get(un)
                 ch = self.store.find_champion(nm)
+                ukey = (u_match.get("key") if u_match else "") or (ch.get("key") if ch else "")
+                disp_nm = u_match["name"] if u_match else (ch["name"] if ch else nm)
+                ul_info = self.store.get_unlock_info(key=ukey, name=disp_nm)
+                conds = clean_unlock_conditions(
+                    list(ur.get("unlock_conditions") or []) + list(ul_info["unlock_conditions"] or [])
+                )
+                ul_lv = ul_info["unlock_level"] if ul_info["unlock_level"] is not None else extract_unlock_level(conds)
+                img = u_match["image_url"] if u_match else self.store.resolve_image_url("champions", ukey, disp_nm, ch)
                 unlock_reqs.append({
-                    "name": ch["name"] if ch else nm,
-                    "cost": int(ur.get("cost") or (ch["cost"] if ch else 4)),
-                    "unlock_conditions": list(ur.get("unlock_conditions") or []),
-                    "image_url": self.store.resolve_image_url("champions", ch["key"] if ch else "", nm, ch),
+                    "name": disp_nm,
+                    "cost": int(ur.get("cost") or (u_match["cost"] if u_match else (ch["cost"] if ch else 4))),
+                    "image_url": img,
+                    "unlock_level": ul_lv,
+                    "unlock_conditions": conds,
                 })
         for u in enriched_units:
             un = norm_text(u["name"])
-            if un not in seen_un and un in self.store.unlockable_by_norm:
-                seen_un.add(un)
-                ul = self.store.unlockable_by_norm[un]
-                unlock_reqs.append({
-                    "name": u["name"],
-                    "cost": u["cost"],
-                    "unlock_conditions": list(ul.get("unlock_conditions") or []),
-                    "image_url": u["image_url"],
-                })
+            if un not in seen_un:
+                ul_info = self.store.get_unlock_info(key=u.get("key"), name=u.get("name"))
+                if ul_info["is_unlockable"]:
+                    seen_un.add(un)
+                    unlock_reqs.append({
+                        "name": u["name"],
+                        "cost": int(u["cost"]),
+                        "image_url": u["image_url"],
+                        "unlock_level": ul_info["unlock_level"],
+                        "unlock_conditions": ul_info["unlock_conditions"],
+                    })
 
         # Pivot options
         pivot_options = list(comp.get("pivot_options") or [])
@@ -1788,6 +1882,9 @@ class TFTRecommender:
                 "role": u["role"],
                 "traits": list(ch.get("traits") or []) if ch else [],
                 "image_url": u["image_url"],
+                "is_unlockable": u["is_unlockable"],
+                "unlock_level": u["unlock_level"],
+                "unlock_conditions": u["unlock_conditions"],
                 "avg_placement": float(cstats.get("avg_placement") or 4.35),
                 "top4_rate": float(cstats.get("top4_rate") or 52.0),
                 "win_rate": float(cstats.get("win_rate") or 12.0),
@@ -1859,6 +1956,8 @@ class TFTRecommender:
             "emblems_summary": emblems_summary,
             "key_components": key_components,
             "artifact_recommendations": artifact_recommendations,
+            "unlock_requirements": unlock_reqs,
+            "unlockable_count": len(unlock_reqs),
             "overview": overview_data,
             "build_path": build_path_data,
             "item_priority": item_priority_data,
@@ -1939,22 +2038,41 @@ class TFTRecommender:
         seed_traits: list[str],
         target_size: int = 8,
         prefer_alt_bridge: bool = False,
+        avoid_unlockables: bool = False,
     ) -> tuple[list[dict[str, Any]], dict[str, int]]:
         """Assemble a role-balanced Set 19 board using synergy_combos.json bridge_champions & splash_traits."""
         board: list[dict[str, Any]] = []
         seen: set[str] = set()
+        allowed_unlockables: set[str] = set()
 
-        def _add_champ(nm: str) -> None:
+        def _is_blocked_unlockable(champ_or_name: dict[str, Any] | str | None) -> bool:
+            if not avoid_unlockables or not champ_or_name:
+                return False
+            if isinstance(champ_or_name, dict):
+                ch = champ_or_name
+            else:
+                ch = self.store.find_champion(str(champ_or_name))
+            ukey = str(ch.get("key") or "") if ch else ""
+            uname = str(ch.get("name") or "") if ch else str(champ_or_name)
+            if not self.store.is_unlockable(key=ukey, name=uname):
+                return False
+            return norm_text(uname) not in allowed_unlockables
+
+        def _add_champ(nm: str, *, is_seed: bool = False) -> None:
             ch = self.store.find_champion(nm)
             if not ch:
                 return
             un = norm_text(ch["name"])
+            if is_seed:
+                allowed_unlockables.add(un)
+            elif _is_blocked_unlockable(ch):
+                return
             if un not in seen:
                 seen.add(un)
                 board.append(ch)
 
         for nm in seed_champs:
-            _add_champ(nm)
+            _add_champ(nm, is_seed=True)
 
         # Add champions for requested traits until each requested trait reaches at least its min breakpoint (or 2-3 units)
         seed_trait_norms = {norm_text(st) for st in seed_traits}
@@ -1967,7 +2085,10 @@ class TFTRecommender:
             target_for_trait = min(3, max(1, min_bp))
             cur_cnt = sum(1 for c in board if any(norm_text(t) == norm_text(tr["name_vi"]) for t in c.get("traits") or []))
             tr_champs = [self.store.find_champion(c) for c in (tr.get("champions") or [])]
-            tr_champs = [c for c in tr_champs if c and norm_text(c["name"]) not in seen]
+            tr_champs = [
+                c for c in tr_champs
+                if c and norm_text(c["name"]) not in seen and not _is_blocked_unlockable(c)
+            ]
             # Prefer bridge champions that also match another seed trait!
             tr_champs.sort(
                 key=lambda c: (
@@ -1996,7 +2117,7 @@ class TFTRecommender:
         scored_bridges = []
         for b in bridges:
             nm = b.get("name")
-            if not nm or norm_text(nm) in seen:
+            if not nm or norm_text(nm) in seen or _is_blocked_unlockable(nm):
                 continue
             b_traits = set(b.get("traits") or [])
             overlap = sum(1 for t in b_traits if t in tc or any(norm_text(t) == norm_text(st) for st in seed_traits))
@@ -2026,7 +2147,7 @@ class TFTRecommender:
             for sp in splash_list:
                 if sp.get("splash_role") == "frontline":
                     for u_nm in sp.get("best_splash_units") or []:
-                        if norm_text(u_nm) not in seen and len(board) < target_size:
+                        if norm_text(u_nm) not in seen and len(board) < target_size and not _is_blocked_unlockable(u_nm):
                             _add_champ(u_nm)
                         if _has_tank() or len(board) >= target_size:
                             break
@@ -2038,6 +2159,7 @@ class TFTRecommender:
             carry_cands = [
                 c for c in self.store.champions_raw
                 if norm_text(c["name"]) not in seen
+                and not _is_blocked_unlockable(c)
                 and self.store.get_role(c["name"]) in ("ad_carry", "ap_carry", "carry")
             ]
             carry_cands.sort(
@@ -2057,7 +2179,7 @@ class TFTRecommender:
             best_c = None
             best_sc = -999.0
             for c in self.store.champions_raw:
-                if norm_text(c["name"]) in seen:
+                if norm_text(c["name"]) in seen or _is_blocked_unlockable(c):
                     continue
                 if norm_text(c["name"]) == "baron nashor" and len(board) + 2 > target_size:
                     continue
@@ -2085,6 +2207,7 @@ class TFTRecommender:
         traits: list[str],
         items: list[str],
         emblems: list[str],
+        avoid_unlockables: bool = False,
         limit: int = 2,
     ) -> list[dict[str, Any]]:
         """Synthesize Tier-2 Custom Flex Comps around user's selected champions, traits, emblems, and items."""
@@ -2093,6 +2216,7 @@ class TFTRecommender:
             ch = self.store.find_champion(nm)
             if ch and ch["name"] not in resolved_champs:
                 resolved_champs.append(ch["name"])
+        allowed_unlockables = {norm_text(nm) for nm in resolved_champs}
 
         resolved_traits: list[str] = []
         for tr_nm in traits:
@@ -2111,6 +2235,8 @@ class TFTRecommender:
         if not resolved_champs and not resolved_traits and items:
             sel_item_norms = {norm_text(x) for x in items}
             for ch in sorted(self.store.champions_raw, key=lambda c: (-int(c.get("cost") or 1), (c.get("stats") or {}).get("avg_placement") or 4.5)):
+                if avoid_unlockables and self.store.is_unlockable(key=ch.get("key"), name=ch.get("name")):
+                    continue
                 rec = {norm_text(x) for x in ((ch.get("stats") or {}).get("recommended_items_vi") or [])}
                 if rec & sel_item_norms:
                     resolved_champs.append(ch["name"])
@@ -2127,6 +2253,7 @@ class TFTRecommender:
                 seed_traits=resolved_traits,
                 target_size=target_sz,
                 prefer_alt_bridge=alt_bridge,
+                avoid_unlockables=avoid_unlockables,
             )
             if not board_objs:
                 continue
@@ -2167,6 +2294,8 @@ class TFTRecommender:
             comp_name = f"Flex Tự Ghép: {seed_lbl} ({label_suffix})"
 
             sig = f"{','.join(sorted(resolved_champs))}|{','.join(sorted(resolved_traits))}|{target_sz}|{alt_bridge}"
+            if avoid_unlockables:
+                sig += "|avoid_ul=1"
             fid = f"flex_{hashlib.md5(sig.encode('utf-8')).hexdigest()[:12]}"
 
             pc_role = self.store.get_role(pc_name)
@@ -2229,6 +2358,8 @@ class TFTRecommender:
                 matched_traits=[t["name_vi"] for t in formatted_traits if any(norm_text(t["name_vi"]) == norm_text(rt) for rt in resolved_traits)],
                 matched_items=[],
                 selected_items=items,
+                avoid_unlockables=avoid_unlockables,
+                allowed_unlockables=allowed_unlockables,
             )
             self._flex_cache[fid] = payload
             results.append(payload)
@@ -2256,6 +2387,7 @@ class TFTRecommender:
         emblems: list[str] | None = None,
         playstyle: str = "",
         tier: str = "",
+        avoid_unlockables: bool = False,
         limit: int = 20,
     ) -> dict[str, Any]:
         req_champs = [c for c in (champions or []) if str(c).strip()]
@@ -2296,6 +2428,7 @@ class TFTRecommender:
                 sel_combined_norms.add(norm_text(raw_i))
 
         sel_aug_norms = [norm_text(a) for a in req_augs]
+        allowed_unlockables = set(sel_champ_norms)
         has_user_inputs = bool(sel_champ_norms or sel_trait_norms or sel_comp_keys or sel_combined_norms or sel_aug_norms or sel_emblem_traits)
 
         # Tier 1: Score all 48 meta_comps_extended + 51 challenger_comps
@@ -2309,6 +2442,18 @@ class TFTRecommender:
                     continue
                 if not _matches_tier_filter(comp["tier"], False, tier):
                     continue
+                if avoid_unlockables:
+                    has_blocked_unlockable = any(
+                        self.store.is_unlockable(key=u.get("key"), name=u.get("name"))
+                        and norm_text(u.get("name")) not in allowed_unlockables
+                        for u in (comp.get("units") or [])
+                    ) or any(
+                        self.store.is_unlockable(name=ur.get("name"))
+                        and norm_text(ur.get("name")) not in allowed_unlockables
+                        for ur in (comp.get("unlock_requirements") or [])
+                    )
+                    if has_blocked_unlockable:
+                        continue
 
                 unit_names_norm = {norm_text(u["name"]): u for u in comp["units"]}
                 trait_names_norm = {norm_text(t["name_vi"]): t for t in comp["traits"]}
@@ -2424,6 +2569,7 @@ class TFTRecommender:
                 traits=req_traits,
                 items=req_items,
                 emblems=req_emblems,
+                avoid_unlockables=avoid_unlockables,
                 limit=3 if want_flex_only else 2,
             )
 
@@ -2447,6 +2593,8 @@ class TFTRecommender:
                     matched_traits=meta["matched_traits"],
                     matched_items=meta["matched_items"],
                     selected_items=req_items,
+                    avoid_unlockables=avoid_unlockables,
+                    allowed_unlockables=allowed_unlockables,
                 )
                 for sc, comp, meta in tier1_scored[:max_t1]
             ]
@@ -2476,6 +2624,7 @@ class TFTRecommender:
                 "emblems": req_emblems,
                 "playstyle": playstyle,
                 "tier": tier,
+                "avoid_unlockables": bool(avoid_unlockables),
                 "limit": limit_val,
             },
             "total": len(recommendations),
